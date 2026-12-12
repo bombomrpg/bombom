@@ -1,66 +1,66 @@
-# Portagem do pack para 26.x
+# Porting the pack to 26.x
 
-Medição feita a 2026-12-07. Responde a uma pergunta só: dá para levar o
-ModpackBombom da 1.20.1 Forge para as versões 26.x, e o que é preciso largar
-pelo caminho. Isto é medição e decisão, não plano de execução.
+Measurement made on 2026-12-07. It answers a single question: can ModpackBombom be
+carried from 1.20.1 Forge to the 26.x versions, and what has to be let go
+along the way. This is measurement and decision, not an execution plan.
 
-## 1. O que existe hoje
+## 1. What exists today
 
-- Versão estável: **26.3** (manifesto oficial da Mojang). A 26.4 está em snapshot.
-- Carregadores nos ficheiros 26.x deste pack, contados nos 270 itens: NeoForge e
-  Fabric. Ficheiros com tag Forge pura: **0** em 26.1, **1** em 26.2, **2** em 26.3.
-- O Forge não é destino. Uma portagem é para NeoForge, ou não é.
+- Stable version: **26.3** (official Mojang manifest). 26.4 is in snapshot.
+- Loaders in the 26.x files of this pack, counted across the 270 items: NeoForge and
+  Fabric. Files with a pure Forge tag: **0** in 26.1, **1** in 26.2, **2** in 26.3.
+- Forge is not a destination. A port is to NeoForge, or it is not.
 
-## 2. Cobertura dos 270 itens
+## 2. Coverage of the 270 items
 
-Pedidos os 50 ficheiros mais recentes de cada um dos 270 projectID à API do
-CurseForge, e cruzados com as famílias de versão (26.1, 26.1.1 e 26.1.2 contam
-como 26.1).
+The 50 most recent files of each of the 270 projectIDs were requested from the CurseForge
+API, and crossed with the version families (26.1, 26.1.1 and 26.1.2 count
+as 26.1).
 
-| Família | Com build | % dos 270 | Com NeoForge |
+| Family | With build | % of the 270 | With NeoForge |
 |---|---:|---:|---:|
 | 26.1 | 171 | 63% | 142 |
 | 26.2 | 146 | 54% | 115 |
 | 26.3 | 139 | 51% | 111 |
 
-**26.1 é o melhor alvo**, ao contrário do que a numeração sugere. A razão está na
-secção 3.
+**26.1 is the best target**, contrary to what the numbering suggests. The reason is in
+section 3.
 
-## 3. O guião e as trancas só existem em 26.1
+## 3. The script and the gates only exist in 26.1
 
 | Mod | 26.1 | 26.2 | 26.3 |
 |---|---|---|---|
-| FTB Quests, FTB Teams, FTB Library | NeoForge | **não** | **não** |
-| Advancement Portals | NeoForge | **não** | **não** |
-| YUNG's API | NeoForge | **não** | **não** |
+| FTB Quests, FTB Teams, FTB Library | NeoForge | **no** | **no** |
+| Advancement Portals | NeoForge | **no** | **no** |
+| YUNG's API | NeoForge | **no** | **no** |
 | Better Combat, Spell Engine, Curios, Architectury | NeoForge | NeoForge | NeoForge |
 | Terralith, Twilight Forest, Pufferfish's Skills | NeoForge | NeoForge | NeoForge |
 
-O guião das quests e o gate das dimensões, que são a espinha do
-`docs/progression.md`, morrem na 26.2. Qualquer portagem futura tem de ser para
+The quest script and the dimension gate, which are the backbone of
+`docs/progression.md`, die in 26.2. Any future port has to be to
 26.1.
 
-## 4. As classes
+## 4. The classes
 
-A **RPG Series oficial está inteira em 26.1 e em 26.3**, com NeoForge: Wizards,
+The **official RPG Series is whole in 26.1 and in 26.3**, with NeoForge: Wizards,
 Archers, Paladins & Priests, Rogues & Warriors, Skill Tree, Better Combat, Spell
 Engine, Armory, Arsenal, Jewelry, Relics, Runes, Pufferfish's Skills.
 
-Duas entradas da mesma série que o pack não tem, e que servem para um pack
-futuro: **Gazebos** (bibliotecas de feitiços em aldeias, 2,78 milhões de
-downloads) e **Village Taverns** (371 mil).
+Two entries of the same series that the pack does not have, and that serve a future
+pack: **Gazebos** (spell libraries in villages, 2,78 million
+downloads) and **Village Taverns** (371 thousand).
 
-O que falta são as **classes extra**, os addons RPG Series Plus do ProfessorFichte:
-Berserker, Elemental Wizards, Forcemaster, Witcher, Archers Expansion e More RPG
+What is missing are the **extra classes**, the RPG Series Plus addons of ProfessorFichte:
+Berserker, Elemental Wizards, Forcemaster, Witcher, Archers Expansion and More RPG
 Classes Skill Tree.
 
-## 5. Porque não se portam os addons
+## 5. Why the addons are not ported
 
-Os sete repositórios têm código público e todos já têm branch `1.21.1`, com
-commits entre 2026-10-24 e 2026-12-04. O autor está a portar. A licença é que
-não deixa:
+The seven repositories have public code and all of them already have a `1.21.1` branch, with
+commits between 2026-10-24 and 2026-12-04. The author is porting. The licence is what
+does not allow it:
 
-| Repo | Java na 1.21.1 | Licença |
+| Repo | Java in 1.21.1 | License |
 |---|---:|---|
 | More-RPG-Classes | 279 | MIT |
 | Witcher-RPG-Class | 116 | All rights reserved |
@@ -70,75 +70,75 @@ não deixa:
 | Berserker-RPG-Class | 38 | All rights reserved |
 | MRPG-SkillTree-Add-On | 36 | All rights reserved |
 
-Código público não é código livre. Seis de sete proíbem fork e redistribuição.
-Portar estas classes sem autorização não é uma decisão técnica, é uma violação
-de licença. A única porta é o autor.
+Public code is not free code. Six of seven forbid fork and redistribution.
+Porting these classes without authorisation is not a technical decision, it is a licence
+violation. The only door is the author.
 
-## 6. Alternativas para as classes em 26.x
+## 6. Alternatives for the classes in 26.x
 
-Procurados no Modrinth e verificados ficheiro a ficheiro, filtrados por NeoForge e
-versões 26.x sem snapshots. O que dá para usar em 26.1:
+Searched on Modrinth and checked file by file, filtered by NeoForge and
+26.x versions without snapshots. What can be used in 26.1:
 
-| Mod | Downloads | Licença | 26.1 NeoForge | O que traz |
+| Mod | Downloads | License | 26.1 NeoForge | What it brings |
 |---|---:|---|---|---|
-| **RPG Series oficial** | 5,7 M (Wizards) | All Rights Reserved nos mods de classe, Spell Engine GPL-3.0 | sim | 4 classes, mais a série de equipamento |
-| **Fabled Roots** | 20 895 | GPL-3.0-or-later | sim, sem dependências | 10 classes e 10 raças |
-| Default Skill Trees | 660 944 | CC0-1.0 | sim, pede Pufferfish | as árvores do Pufferfish |
-| Adventurer Skills | 26 362 | MIT | sim | árvore alternativa para o Pufferfish |
-| Talentium | 45 150 | LGPL-3.0-only | sim | 13 talentos com curva de nível |
-| Jobs+ | 228 004 | Apache-2.0 | sim | 10 profissões |
+| **Official RPG Series** | 5,7 M (Wizards) | All Rights Reserved on the class mods, Spell Engine GPL-3.0 | yes | 4 classes, plus the equipment series |
+| **Fabled Roots** | 20 895 | GPL-3.0-or-later | yes, no dependencies | 10 classes and 10 races |
+| Default Skill Trees | 660 944 | CC0-1.0 | yes, asks for Pufferfish | the Pufferfish trees |
+| Adventurer Skills | 26 362 | MIT | yes | alternative tree for Pufferfish |
+| Talentium | 45 150 | LGPL-3.0-only | yes | 13 talents with a level curve |
+| Jobs+ | 228 004 | Apache-2.0 | yes | 10 professions |
 
-Com as quatro classes oficiais e as dez do `Fabled Roots`, um pack 26.1 fica com
-**14 classes**. O pack actual tem quatro oficiais mais os addons do Fichte, o que
-dá cerca de nove. A alternativa é maior, e não depende de autor nenhum.
+With the four official classes and the ten of `Fabled Roots`, a 26.1 pack ends up with
+**14 classes**. The current pack has four official plus the Fichte addons, which
+gives about nine. The alternative is bigger, and does not depend on any author.
 
-O `Fabled Roots` é GPL-3.0-or-later, ou seja, é código livre: se faltar alguma
-coisa nas dez classes, pode ser corrigida por nós e publicada. O mesmo não se
-pode dizer da RPG Series: os mods de classe estão como All Rights Reserved, o que
-não impede usá-los, mas impede forká-los.
+`Fabled Roots` is GPL-3.0-or-later, that is, it is free code: if something is missing
+in the ten classes, it can be fixed by us and published. The same cannot be
+said of the RPG Series: the class mods are listed as All Rights Reserved, which
+does not stop them being used, but stops them being forked.
 
-## 6.1 O que foi rejeitado, e porquê
+## 6.1 What was rejected, and why
 
-| Mod | Downloads | Porque não serve |
+| Mod | Downloads | Why it does not serve |
 |---|---:|---|
-| Archetypes: RPG Classes & Skills | 3 628 | em 26.x só tem build **Fabric**. NeoForge só até 1.21.1 |
-| LevelZ | 2 025 946 | NeoForge só na **26.3**, e o guião (FTB Quests) só existe em 26.1 |
-| Mine and Slash | 65 459 | nada acima de 1.20.1 |
-| Iron's Spells 'n Spellbooks | 6,2 M | nada em 26.x |
-| Epic Fight | 4,1 M | nada em 26.x |
-| Ars Nouveau | 4,1 M | nada em 26.x |
-| Mana and Artifice | 103 119 | nada em 26.x |
-| Origins | 3,2 M | nada em 26.x; o porte `Neo Origins` cobre 26.1 mas é raças |
+| Archetypes: RPG Classes & Skills | 3 628 | in 26.x it only has a **Fabric** build. NeoForge only up to 1.21.1 |
+| LevelZ | 2 025 946 | NeoForge only in **26.3**, and the script (FTB Quests) only exists in 26.1 |
+| Mine and Slash | 65 459 | nothing above 1.20.1 |
+| Iron's Spells 'n Spellbooks | 6,2 M | nothing in 26.x |
+| Epic Fight | 4,1 M | nothing in 26.x |
+| Ars Nouveau | 4,1 M | nothing in 26.x |
+| Mana and Artifice | 103 119 | nothing in 26.x |
+| Origins | 3,2 M | nothing in 26.x; the `Neo Origins` port covers 26.1 but it is races |
 
-Os mods grandes de RPG e de combate não deram o salto. A escolha real em 26.1 é
-RPG Series mais Fabled Roots, e mais nada.
+The big RPG and combat mods did not make the jump. The real choice in 26.1 is
+RPG Series plus Fabled Roots, and nothing else.
 
-## 7. Custo técnico de uma portagem 1.20.1 Forge para 26.1 NeoForge
+## 7. Technical cost of a port from 1.20.1 Forge to 26.1 NeoForge
 
-- Carregador: API do Forge para NeoForge, barramento de eventos, rede, configs.
-- Render: o pipeline mudou em 1.21.5 e os modelos de item em 1.21.4.
-- Dados: receitas, loot e advancements passam a codecs. O `forge:conditional` que
-  mata a receita do olho de ender deixa de existir e a tranca teria de ser
-  reescrita.
-- Mixins e access transformers a rever um a um.
+- Loader: Forge API to NeoForge, event bus, networking, configs.
+- Render: the pipeline changed in 1.21.5 and the item models in 1.21.4.
+- Data: recipes, loot and advancements become codecs. The `forge:conditional` that
+  kills the ender eye recipe stops existing and the gate would have to be
+  rewritten.
+- Mixins and access transformers to review one by one.
 
-Um addon de 40 ficheiros são dias ou semanas. Os grandes de conteúdo são meses.
+An addon of 40 files is days or weeks. The big content ones are months.
 
-## 8. Veredicto
+## 8. Verdict
 
-- **Não há conversão deste pack.** 99 dos 270 itens não têm build para 26.1, e são
-  os chefes e as dimensões que lhe dão identidade: Mowzie's Mobs, L_Ender's
+- **There is no conversion of this pack.** 99 of the 270 items have no build for 26.1, and they
+  are the bosses and the dimensions that give it its identity: Mowzie's Mobs, L_Ender's
   Cataclysm, The Aether, Alex's Caves, Aquamirae, Bosses'Rise, BetterEnd,
-  Unusual End. Dos 99, 62 têm código publicado e 37 não têm fonte nenhuma.
-- **As classes não são o problema.** Em 26.1 há 14 classes legais e sem pedir
-  autorização a ninguém: 4 oficiais mais 10 do `Fabled Roots`.
-- **Um pack 26.1 novo é possível**, com o esqueleto do guião e das trancas, as 14
-  classes e conteúdo escolhido de novo. Não é o ModpackBombom.
+  Unusual End. Of the 99, 62 have published code and 37 have no source at all.
+- **The classes are not the problem.** In 26.1 there are 14 legal classes and without asking
+  anyone for authorisation: 4 official plus 10 of `Fabled Roots`.
+- **A new 26.1 pack is possible**, with the skeleton of the script and of the gates, the 14
+  classes and content chosen anew. It is not ModpackBombom.
 
-## 9. Mensagem para o autor (opcional)
+## 9. Message for the author (optional)
 
-O dono decidiu não enviar. Fica aqui registada a via legal que existiria, para o
-caso de um dia ser precisa.
+The owner decided not to send it. The legal route that would exist is recorded here, in
+case it is needed one day.
 
 ```text
 Hi ProfessorFichte,
@@ -164,14 +164,14 @@ official mods already installed.
 
 Thanks for the mods either way.
 
-[o teu nome / link do pack]
+[your name / pack link]
 ```
 
-## 10. O que não foi verificado
+## 10. What was not verified
 
-- Que a RPG Series oficial corra toda junta em 26.1. Ter ficheiro não é ter
-  compatibilidade.
-- Se o `Fabled Roots` presta. 20 mil downloads é pouco para um mod de classes.
-- Se o autor responde, e em quanto tempo.
-- Se o `forge:conditional` tem equivalente no NeoForge 26.1. Se não tiver, a
-  tranca do olho de ender terá de ser reescrita com outro método.
+- That the official RPG Series runs all together in 26.1. Having a file is not having
+  compatibility.
+- Whether `Fabled Roots` delivers. 20 thousand downloads is little for a class mod.
+- Whether the author answers, and in how long.
+- Whether `forge:conditional` has an equivalent in NeoForge 26.1. If it does not, the
+  ender eye gate will have to be rewritten with another method.

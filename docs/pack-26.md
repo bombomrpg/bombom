@@ -1,120 +1,120 @@
-# Pack 26.1: desenho
+# Pack 26.1: design
 
-**Abandonado a 2026-12-07, no mesmo dia em que nasceu.** O dono decidiu voltar à
-1.20.1 e continuar a 0.0.2; a pasta, o zip e os jars espelhados foram apagados.
-Este documento fica como referência da medição, para não se repetir o trabalho se
-a ideia voltar.
+**Abandoned on 2026-12-07, the same day it was born.** The owner decided to go back to
+1.20.1 and continue on 0.0.2; the folder, the zip and the mirrored jars were deleted.
+This document stays as a reference for the measurement, so that the work is not repeated if
+the idea comes back.
 
-O que ficou dele, com números: dos 270 itens da 0.0.2, 171 têm build 26.1 e só
-142 servem em NeoForge; dos 26 mods de criaturas e chefes sobrevivem três, e
-nenhum é de chefes; o Aether não existe em 26.1; 26.x pede Java 25. O desenho
-abaixo é o que se chegou a escrever, não uma recomendação.
+What is left of it, with numbers: of the 270 items of 0.0.2, 171 have a 26.1 build and only
+142 work on NeoForge; of the 26 creature and boss mods three survive, and
+none of them is a boss mod; the Aether does not exist in 26.1; 26.x asks for Java 25. The design
+below is what got written, not a recommendation.
 
-## 1. Pré-requisitos, confirmados
+## 1. Prerequisites, confirmed
 
-- **NeoForge 26.1.2** existe: versões 26.1.2.128 a 26.1.2.130 no maven oficial.
-- **Minecraft 26.1 pede Java 25** (o manifesto da Mojang diz `javaVersion 25`).
-  Está instalado em `D:\Programas\Eclipse Adoptium\jdk-25.0.1.8-hotspot`.
-- O Forge não é opção: em 26.x, dos 270 itens do pack atual, 0 a 2 têm ficheiro
-  Forge. É NeoForge, ou nada.
+- **NeoForge 26.1.2** exists: versions 26.1.2.128 to 26.1.2.130 in the official maven.
+- **Minecraft 26.1 asks for Java 25** (the Mojang manifest says `javaVersion 25`).
+  It is installed in `D:\Programas\Eclipse Adoptium\jdk-25.0.1.8-hotspot`.
+- Forge is not an option: in 26.x, of the 270 items of the current pack, 0 to 2 have a Forge
+  file. It is NeoForge, or nothing.
 
-## 2. O que sobrevive do pack atual
+## 2. What survives from the current pack
 
-171 dos 270 itens têm build 26.1. Entre eles, tudo o que é sistema:
+171 of the 270 items have a 26.1 build. Among them, everything that is a system:
 
-| Sistema | Mods | Estado em 26.1 |
+| System | Mods | State in 26.1 |
 |---|---|---|
-| Guião | FTB Quests, FTB Teams, FTB Library | NeoForge, sim |
-| Trancas | Advancement Portals | NeoForge, sim |
-| Classes | Wizards, Archers, Paladins & Priests, Rogues & Warriors | NeoForge, sim |
-| Combate e magia | Better Combat, Spell Engine | NeoForge, sim |
-| Atributos | Pufferfish's Skills | NeoForge, sim |
-| Mundo | Terralith, Twilight Forest | NeoForge, sim |
-| Estruturas | Moog (MES, MOS, MSS), Structory, Towns and Towers, os sete YUNG's, TONI's | 16 de 21, NeoForge |
+| Script | FTB Quests, FTB Teams, FTB Library | NeoForge, yes |
+| Gates | Advancement Portals | NeoForge, yes |
+| Classes | Wizards, Archers, Paladins & Priests, Rogues & Warriors | NeoForge, yes |
+| Combat and magic | Better Combat, Spell Engine | NeoForge, yes |
+| Attributes | Pufferfish's Skills | NeoForge, yes |
+| World | Terralith, Twilight Forest | NeoForge, yes |
+| Structures | Moog (MES, MOS, MSS), Structory, Towns and Towers, the seven YUNG's, TONI's | 16 of 21, NeoForge |
 
-## 3. Os cinco tiers
+## 3. The five tiers
 
-O que fecha cada tier são chefes. É aqui que o desenho de 26.1 se separa do de
-1.20.1: **Mowzie's, Cataclysm, Alex's Caves, Aquamirae, Bosses'Rise e Bosses of
-Mass Destruction não existem em 26.1.** O elenco de chefes tem de ser outro.
+What closes each tier are bosses. This is where the design of 26.1 separates from the one of
+1.20.1: **Mowzie's, Cataclysm, Alex's Caves, Aquamirae, Bosses'Rise and Bosses of
+Mass Destruction do not exist in 26.1.** The boss cast has to be another one.
 
-| Tier | Dimensão | Quem enche | Estado |
+| Tier | Dimension | Who fills it | State |
 |---|---|---|---|
-| 1 | Overworld | Terralith, Dungeons and Taverns, RPG Series, classes | chefes a escolher |
-| 2 | Nether | Incendium Legacy (10,8 M downloads) | chefes a confirmar em jogo |
-| 3 | Twilight Forest | a progressão do próprio mod | provado, é a do mod |
-| 4 | **Aerial Hell** (substituto do Aether) | dimensão do céu, dungeons e chefes | chefes a confirmar em jogo |
-| 5 | End | o Ender Dragon, com o fim do pack | um chefe só, o dragão |
+| 1 | Overworld | Terralith, Dungeons and Taverns, RPG Series, classes | bosses to choose |
+| 2 | Nether | Incendium Legacy (10,8 M downloads) | bosses to confirm in game |
+| 3 | Twilight Forest | the progression of the mod itself | proven, it is the mod's |
+| 4 | **Aerial Hell** (replacement for the Aether) | sky dimension, dungeons and bosses | bosses to confirm in game |
+| 5 | End | the Ender Dragon, with the end of the pack | a single boss, the dragon |
 
-### Porque Aerial Hell e não Antarchy
+### Why Aerial Hell and not Antarchy
 
-Dois candidatos reais em 26.1 NeoForge, ambos sem dependências:
+Two real candidates in 26.1 NeoForge, both with no dependencies:
 
-| Mod | Downloads | Licença | O que traz |
+| Mod | Downloads | License | What it brings |
 |---|---:|---|---|
-| **Aerial Hell** 0.7.5 | 46 330 | CC-BY-NC-SA-4.0 | dimensão do céu com ilhas, dungeons e chefes |
-| Antarchy 2.5.2 | 61 228 | All Rights Reserved | 45+ mobs, 8+ chefes, 3 dimensões |
+| **Aerial Hell** 0.7.5 | 46 330 | CC-BY-NC-SA-4.0 | sky dimension with islands, dungeons and bosses |
+| Antarchy 2.5.2 | 61 228 | All Rights Reserved | 45+ mobs, 8+ bosses, 3 dimensions |
 
-O `Aerial Hell` faz o papel do Aether, que era uma dimensão do céu com chefes. O
-`Antarchy` tem mais chefes, mas é um saco de três dimensões e não tem o perfil de
-um tier. Se o Aerial Hell desiludir em jogo, o Antarchy é a troca.
+The `Aerial Hell` plays the part of the Aether, which was a sky dimension with bosses. The
+`Antarchy` has more bosses, but it is a bag of three dimensions and does not have the profile of
+a tier. If Aerial Hell disappoints in game, Antarchy is the swap.
 
-## 4. As classes
+## 4. The classes
 
-Quatro oficiais mais as dez do **Fabled Roots** (GPL-3.0-or-later, 26.1 e 26.2,
-sem dependências). São 14 classes, mais do que as cerca de nove do pack de 1.20.1.
-As cinco classes extra do ProfessorFichte não entram: seis dos sete repositórios
-são All Rights Reserved, e o dono decidiu não pedir autorização.
+Four official plus the ten of **Fabled Roots** (GPL-3.0-or-later, 26.1 and 26.2,
+no dependencies). That is 14 classes, more than the roughly nine of the 1.20.1 pack.
+The five extra classes of ProfessorFichte do not come in: six of the seven repositories
+are All Rights Reserved, and the owner decided not to ask for authorisation.
 
-## 5. O que se perde, sem rodeios
+## 5. What is lost, without beating around the bush
 
-- **Os chefes de qualidade.** Dos 26 mods de criaturas e chefes do pack atual,
-  sobrevivem **três**: Alex's Mobs Continued, Goblin Traders e Guard Villagers.
-  Nenhum deles é um mod de chefes. O elenco de 26.1 tem de vir de fora dele.
-- **O Aether**, que era o tier 4.
-- **A stack de performance**, Embeddium e Oculus. Em 26.x é Sodium e Iris, outros
-  mods, outra configuração.
-- **O YUNG's Better End Island** sobrevive, ao contrário do que eu tinha escrito:
-  tem build NeoForge 26.1. A arena do dragão continua a poder ser mudada.
-- **O trabalho de progressão feito até aqui.** As quests ainda não existem, mas o
-  plano de chefes do `progression.md` fica sem efeito.
+- **The quality bosses.** Of the 26 creature and boss mods of the current pack,
+  **three** survive: Alex's Mobs Continued, Goblin Traders and Guard Villagers.
+  None of them is a boss mod. The cast of 26.1 has to come from outside it.
+- **The Aether**, which was tier 4.
+- **The performance stack**, Embeddium and Oculus. In 26.x it is Sodium and Iris, other
+  mods, another configuration.
+- **YUNG's Better End Island** survives, unlike what I had written:
+  it has a NeoForge 26.1 build. The dragon arena can still be changed.
+- **The progression work done up to here.** The quests do not exist yet, but the
+  boss plan of `progression.md` is left without effect.
 
-## 6. Riscos
+## 6. Risks
 
-- **Chefes por confirmar.** Não sei os nomes nem os IDs dos chefes do Incendium e
-  do Aerial Hell. Sem eles não se escreve quest nenhuma, e é a primeira coisa a
-  fazer em jogo.
-- **171 mods nunca correram juntos em 26.1.** Ter ficheiro não é ter
-  compatibilidade. A primeira montagem vai dar erros, e alguns vão ser
-  incompatibilidades entre mods que nunca se encontraram.
-- **O Fabled Roots é novo** (20 895 downloads) e ninguém o testou ao lado da RPG
-  Series. As duas podem mexer nas mesmas coisas.
-- **O 26.1 é uma versão intermédia.** A 26.3 é a estável atual. Mas em 26.3 não há
-  FTB Quests nem Advancement Portals, por isso o 26.1 é a única escolha que
-  mantém o guião e as trancas.
+- **Bosses still to confirm.** I do not know the names nor the ids of the bosses of Incendium and
+  of Aerial Hell. Without them no quest at all is written, and it is the first thing to
+  do in game.
+- **171 mods have never run together in 26.1.** Having a file is not having
+  compatibility. The first assembly will give errors, and some will be
+  incompatibilities between mods that never met.
+- **Fabled Roots is new** (20 895 downloads) and nobody tested it beside the RPG
+  Series. The two may touch the same things.
+- **26.1 is an intermediate version.** 26.3 is the current stable. But in 26.3 there is no
+  FTB Quests nor Advancement Portals, so 26.1 is the only choice that
+  keeps the script and the gates.
 
-## 7. Estado a 2026-12-07
+## 7. State on 2026-12-07
 
-O manifest existe: `bombom-0.0.3\manifest.json`, **152 ficheiros**, 145
-obrigatórios e 7 opcionais, `26.1.2` com `neoforge-26.1.2.130`. Foi gerado por
-`.backups\gerar-manifest-26.py`, que parte de `.backups\resolve-26.1.json`
-(142 mods da 0.0.2 com ficheiro NeoForge 26.1) e junta Sodium, Iris, Incendium,
-Aerial Hell e Boss Checklist. Cinco dependências obrigatórias entraram pelo
-fecho: Bundle API, Player Animation Lib, Critical Strike, Launchpad e MezzConfig.
+The manifest exists: `bombom-0.0.3\manifest.json`, **152 files**, 145
+required and 7 optional, `26.1.2` with `neoforge-26.1.2.130`. It was generated by
+`.backups\gerar-manifest-26.py`, which starts from `.backups\resolve-26.1.json`
+(142 mods of 0.0.2 with a NeoForge 26.1 file) and adds Sodium, Iris, Incendium,
+Aerial Hell and Boss Checklist. Five required dependencies came in through the
+dependency closure: Bundle API, Player Animation Lib, Critical Strike, Launchpad and MezzConfig.
 
-Uma amostra de 14 ficheiros foi confirmada contra a API: todos declaram 26.1.2 e
-NeoForge. Nada foi inventado.
+A sample of 14 files was confirmed against the API: all of them declare 26.1.2 and
+NeoForge. Nothing was invented.
 
-O `overrides` está vazio, com as quatro pastas criadas. As 1179 configs da 0.0.2
-são de 1.20.1 e não se copiam às cegas.
+The `overrides` is empty, with the four folders created. The 1179 configs of 0.0.2
+are from 1.20.1 and are not copied blindly.
 
-**Ficou de fora:** o Fancy World Animations (1452982). O ficheiro NeoForge dele
-declara o Fabric API (306612) como dependência obrigatória, e o Fabric API não
-existe em NeoForge. Ou é metadata errada do autor, ou o mod não serve. É visual e
-não vale o risco.
+**Left out:** Fancy World Animations (1452982). Its NeoForge file
+declares the Fabric API (306612) as a required dependency, and the Fabric API does not
+exist in NeoForge. Either it is wrong metadata from the author, or the mod does not work. It is visual and
+not worth the risk.
 
-## 8. Próximo passo
+## 8. Next step
 
-1. **Importar no OffPrism com Java 25** e ver o que parte no primeiro arranque.
-2. **Listar os chefes** do Incendium e do Aerial Hell em jogo, com nome e ID.
-3. Só depois: quests, atributos e as trancas.
+1. **Import in OffPrism with Java 25** and see what breaks on the first start.
+2. **List the bosses** of Incendium and of Aerial Hell in game, with name and id.
+3. Only then: quests, attributes and the gates.
