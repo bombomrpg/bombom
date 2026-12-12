@@ -43,13 +43,13 @@ pedido. O `pack/` que existe hoje não é aquela tentativa: é a continuação d
   no manifest e 3 jars locais em `pack/overrides/mods`. Os 6 mods sem
   distribuição por API não estão lá, e faltam a uma importação nova (ver Regras).
 - Análise dos 263 itens do pack, por categoria: `docs/mods.md`
-- Plano de progressão (tiers, atributos, quests, gates): `docs/progressao.md`
-- Chefes do pack, por ID de entidade, lidos dos jars: `docs/chefes.md`
+- Plano de progressão (tiers, atributos, quests, gates): `docs/progression.md`
+- Chefes do pack, por ID de entidade, lidos dos jars: `docs/bosses.md`
 - Dependências cruzadas dos itens do pack, o que falta e o que está tapado:
-  `docs/dependencias.md`, gerado por `tools/dependencias.py`, que precisa da
+  `docs/dependencies.md`, gerado por `tools/dependencias.py`, que precisa da
   chave da API e da cache local `.backups/cf-deps.json` (pasta fora do git)
 - Portagem para 26.x, com números, licenças e o que fica de fora:
-  `docs/portagem-26.md`. Medição fechada: não se repete sem pedido.
+  `docs/porting-26.md`. Medição fechada: não se repete sem pedido.
 - A tentativa 26.1 abandonada, como referência: `docs/pack-26.md`
 - Notas, estado e próximos passos: no vault do dono, fora deste repo. Não está
   clonado em todo o lado. Se a nota não estiver na máquina, pergunta o estado em
@@ -127,14 +127,14 @@ bombom\
       resourcepacks\     2 packs
       shaderpacks\       4 nomes, todos com extensão .zip.txt (os zips não vão no git)
       options.txt        333 linhas, distância 32 chunks, guiScale 3
-  docs\                  mods.md (análise), progressao.md (plano), chefes.md,
-                         dependencias.md, portagem-26.md, pack-26.md
+  docs\                  mods.md (análise), progression.md (plano), bosses.md,
+                         dependencies.md, porting-26.md, pack-26.md
   tools\                 os scripts que tratam do export:
                            gerar-zip.py            fazer o zip para importar
                            sincronizar-instancia.py  provar/forçar a instância
                            gerar-datapack-olho.py    gerar o datapack do olho
                            corrigir-manifest.py      corrigir metadados do export
-                           dependencias.py           gerar docs/dependencias.md
+                           dependencias.py           gerar docs/dependencies.md
   reports\               relatórios de trabalho, com a data no nome
   AGENTS.md              este ficheiro
   CHANGELOG.md           changelog do pack, uma secção por versão

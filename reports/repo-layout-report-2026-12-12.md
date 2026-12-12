@@ -36,7 +36,7 @@ launcher instance and the CurseForge key, and both come from the environment.
 | `tools/sincronizar-instancia.py` | `E:\Workspace\Projects\ModpackBombom`, `E:\Jogos\OffPrism\data\instances\bombom-0.0.3\minecraft`, `E:\Workspace\Dev\secrets\curseforge.env` | root from script, pack `pack/`, instance from `BOMBOM_INSTANCE` (fallback: the OffPrism path above), API key file from `BOMBOM_CURSEFORGE_ENV` (fallback `.backups/curseforge.env`); missing key file now returns "no key" instead of a traceback |
 | `tools/gerar-datapack-olho.py` | `E:\...\bombom-0.0.2`, `E:\Jogos\OffPrism\...\bombom-0.0.3\minecraft\mods` | root from script, pack `pack/`, mods from `BOMBOM_INSTANCE` (fallback as above) |
 | `tools/corrigir-manifest.py` | `E:\...\bombom-0.0.1\manifest.json`, `E:\...\.backups\...` | root from script; exits non-zero with a clear message when `bombom-0.0.1/manifest.json` is absent (it is git-ignored, so a fresh clone has nothing to fix) |
-| `tools/dependencias.py` | `E:\...\bombom-0.0.2`, `E:\...\docs`, `E:\...\.backups` | root from script, reads `pack/manifest.json`, writes `docs/dependencias.md`; version label now read from that manifest instead of a hardcoded `bombom-0.0.2` string; key file from `BOMBOM_CURSEFORGE_ENV` |
+| `tools/dependencias.py` | `E:\...\bombom-0.0.2`, `E:\...\docs`, `E:\...\.backups` | root from script, reads `pack/manifest.json`, writes `docs/dependencies.md`; version label now read from that manifest instead of a hardcoded `bombom-0.0.2` string; key file from `BOMBOM_CURSEFORGE_ENV` |
 
 What the scripts *do* is unchanged: same files read, same outputs written, same
 `PARAGEM:`/`EM SINCRONIA` verdicts. The only behaviour additions are the two
@@ -123,7 +123,7 @@ Done on this machine:
   `bombom-0.0.1/manifest.json` in place, i.e. change a pack artefact outside the
   scope of this PR.
 - **`tools/dependencias.py`.** Needs a live CurseForge key and would regenerate
-  `docs/dependencias.md`; no key is configured in this clone.
+  `docs/dependencies.md`; no key is configured in this clone.
 
 ## 7. Follow-ups (not in this PR)
 

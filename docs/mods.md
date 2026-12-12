@@ -56,7 +56,7 @@ correções a segurar o resto.
 A partir da 0.0.2 entram seis mods de progressão e de mundo: FTB Quests, FTB
 Teams e FTB Library fazem o guião, o Advancement Portals tranca as dimensões
 atrás de conquistas, e o Twilight Forest e o Aether acrescentam os dois
-últimos tiers. O plano completo está em `docs/progressao.md`.
+últimos tiers. O plano completo está em `docs/progression.md`.
 
 ## Otimização e performance (24)
 

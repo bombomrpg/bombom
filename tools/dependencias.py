@@ -1,4 +1,4 @@
-# Gera docs/dependencias.md: dependencias cruzadas dos itens do manifest da
+# Gera docs/dependencies.md: dependencias cruzadas dos itens do manifest da
 # versao indicada, resolvidas contra a API oficial do CurseForge.
 #
 # Fase 1: GET /mods/{projectID}/files/{fileID} -> nome do ficheiro, gameVersions
@@ -30,7 +30,7 @@ RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PACK = os.path.join(RAIZ, "pack")
 MANIFEST = os.path.join(PACK, "manifest.json")
 DOCS = os.path.join(RAIZ, "docs", "mods.md")
-OUT = os.path.join(RAIZ, "docs", "dependencias.md")
+OUT = os.path.join(RAIZ, "docs", "dependencies.md")
 CACHE = os.path.join(RAIZ, ".backups", "cf-deps.json")
 ENV = (os.environ.get("BOMBOM_CURSEFORGE_ENV", "").strip()
        or os.path.join(RAIZ, ".backups", "curseforge.env"))

@@ -19,8 +19,8 @@ pack/                     the pack itself: what CurseForge imports
     resourcepacks/        2 packs (not tracked)
     shaderpacks/          4 names, all .zip.txt (the zips are not tracked)
     options.txt           333 lines of client options
-docs/                     analysis and planning: mods.md, progressao.md,
-                          chefes.md, dependencias.md, portagem-26.md, pack-26.md
+docs/                     analysis and planning: mods.md, progression.md,
+                          bosses.md, dependencies.md, porting-26.md, pack-26.md
 tools/                    the scripts that build and check the export
 reports/                  dated write-ups of work done in the repo
 CHANGELOG.md              one section per pack version
@@ -83,7 +83,7 @@ git-ignored).
 |---|---|
 | `tools/gerar-datapack-olho.py` | Regenerates the `bombom-gates` datapack that locks the ender eye recipe and strips it from 9 loot tables. Reads the original loot tables from the instance jars. |
 | `tools/corrigir-manifest.py` | Fixes name/version in an export manifest, taking a dated copy first and asserting nothing else changed. |
-| `tools/dependencias.py` | Rebuilds `docs/dependencias.md` from the CurseForge API and the `.backups/cf-deps.json` cache. |
+| `tools/dependencias.py` | Rebuilds `docs/dependencies.md` from the CurseForge API and the `.backups/cf-deps.json` cache. |
 
 All five scripts resolve the repo root from their own location, so they run from
 any clone; paths that must stay per-machine come from the environment variables

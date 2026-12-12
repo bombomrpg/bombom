@@ -211,7 +211,7 @@ Reserved).
 
 - Nenhum tier 1-5 passa a depender das sidequests, e nenhuma sidequest dá
   avanço de tier, olho de ender ou item de tranca. A progressão do pack fica
-  como está (`docs/progressao.md`).
+  como está (`docs/progression.md`).
 - `config/bountiful/bountiful.json` mantém os valores do autor na Fase 1. Só se
   mexe em `boardUpdateFrequency`/`shouldBountiesHaveTimersAndExpire` se o owner
   achar os contratos lentos ou stressantes.

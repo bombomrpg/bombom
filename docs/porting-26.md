@@ -37,7 +37,7 @@ secção 3.
 | Terralith, Twilight Forest, Pufferfish's Skills | NeoForge | NeoForge | NeoForge |
 
 O guião das quests e o gate das dimensões, que são a espinha do
-`docs/progressao.md`, morrem na 26.2. Qualquer portagem futura tem de ser para
+`docs/progression.md`, morrem na 26.2. Qualquer portagem futura tem de ser para
 26.1.
 
 ## 4. As classes

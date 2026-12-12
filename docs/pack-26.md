@@ -77,7 +77,7 @@ são All Rights Reserved, e o dono decidiu não pedir autorização.
 - **O YUNG's Better End Island** sobrevive, ao contrário do que eu tinha escrito:
   tem build NeoForge 26.1. A arena do dragão continua a poder ser mudada.
 - **O trabalho de progressão feito até aqui.** As quests ainda não existem, mas o
-  plano de chefes do `progressao.md` fica sem efeito.
+  plano de chefes do `progression.md` fica sem efeito.
 
 ## 6. Riscos
 
