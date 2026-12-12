@@ -1,16 +1,16 @@
-# Fase 1 das sidequests: relatório
+# Phase 1 of the sidequests: report
 
-Executado a 2026-12-09 sobre o pack `bombom-0.0.3` (Minecraft 1.20.1, Forge
-47.4.28). Fase 1 do plano em `docs/sidequests.md`: ligar o Bountiful e o Realm
-RPG ao FTB Quests com um capítulo novo e sete quests. Nada foi corrido em jogo,
-nenhum mundo foi aberto e nada foi sincronizado com a instância.
+Run on 2026-12-09 over the pack `bombom-0.0.3` (Minecraft 1.20.1, Forge
+47.4.28). Phase 1 of the plan in `docs/sidequests.md`: wiring Bountiful and Realm
+RPG to FTB Quests with a new chapter and seven quests. Nothing was run in game,
+no world was opened and nothing was synced with the instance.
 
-## Ficheiros criados
+## Files created
 
-| Ficheiro (dentro de `bombom-0.0.3\`) | Bytes | O que é |
+| File (inside `bombom-0.0.3\`) | Bytes | What it is |
 |---|---|---|
-| `overrides\mods\realmrpg_quests-0.1.1-forge-1.20.1.jar` | 981 055 | cópia de `.backups\jars-manuais\`, SHA1 igual (`72aee7d0…`) |
-| `overrides\config\ftbquests\chapters\sidequests.snbt` | 1 143 | capítulo novo |
+| `overrides\mods\realmrpg_quests-0.1.1-forge-1.20.1.jar` | 981 055 | copy of `.backups\jars-manuais\`, same SHA1 (`72aee7d0…`) |
+| `overrides\config\ftbquests\chapters\sidequests.snbt` | 1 143 | new chapter |
 | `overrides\config\ftbquests\quests\side_1.snbt` | 744 | quest 1 |
 | `overrides\config\ftbquests\quests\side_2.snbt` | 836 | quest 2 |
 | `overrides\config\ftbquests\quests\side_3.snbt` | 595 | quest 3 |
@@ -19,92 +19,92 @@ nenhum mundo foi aberto e nada foi sincronizado com a instância.
 | `overrides\config\ftbquests\quests\side_6.snbt` | 622 | quest 6 |
 | `overrides\config\ftbquests\quests\side_7.snbt` | 546 | quest 7 |
 
-## Ficheiro modificado
+## File modified
 
-| Ficheiro | O que mudou |
+| File | What changed |
 |---|---|
-| `overrides\config\ftbquests\lang\pt_br.snbt` | acrescentadas as entradas do capítulo (`chapter.C1D2E3F405162738.title` e `.chapter_subtitle`), das 7 quests (`title`, `quest_subtitle`, `quest_desc`) e das 7 tarefas (`task.<id>.title`). O resto do ficheiro não mudou: 136 linhas antes, 148 entradas agora. |
+| `overrides\config\ftbquests\lang\pt_br.snbt` | added the entries of the chapter (`chapter.C1D2E3F405162738.title` and `.chapter_subtitle`), of the 7 quests (`title`, `quest_subtitle`, `quest_desc`) and of the 7 tasks (`task.<id>.title`). The rest of the file did not change: 136 lines before, 148 entries now. |
 
-## Capítulo
+## Chapter
 
-`sidequests.snbt`, id `C1D2E3F405162738`, título "Sidequests - Contratos e
-Encontros", icon `minecraft:writable_book`, `order_index: 5` (a seguir aos cinco
-tiers), `group: ""`, sem `dependencies`. Duas colunas: A (Bountiful) em `x = 0`
-e B (Realm RPG) em `x = 6`. A primeira quest de cada coluna não depende de nada,
-portanto nenhum tier é exigido e nenhum tier depende disto.
+`sidequests.snbt`, id `C1D2E3F405162738`, title "Sidequests - Contratos e
+Encontros", icon `minecraft:writable_book`, `order_index: 5` (right after the five
+tiers), `group: ""`, no `dependencies`. Two columns: A (Bountiful) at `x = 0`
+and B (Realm RPG) at `x = 6`. The first quest of each column depends on nothing,
+so no tier is required and no tier depends on this.
 
-## Conteúdo das sete quests
+## Contents of the seven quests
 
-Coluna A, Bountiful, ícones `bountiful:*`:
+Column A, Bountiful, icons `bountiful:*`:
 
-| Ficheiro | Id | Título (pt-BR) | Tarefa | Recompensa |
+| File | Id | Title (pt-BR) | Task | Reward |
 |---|---|---|---|---|
-| `side_1` | `5D0E1F2A3B4C5D60` | O quadro de contratos | `checkmark` (o jogador confirma que encontrou o quadro) | 8 esmeraldas + 1 `bountiful:decree` |
-| `side_2` | `5D0E1F2A3B4C5D61` | Primeiro contrato | `item` `bountiful:bounty` ×1, `consume_items: false` | 8 `farmersdelight:cooked_bacon` + 2 `farmersdelight:hamburger` + 4 esmeraldas |
-| `side_3` | `5D0E1F2A3B4C5D62` | Contratos a sério | `stat` `minecraft:talked_to_villager`, `value: 10` | XP 200 |
+| `side_1` | `5D0E1F2A3B4C5D60` | The contract board | `checkmark` (the player confirms they found the board) | 8 emeralds + 1 `bountiful:decree` |
+| `side_2` | `5D0E1F2A3B4C5D61` | First contract | `item` `bountiful:bounty` ×1, `consume_items: false` | 8 `farmersdelight:cooked_bacon` + 2 `farmersdelight:hamburger` + 4 emeralds |
+| `side_3` | `5D0E1F2A3B4C5D62` | Contracts for real | `stat` `minecraft:talked_to_villager`, `value: 10` | XP 200 |
 
-Coluna B, Realm RPG:
+Column B, Realm RPG:
 
-| Ficheiro | Id | Título (pt-BR) | Tarefa | Recompensa |
+| File | Id | Title (pt-BR) | Task | Reward |
 |---|---|---|---|---|
-| `side_4` | `6E1F2A3B4C5D6E70` | Um NPC pelo mundo | `item` `realmrpg_quests:quest_book` ×1, `consume_items: false` | XP 100 |
-| `side_5` | `6E1F2A3B4C5D6E71` | Primeira quest concluida | `advancement` `realmrpg_quests:complete_quest`, `criterion: ""` | 16 esmeraldas |
-| `side_6` | `6E1F2A3B4C5D6E72` | Dez quests | `advancement` `realmrpg_quests:complete_10_quests` | 2 `cataclysm:ancient_metal_ingot` (**sugestão**, ver abaixo) |
-| `side_7` | `6E1F2A3B4C5D6E73` | Cem quests | `advancement` `realmrpg_quests:complete_100_quests` | XP 1000 |
+| `side_4` | `6E1F2A3B4C5D6E70` | An NPC around the world | `item` `realmrpg_quests:quest_book` ×1, `consume_items: false` | XP 100 |
+| `side_5` | `6E1F2A3B4C5D6E71` | First quest completed | `advancement` `realmrpg_quests:complete_quest`, `criterion: ""` | 16 emeralds |
+| `side_6` | `6E1F2A3B4C5D6E72` | Ten quests | `advancement` `realmrpg_quests:complete_10_quests` | 2 `cataclysm:ancient_metal_ingot` (**suggestion**, see below) |
+| `side_7` | `6E1F2A3B4C5D6E73` | One hundred quests | `advancement` `realmrpg_quests:complete_100_quests` | XP 1000 |
 
-Cadeia: `side_1 → side_2 → side_3` e `side_4 → side_5 → side_6 → side_7`. Sem
-dependências cruzadas entre as duas colunas.
+Chain: `side_1 → side_2 → side_3` and `side_4 → side_5 → side_6 → side_7`. No
+cross dependencies between the two columns.
 
-Ids de tarefa `5D0E1F2A3B4C5E01…E03` e `6E1F2A3B4C5E70…E73`, ids de recompensa
-`5D0E1F2A3B4C5F01…F06` e `6E1F2A3B4C5F70…F73`. Conferido por script: nenhum id
-de 16 dígitos hex se repete fora dos pares esperados (id da quest no capítulo e
-no ficheiro da quest).
+Task ids `5D0E1F2A3B4C5E01…E03` and `6E1F2A3B4C5E70…E73`, reward ids
+`5D0E1F2A3B4C5F01…F06` and `6E1F2A3B4C5F70…F73`. Checked by script: no 16-digit hex
+id repeats outside the expected pairs (the id of the quest in the chapter and
+in the quest file).
 
-## Provas feitas fora do jogo
+## Proof made outside the game
 
-- Todos os 43 ficheiros `.snbt` de `quests\` e os 6 de `chapters\` passam um
-  parser SNBT escrito para isto: chaves duplicadas, `:` em falta, listas e
-  compostos fechados, nada de lixo no fim. Saída: `failures: 0`.
-- O `lang\pt_br.snbt` lê-se como pares chave/valor: 148 entradas, sem chaves
-  repetidas, e as 7 quests têm `title`, `quest_subtitle` e `quest_desc`.
-- Os campos usados em cada tarefa foram lidos do jar `ftb-quests-forge-2001.4.22.jar`
-  com `javap`: `CheckmarkTask` não tem campos, `ItemTask` usa `item`/`count`/
-  `consume_items`, `StatTask` usa `stat`/`value`, `AdvancementTask` usa
-  `advancement`/`criterion`, `XPReward` usa `xp`.
-- Os ids de conquista existem no jar do Realm RPG: `complete_quest`,
+- All 43 `.snbt` files of `quests\` and the 6 of `chapters\` pass an SNBT
+  parser written for this: duplicate keys, missing `:`, closed lists and
+  compounds, no garbage at the end. Output: `failures: 0`.
+- The `lang\pt_br.snbt` reads as key/value pairs: 148 entries, no repeated
+  keys, and the 7 quests have `title`, `quest_subtitle` and `quest_desc`.
+- The fields used in each task were read from the jar `ftb-quests-forge-2001.4.22.jar`
+  with `javap`: `CheckmarkTask` has no fields, `ItemTask` uses `item`/`count`/
+  `consume_items`, `StatTask` uses `stat`/`value`, `AdvancementTask` uses
+  `advancement`/`criterion`, `XPReward` uses `xp`.
+- The advancement ids exist in the Realm RPG jar: `complete_quest`,
   `complete_10_quests`, `complete_100_quests`.
-- Os itens existem nos jars do pack: `bountiful:bounty`, `bountiful:decree`,
+- The items exist in the pack's jars: `bountiful:bounty`, `bountiful:decree`,
   `bountiful:bountyboard`, `realmrpg_quests:quest_book`,
   `farmersdelight:cooked_bacon`, `farmersdelight:hamburger`,
   `cataclysm:ancient_metal_ingot`.
 
-## Coisas a decidir pelo owner
+## Things for the owner to decide
 
-1. **Recompensa da `side_6`.** O plano deixou-a em aberto. Ficou
-   `cataclysm:ancient_metal_ingot` ×2, que é um material raro de verdade do pack
-   (L_Ender's Cataclysm) e não um item de progressão. Trocar é uma linha em
+1. **Reward of `side_6`.** The plan left it open. It stayed
+   `cataclysm:ancient_metal_ingot` ×2, which is a genuinely rare material of the pack
+   (L_Ender's Cataclysm) and not a progression item. Changing it is one line in
    `side_6.snbt`.
-2. **`side_3`.** O plano dava duas opções para a tarefa. Ficou
-   `minecraft:talked_to_villager` com `value: 10` (dez aldeões falados, contagem
-   cumulativa). A alternativa era contar contratos entregues, mas o Bountiful não
-   expõe estatística própria e teria de passar por uma conquista dele.
-3. **Texto do capítulo.** O FTB Quests do 1.20.1 (`2001.4.22`) guarda o texto
-   dentro dos próprios SNBT e não lê `config\ftbquests\lang\*.snbt` — isso só
-   entrou no 1.21 (`2100.1.0`, commit `8cd3f90` da FTBTeam). Por isso as 7 quests
-   têm `title`, `subtitle` e `description` escritos no próprio ficheiro, e o
-   `lang\pt_br.snbt` fica como espelho para quem quiser portar o pack. Se o owner
-   preferir só uma das duas fontes, é apagar uma delas; manter as duas não
-   estraga nada.
+2. **`side_3`.** The plan gave two options for the task. It stayed
+   `minecraft:talked_to_villager` with `value: 10` (ten villagers talked to, cumulative
+   count). The alternative was to count contracts delivered, but Bountiful does not
+   expose a statistic of its own and it would have to go through an advancement of its own.
+3. **Text of the chapter.** FTB Quests for 1.20.1 (`2001.4.22`) keeps the text
+   inside the SNBT files themselves and does not read `config\ftbquests\lang\*.snbt` — that only
+   came in 1.21 (`2100.1.0`, commit `8cd3f90` of FTBTeam). That is why the 7 quests
+   have `title`, `subtitle` and `description` written in the file itself, and the
+   `lang\pt_br.snbt` stays as a mirror for whoever wants to port the pack. If the owner
+   prefers only one of the two sources, it is a matter of deleting one of them; keeping both
+   breaks nothing.
 
-## O que não foi tocado
+## What was not touched
 
-- `bombom-0.0.3\manifest.json` — data de modificação 2026-12-08 00:32, anterior a
-  esta sessão. O Realm RPG entra como jar local, como o Advancement Portals e o
-  Aether, e não como entrada no manifest.
+- `bombom-0.0.3\manifest.json` — modification date 2026-12-08 00:32, before
+  this session. Realm RPG enters as a local jar, like Advancement Portals and
+  Aether, and not as an entry in the manifest.
 - `.backups\gerar-datapack-olho.py`, `.backups\gerar-trancas.py`,
-  `.backups\sincronizar-instancia.py`, `.backups\gerar-zip.py` — datas de
-  modificação 2026-12-07/08, todas anteriores a esta sessão.
+  `.backups\sincronizar-instancia.py`, `.backups\gerar-zip.py` — modification
+  dates 2026-12-07/08, all before this session.
 - `config\paxi\datapacks\bombom-gates\`, `config\advancement_portals-common.toml`,
   `options.txt`, `modlist.html`.
-- Nada foi copiado para a instância do OffPrism e nenhum zip foi gerado: ficam
-  para o orchestrator, depois da revisão.
+- Nothing was copied to the OffPrism instance and no zip was generated: they are left
+  to the orchestrator, after the review.

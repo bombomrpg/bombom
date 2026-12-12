@@ -1,99 +1,99 @@
-# Chefes por ID
+# Bosses by ID
 
-Inventário medido a 2026-12-07, lendo as chaves `entity.<mod>.<id>` dos ficheiros
-`lang/en_us.json` dentro dos jars da instância. Não é memória nem documentação de
-mod: é o que os jars dizem.
+Inventory measured on 2026-12-07, reading the `entity.<mod>.<id>` keys from the
+`lang/en_us.json` files inside the instance's jars. It is not memory nor mod
+documentation: it is what the jars say.
 
-A coluna "Onde" mede bioma, estrutura, dimensão e o tier proposto. O tier segue a
-dimensão: Overworld = tier 1, Nether = tier 2, End = tier 5. O que não está
-provado pelos jars fica marcado "a confirmar em jogo".
+The "Where" column measures biome, structure, dimension and the proposed tier. The
+tier follows the dimension: Overworld = tier 1, Nether = tier 2, End = tier 5. What
+is not proven by the jars is marked "to confirm in game".
 
-Serve para escrever as quests.
+It serves to write the quests.
 
 ## Bosses'Rise (`block_factorys_bosses`)
 
-O mod com mais chefes utilizáveis. Estrutura própria para cada um.
+The mod with the most usable bosses. Its own structure for each one.
 
-| ID | Nome | Onde |
+| ID | Name | Where |
 |---|---|---|
-| `block_factorys_bosses:infernal_dragon` | Ashlord, The Infernal Dragon | dragon_tower / plains, jungle, savanna, swamp e outros / Overworld / tier 1 |
+| `block_factorys_bosses:infernal_dragon` | Ashlord, The Infernal Dragon | dragon_tower / plains, jungle, savanna, swamp and others / Overworld / tier 1 |
 | `block_factorys_bosses:kraken` | Nerakyss, The Kraken | kraken_ship / deep ocean / Overworld / tier 1 |
 | `block_factorys_bosses:sandworm` | Sirok, The Sandworm | sandworm_nest / desert / Overworld / tier 1 |
 | `block_factorys_bosses:underworld_knight` | Helvar, the Underworld Knight | underworld_arena / nether_wastes, soul_sand_valley / Nether / tier 2 |
 | `block_factorys_bosses:yeti` | Skor, The Yeti | yeti_hideout / snowy_plains / Overworld / tier 1 |
-| `block_factorys_bosses:pirate_captain` | Pirate Captain, minichefe de estrutura | sem estrutura própria medida / a confirmar em jogo |
+| `block_factorys_bosses:pirate_captain` | Pirate Captain, structure miniboss | no measured structure of its own / to confirm in game |
 
-Tem 41 entidades registadas ao todo, mas a maioria são partes e projéteis
-(`kraken_tentacle`, `rift_projectile`, `ice_spike`, `cage`). Só as seis acima são
-alvos de quest.
+It has 41 entity keys in total, but most are parts and projectiles
+(`kraken_tentacle`, `rift_projectile`, `ice_spike`, `cage`). Only the six above are
+quest targets.
 
 ## H's bosses (`hs_bosses`)
 
-| ID | Nome | Onde |
+| ID | Name | Where |
 |---|---|---|
-| `hs_bosses:sand_warrior` | Sand Warrior | sand_warrior_arena / desert / Overworld / tier 1 (minichefe) |
+| `hs_bosses:sand_warrior` | Sand Warrior | sand_warrior_arena / desert / Overworld / tier 1 (miniboss) |
 
-Um chefe só, e é um nome pequeno para um tier. Serve como mini-chefe.
+A single boss, and a small name for a tier. It serves as a miniboss.
 
 ## L_Ender's Cataclysm (`cataclysm`)
 
-102 entidades, das quais cerca de uma dúzia são chefes. Os nomes não seguem
-padrão, por isso a lista sai da leitura directa e não de uma busca por palavras.
+102 entities, of which about a dozen are bosses. The names do not follow a
+pattern, so the list comes from direct reading and not from a word search.
 
-| ID | Nota | Onde |
+| ID | Note | Where |
 |---|---|---|
-| `cataclysm:the_leviathan` | chefe do oceano, estrutura própria | sunken_city / deep ocean / Overworld / tier 1 |
-| `cataclysm:ignis` | chefe do Nether, estrutura própria | burning_arena / nether_wastes / Nether / tier 2 (estrutura a confirmar em jogo) |
-| `cataclysm:the_harbinger` | chefe, estrutura própria | ancient_factory / underground (is_underground) / Overworld / tier 1 |
-| `cataclysm:maledictus` | chefe, estrutura própria | frosted_prison / snowy_plains / Overworld / tier 1 |
-| `cataclysm:ancient_remnant` | chefe, deserto | cursed_pyramid / desert / Overworld / tier 1 |
-| `cataclysm:ender_guardian` | chefe, é o guardião do portal do End | ruined_citadel / end_highlands, end_midlands / End / tier 5 (estrutura a confirmar em jogo) |
-| `cataclysm:netherite_monstrosity` | chefe, Nether | soul_black_smith / crimson_forest, nether_wastes, soul_sand_valley, warped_forest / Nether / tier 2 |
-| `cataclysm:scylla` | chefe, oceano | não confirmado / oceano / a confirmar em jogo |
-| `cataclysm:the_prowler` | chefe | não medido / a confirmar em jogo |
-| `cataclysm:the_watcher` | chefe | não medido / a confirmar em jogo |
-| `cataclysm:kobolediator` | mini-chefe | desert_site / desert / Overworld / tier 1 (minichefe) |
-| `cataclysm:wadjet` | mini-chefe | não medido / a confirmar em jogo |
+| `cataclysm:the_leviathan` | ocean boss, own structure | sunken_city / deep ocean / Overworld / tier 1 |
+| `cataclysm:ignis` | Nether boss, own structure | burning_arena / nether_wastes / Nether / tier 2 (structure to confirm in game) |
+| `cataclysm:the_harbinger` | boss, own structure | ancient_factory / underground (is_underground) / Overworld / tier 1 |
+| `cataclysm:maledictus` | boss, own structure | frosted_prison / snowy_plains / Overworld / tier 1 |
+| `cataclysm:ancient_remnant` | boss, desert | cursed_pyramid / desert / Overworld / tier 1 |
+| `cataclysm:ender_guardian` | boss, it is the guardian of the End portal | ruined_citadel / end_highlands, end_midlands / End / tier 5 (structure to confirm in game) |
+| `cataclysm:netherite_monstrosity` | boss, Nether | soul_black_smith / crimson_forest, nether_wastes, soul_sand_valley, warped_forest / Nether / tier 2 |
+| `cataclysm:scylla` | boss, ocean | not confirmed / ocean / to confirm in game |
+| `cataclysm:the_prowler` | boss | not measured / to confirm in game |
+| `cataclysm:the_watcher` | boss | not measured / to confirm in game |
+| `cataclysm:kobolediator` | miniboss | desert_site / desert / Overworld / tier 1 (miniboss) |
+| `cataclysm:wadjet` | miniboss | not measured / to confirm in game |
 
-O `ender_guardian` é o que interessa ao tier 5: se ele guarda o portal do End,
-o tier 5 ganha um chefe antes do dragão.
+The `ender_guardian` is the one that matters for tier 5: if it guards the End
+portal, tier 5 gains a boss before the dragon.
 
 ## Mowzie's Mobs (`mowziesmobs`)
 
-| ID | Nome | Onde |
+| ID | Name | Where |
 |---|---|---|
-| `mowziesmobs:ferrous_wroughtnaut` | Ferrous Wroughtnaut | wrought_chamber / biomas overworld (has_mowzie_structure) / Overworld / tier 1 |
-| `mowziesmobs:frostmaw` | Frostmaw | frostmaw_spawn / biomas overworld (has_mowzie_structure) / Overworld / tier 1 |
-| `mowziesmobs:umvuthi` | Umvuthi, the Sunbird | umvuthana_grove / biomas overworld (has_mowzie_structure) / Overworld / tier 1 |
-| `mowziesmobs:naga` | Naga, mini-chefe | monastery / biomas overworld (has_mowzie_structure) / Overworld / tier 1 (minichefe) |
+| `mowziesmobs:ferrous_wroughtnaut` | Ferrous Wroughtnaut | wrought_chamber / overworld biomes (has_mowzie_structure) / Overworld / tier 1 |
+| `mowziesmobs:frostmaw` | Frostmaw | frostmaw_spawn / overworld biomes (has_mowzie_structure) / Overworld / tier 1 |
+| `mowziesmobs:umvuthi` | Umvuthi, the Sunbird | umvuthana_grove / overworld biomes (has_mowzie_structure) / Overworld / tier 1 |
+| `mowziesmobs:naga` | Naga, miniboss | monastery / overworld biomes (has_mowzie_structure) / Overworld / tier 1 (miniboss) |
 
 ## Alex's Caves (`alexscaves`)
 
-92 entidades, mas só três com cara de chefe:
+92 entities, but only three with a boss face:
 
-| ID | Nome | Onde |
+| ID | Name | Where |
 |---|---|---|
-| `alexscaves:atlatitan` | Atlatitan | abyssal_chasm / caverna Overworld / tier 1 (estrutura a confirmar em jogo) |
-| `alexscaves:relicheirus` | Relicheirus | candy_cavity / caverna Overworld / tier 1 (estrutura a confirmar em jogo) |
-| `alexscaves:luxtructosaurus` | aparece só numa mensagem, confirmar em jogo | não confirmado / a confirmar em jogo |
+| `alexscaves:atlatitan` | Atlatitan | abyssal_chasm / Overworld cave / tier 1 (structure to confirm in game) |
+| `alexscaves:relicheirus` | Relicheirus | candy_cavity / Overworld cave / tier 1 (structure to confirm in game) |
+| `alexscaves:luxtructosaurus` | appears only in a message, confirm in game | not confirmed / to confirm in game |
 
 ## Aquamirae (`aquamirae`)
 
-| ID | Nome | Onde |
+| ID | Name | Where |
 |---|---|---|
-| `aquamirae:captain_cornelia` | Captain Cornelia | pirate_outpost / pirate_ship / ice_maze / Overworld (oceano) / tier 1 |
-| `aquamirae:maze_mother` | Maze Mother | não confirmado / a confirmar em jogo |
-| `aquamirae:shipbreaker` | Shipbreaker, a confirmar | não confirmado / a confirmar em jogo |
+| `aquamirae:captain_cornelia` | Captain Cornelia | pirate_outpost / pirate_ship / ice_maze / Overworld (ocean) / tier 1 |
+| `aquamirae:maze_mother` | Maze Mother | not confirmed / to confirm in game |
+| `aquamirae:shipbreaker` | Shipbreaker, to confirm | not confirmed / to confirm in game |
 
-## O que falta medir
+## What is left to measure
 
-1. **Onde cada um nasce.** Feito para os boss com estrutura própria medida. Resta
-   confirmar em jogo: `pirate_captain`, `ignis`, `ender_guardian`, `scylla`,
+1. **Where each one spawns.** Done for the boss with a measured structure of its
+   own. What is left is to confirm in game: `pirate_captain`, `ignis`, `ender_guardian`, `scylla`,
    `the_prowler`, `the_watcher`, `wadjet`, `atlatitan`, `relicheirus`,
    `luxtructosaurus`, `maze_mother`, `shipbreaker`.
-2. **Qual é o tier de cada um.** O tier segue a dimensão: Overworld = 1, Nether =
-   2, End = 5. O `ignis` e o `netherite_monstrosity` são claramente do tier 2.
-3. **O `luxtructosaurus` e o `shipbreaker`.** Não têm chave de entidade limpa, por
-   isso ficam em dúvida até se ver em jogo.
-4. **O Twilight Forest e o Aether** têm progressão de chefes própria e não entram
-   nesta lista: já são, por si, o conteúdo dos tiers 3 e 4.
+2. **What the tier of each one is.** The tier follows the dimension: Overworld = 1, Nether =
+   2, End = 5. The `ignis` and the `netherite_monstrosity` are clearly tier 2.
+3. **The `luxtructosaurus` and the `shipbreaker`.** They have no clean entity key, so
+   they stay in doubt until they are seen in game.
+4. **The Twilight Forest and the Aether** have their own boss progression and do not enter
+   this list: they already are, by themselves, the content of tiers 3 and 4.
