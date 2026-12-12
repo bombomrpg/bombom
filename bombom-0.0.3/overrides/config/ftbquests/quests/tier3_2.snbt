@@ -1,0 +1,29 @@
+{
+	id: "9000000000000002"
+	dependencies: ["9000000000000001"]
+	icon: "twilightforest:twilight_oak_log"
+	x: 0.0d
+	y: 3.0d
+	shape: "circle"
+	size: 1.0d
+	tasks: [
+		{
+			id: "9000000000000201"
+			type: "kill"
+			entity: "twilightforest:naga"
+			value: 1
+		}
+	]
+	rewards: [
+		{
+			id: "9000000000000303"
+			type: "item"
+			item: { count: 1, id: "minecraft:diamond" }
+		}
+		{
+			id: "9000000000000304"
+			type: "xp"
+			xp: 200
+		}
+	]
+}

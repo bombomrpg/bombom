@@ -1,0 +1,29 @@
+{
+	id: "394A5B6C7D8E9FA0"
+	dependencies: ["28394A5B6C7D8E9F"]
+	icon: "minecraft:packed_ice"
+	x: 0.0d
+	y: 24.0d
+	shape: "circle"
+	size: 1.0d
+	tasks: [
+		{
+			id: "A100000000000009"
+			type: "kill"
+			entity: "mowziesmobs:frostmaw"
+			value: 1
+		}
+	]
+	rewards: [
+		{
+			id: "B100000000000011"
+			type: "item"
+			item: { count: 4, id: "minecraft:packed_ice" }
+		}
+		{
+			id: "B100000000000012"
+			type: "xp"
+			xp: 300
+		}
+	]
+}

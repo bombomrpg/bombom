@@ -1,0 +1,406 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Definições de equipamento do Better Weaponry",
+  "type": "object",
+  "properties": {
+    "format_version": {
+      "type": "integer",
+      "minimum": 1.0,
+      "maximum": 1.0,
+      "title": "Versão do formato",
+      "description": "Versão do formato do ficheiro. Deixa em 1.\nIntervalo: 1 a 1 · Predefinição: 1",
+      "default": 1
+    },
+    "replace_vanilla_gear": {
+      "type": "boolean",
+      "title": "Substituir equipamento vanilla (saque, trocas)",
+      "description": "true: saque e aldeões dão as versões do mod em vez do item vanilla.\nPredefinição: true",
+      "default": true
+    },
+    "loot_upgrade_chance": {
+      "type": "number",
+      "minimum": 0.0,
+      "maximum": 100.0,
+      "title": "Probabilidade de material melhor no saque",
+      "description": "No saque, a partir da madeira, probabilidade em % de passar ao material seguinte (ouro, pedra, ferro, diamante, netherite). Sorteada de novo a cada etapa.\nIntervalo: 0 a 100 · Predefinição: 20",
+      "default": 20.0
+    },
+    "enchanted_book_chance": {
+      "type": "number",
+      "minimum": 0.0,
+      "maximum": 100.0,
+      "title": "Probabilidade de livro encantado em baús",
+      "description": "Probabilidade em % de um baú do Nether ou do End ter um livro com um encantamento do mod.\nIntervalo: 0 a 100 · Predefinição: 20",
+      "default": 20.0
+    },
+    "projectile_speed_multipliers": {
+      "type": "object",
+      "properties": {
+        "wooden": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "stone": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "iron": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "golden": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "diamond": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "netherite": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "steel": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "bronze": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "silver": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "lead": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "nickel": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "aluminum": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "electrum": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "constantan": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "osmium": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "refined_obsidian": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "refined_glowstone": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "invar": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "signalum": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "lumium": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "enderium": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "brass": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "andesite_alloy": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "manasteel": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "elementium": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "terrasteel": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "ironwood": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "steeleaf": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "knightmetal": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "fiery": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "certus_quartz": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "fluix": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "zanite": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "gravitite": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "warden": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "dragonbone": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "fire_dragonsteel": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "ice_dragonsteel": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "lightning_dragonsteel": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "cobalt": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "manyullyn": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "allthemodium": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "vibranium": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "unobtainium": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "ignitium": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "cursium": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "cloggrum": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "froststeel": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "utherium": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "forgotten": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        }
+      },
+      "additionalProperties": {
+        "type": "number",
+        "minimum": 0.1,
+        "maximum": 5.0
+      },
+      "title": "Velocidade dos projéteis por material",
+      "description": "Multiplicador da velocidade dos projéteis de arcos e bestas, por ID do material, ex.: {\"iron\": 1.2}. O dano da flecha depende desta velocidade: 1 é o arco vanilla, o de pedra. Materiais não listados usam o seu multiplicador de dano menos 0,34.\nIntervalo: 0.1 a 5"
+    },
+    "projectile_speed_cap": {
+      "type": "number",
+      "minimum": 0.1,
+      "maximum": 5.0,
+      "title": "Velocidade máxima dos projéteis",
+      "description": "Multiplicador máximo de velocidade, seja qual for o material. O dano da flecha depende da velocidade: isto mantém materiais de mods muito fortes sob controlo.\nIntervalo: 0.1 a 5 · Predefinição: 2",
+      "default": 2.0
+    },
+    "golden_draw_time": {
+      "type": "number",
+      "minimum": 0.1,
+      "maximum": 1.0,
+      "title": "Tempo de puxada do ouro",
+      "description": "Tempo de puxada ou carga de arcos e bestas de ouro em relação ao vanilla. 0,5: duas vezes mais rápido.\nIntervalo: 0.1 a 1 · Predefinição: 0.5",
+      "default": 0.5
+    },
+    "shurikens": {
+      "type": "object",
+      "properties": {
+        "throw_speed": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0,
+          "title": "Velocidade de lançamento",
+          "description": "Velocidade de um shuriken de pedra. Uma flecha totalmente puxada voa a 3. O dano depende da velocidade.\nIntervalo: 0.1 a 5 · Predefinição: 2",
+          "default": 2.0
+        },
+        "base_damage": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 20.0,
+          "title": "Dano base",
+          "description": "Multiplicado pela velocidade no impacto e arredondado para cima. Uma flecha tem 2.\nIntervalo: 0 a 20 · Predefinição: 1.5",
+          "default": 1.5
+        },
+        "cooldown_seconds": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 10.0,
+          "title": "Intervalo entre lançamentos",
+          "description": "Tempo até poder lançar este shuriken de novo, em segundos.\nIntervalo: 0 a 10 · Predefinição: 0.6",
+          "default": 0.6
+        }
+      },
+      "patternProperties": {
+        "^_": {}
+      },
+      "additionalProperties": false,
+      "title": "Shurikens",
+      "description": "Definições dos shurikens. Cada lançamento gasta 1 de durabilidade, apanhá-lo devolve-a. O material muda a velocidade, como nos arcos."
+    },
+    "mobs": {
+      "type": "object",
+      "properties": {
+        "upgrade_chance": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 100.0,
+          "title": "Probabilidade de material melhor",
+          "description": "Probabilidade em % de passar ao material seguinte, sorteada a cada etapa e 1,5 vezes maior em Difícil. Limitado a ferro no Overworld, diamante no Nether e no End, um nível a mais em Difícil (não no End).\nIntervalo: 0 a 100 · Predefinição: 9.5",
+          "default": 9.5
+        },
+        "modded_weapon_chance": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 100.0,
+          "title": "Probabilidade de arma do mod",
+          "description": "Probabilidade em % de uma arma ou ferramenta vanilla de um mob hostil se tornar uma arma do mod. 0: os mobs mantêm as armas vanilla.\nIntervalo: 0 a 100 · Predefinição: 50",
+          "default": 50.0
+        },
+        "dual_wield_chance": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 100.0,
+          "title": "Probabilidade de duas armas",
+          "description": "Entre os mobs com arma do mod, probabilidade em % de ter uma em cada mão. A arma da mão secundária nunca é largada.\nIntervalo: 0 a 100 · Predefinição: 5",
+          "default": 5.0
+        },
+        "ninja_skeleton_chance": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 100.0,
+          "title": "Probabilidade de esqueleto ninja",
+          "description": "Probabilidade em % de um esqueleto lançar shurikens em vez de disparar com o arco.\nIntervalo: 0 a 100 · Predefinição: 5",
+          "default": 5.0
+        },
+        "captain_shield": {
+          "type": "boolean",
+          "title": "Escudos dos capitães",
+          "description": "true: capitães de patrulhas e invasões transportam um escudo do mod na mão secundária. Nunca é largado.\nPredefinição: true",
+          "default": true
+        }
+      },
+      "patternProperties": {
+        "^_": {}
+      },
+      "additionalProperties": false,
+      "title": "Mobs",
+      "description": "Armas e comportamento dos mobs. Não há mais mobs armados que no vanilla: só um mob que receberia uma arma ou ferramenta vanilla pode receber uma arma do mod em vez disso."
+    },
+    "$schema": {
+      "type": "string"
+    }
+  },
+  "patternProperties": {
+    "^_": {}
+  },
+  "additionalProperties": false
+}

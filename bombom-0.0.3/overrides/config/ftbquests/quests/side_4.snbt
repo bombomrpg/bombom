@@ -1,0 +1,30 @@
+{
+	id: "6E1F2A3B4C5D6E70"
+	dependencies: [ ]
+	title: "Um NPC pelo mundo"
+	subtitle: "Obtenha o diario de quests"
+	description: [
+		"O Realm RPG espalha casas de NPC pelo Overworld. Obtenha o diario de quests do mod (tecla J) para comecar a acompanhar os encontros."
+	]
+	icon: "realmrpg_quests:quest_book"
+	x: 6.0d
+	y: 0.0d
+	shape: "circle"
+	size: 1.0d
+	tasks: [
+		{
+			id: "6E1F2A3B4C5E70"
+			type: "item"
+			item: { count: 1, id: "realmrpg_quests:quest_book" }
+			count: 1L
+			consume_items: false
+		}
+	]
+	rewards: [
+		{
+			id: "6E1F2A3B4C5F70"
+			type: "xp"
+			xp: 100
+		}
+	]
+}

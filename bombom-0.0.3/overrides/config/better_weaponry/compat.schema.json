@@ -1,0 +1,43 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Definições de compatibilidade do Better Weaponry.",
+  "type": "object",
+  "properties": {
+    "format_version": {
+      "type": "integer",
+      "minimum": 1.0,
+      "maximum": 1.0,
+      "title": "Versão do formato",
+      "description": "Não alteres este valor.\nIntervalo: 1 a 1 · Predefinição: 1",
+      "default": 1
+    },
+    "reach_enabled": {
+      "type": "boolean",
+      "title": "Alcance das armas",
+      "description": "Cada arma usa o seu próprio alcance. Também se desativa quando um mod da lista abaixo é carregado.\nPredefinição: true",
+      "default": true
+    },
+    "balance_abilities": {
+      "type": "boolean",
+      "title": "Equilibrar habilidades",
+      "description": "Com o Combat Ascended, as armas com habilidades causam um pouco menos de dano.\nPredefinição: false",
+      "default": false
+    },
+    "reach_disabled_by_mods": {
+      "type": "array",
+      "maxItems": 64,
+      "items": {
+        "type": "string"
+      },
+      "title": "Mods com alcance próprio",
+      "description": "Se um destes mods estiver carregado, as armas deixam de aplicar o seu alcance. Com Combat Ascended, Better Combat ou Epic Fight, a linha Alcance de ataque da dica fica a cargo deles.\nExemplos: bettercombat, combat_reforged, epicfight"
+    },
+    "$schema": {
+      "type": "string"
+    }
+  },
+  "patternProperties": {
+    "^_": {}
+  },
+  "additionalProperties": false
+}

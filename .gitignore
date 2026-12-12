@@ -1,0 +1,24 @@
+# Generated archives belong to releases, never to git history.
+*.zip
+
+# Local launcher / syncthing / agent scratch.
+.sync/
+.freebuff/
+
+# Mod jars travel as release assets, not as blobs in history.
+*.jar
+
+# Files the game rewrites on its own.
+bombom-0.0.3/overrides/config/juxtui/panoramas/
+bombom-0.0.3/overrides/config/collections_of_optimizations/warm-classes.txt
+
+# Superseded exports stay outside git.
+bombom-0.0.1/
+
+# OS noise.
+Thumbs.db
+desktop.ini
+
+# Local scratch: dated copies, one-off scripts, API caches, the CurseForge key.
+# The scripts still in use live in tools/.
+.backups/

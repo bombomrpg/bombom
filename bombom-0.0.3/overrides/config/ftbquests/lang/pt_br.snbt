@@ -1,0 +1,170 @@
+chapter.A1B2C3D4E5F60718.title: "Tier 1 - Overworld"
+
+quest.B1C2D3E4F5061728.title: "Primeiros passos"
+quest.B1C2D3E4F5061728.quest_subtitle: "Inicie a jornada"
+quest.B1C2D3E4F5061728.quest_desc: [ "Reuna os primeiros recursos e aprenda as bases do pack." ]
+
+quest.C2D3E4F506172839.title: "Mesa de skills"
+quest.C2D3E4F506172839.quest_subtitle: "Fabrique sua primeira mesa"
+quest.C2D3E4F506172839.quest_desc: [ "Obtenha uma mesa de crafting para desbloquear a mesa de skills do Pufferfish." ]
+
+quest.D3E4F5061728394A.title: "Primeiro chefe"
+quest.D3E4F5061728394A.quest_subtitle: "Derrote um monstro"
+quest.D3E4F5061728394A.quest_desc: [ "Mate qualquer monstro hostil para provar que esta pronto para o combate." ]
+
+quest.E4F5061728394A5B.title: "Sandworm do deserto"
+quest.E4F5061728394A5B.quest_subtitle: "Derrote o Sirok"
+quest.E4F5061728394A5B.quest_desc: [ "Enfrente o Sandworm no seu ninho no deserto." ]
+
+quest.F5061728394A5B6C.title: "Yeti da neve"
+quest.F5061728394A5B6C.quest_subtitle: "Derrote o Skor"
+quest.F5061728394A5B6C.quest_desc: [ "Enfrente o Yeti no seu esconderijo na neve." ]
+
+quest.061728394A5B6C7D.title: "Kraken do oceano"
+quest.061728394A5B6C7D.quest_subtitle: "Derrote o Nerakyss"
+quest.061728394A5B6C7D.quest_desc: [ "Enfrente o Kraken na estrutura de naufragio no oceano profundo." ]
+
+quest.1728394A5B6C7D8E.title: "Infernal Dragon"
+quest.1728394A5B6C7D8E.quest_subtitle: "Derrote o Ashlord"
+quest.1728394A5B6C7D8E.quest_desc: [ "Suba a torre do dragao e derrote o Infernal Dragon." ]
+
+quest.28394A5B6C7D8E9F.title: "Ferrous Wroughtnaut"
+quest.28394A5B6C7D8E9F.quest_subtitle: "Derrote o golem de ferro"
+quest.28394A5B6C7D8E9F.quest_desc: [ "Enfrente o Ferrous Wroughtnaut na sua camara." ]
+
+quest.394A5B6C7D8E9FA0.title: "Frostmaw"
+quest.394A5B6C7D8E9FA0.quest_subtitle: "Derrote o mestre do gelo"
+quest.394A5B6C7D8E9FA0.quest_desc: [ "Enfrente o Frostmaw no seu ponto de aparecimento." ]
+
+quest.4A5B6C7D8E9FA0B1.title: "Umvuthi, o Passaro do Sol"
+quest.4A5B6C7D8E9FA0B1.quest_subtitle: "Derrote o Umvuthi"
+quest.4A5B6C7D8E9FA0B1.quest_desc: [ "Enfrente o Umvuthi no seu bosque." ]
+
+quest.5B6C7D8E9FA0B1C2.title: "Capita Cornelia"
+quest.5B6C7D8E9FA0B1C2.quest_subtitle: "Derrote a pirata"
+quest.5B6C7D8E9FA0B1C2.quest_desc: [ "Enfrente a Capita Cornelia no seu acampamento pirata." ]
+
+quest.6C7D8E9FA0B1C2D3.title: "Fecho do tier 1"
+quest.6C7D8E9FA0B1C2D3.quest_subtitle: "Abra o Nether"
+quest.6C7D8E9FA0B1C2D3.quest_desc: [ "Depois de todos os chefes obrigatórios, receba a chave do Nether." ]
+
+chapter.8000000000000100.title: "Tier 2 - Nether"
+chapter.9000000000000100.title: "Tier 3 - Twilight Forest"
+chapter.A000000000000100.title: "Tier 4 - Aether"
+chapter.B000000000000100.title: "Tier 5 - End"
+
+quest.8000000000000001.title: "Entrar no Nether"
+quest.8000000000000001.quest_subtitle: "Use a chave do Nether"
+quest.8000000000000001.quest_desc: [ "Com a conquista do tier 1, entre no Nether." ]
+quest.8000000000000002.title: "Igni, o chefe do Nether"
+quest.8000000000000002.quest_subtitle: "Derrote o Igni"
+quest.8000000000000002.quest_desc: [ "Enfrente o Igni na arena do Nether." ]
+quest.8000000000000003.title: "Monstruosidade de Netherite"
+quest.8000000000000003.quest_subtitle: "Derrote a Monstruosidade"
+quest.8000000000000003.quest_desc: [ "Enfrente a Monstruosidade de Netherite na forja negra." ]
+quest.8000000000000004.title: "Wither"
+quest.8000000000000004.quest_subtitle: "Derrote o Wither"
+quest.8000000000000004.quest_desc: [ "Invoca e mate o Wither." ]
+quest.8000000000000005.title: "Fecho do tier 2"
+quest.8000000000000005.quest_subtitle: "Abra o Twilight Forest"
+quest.8000000000000005.quest_desc: [ "Depois dos chefes do Nether, receba a chave do Twilight Forest." ]
+
+quest.9000000000000001.title: "Entrar no Twilight Forest"
+quest.9000000000000001.quest_subtitle: "Use a chave do Twilight"
+quest.9000000000000001.quest_desc: [ "Com a conquista do tier 2, entre no Twilight Forest." ]
+quest.9000000000000002.title: "Naga"
+quest.9000000000000002.quest_subtitle: "Derrote a Naga"
+quest.9000000000000002.quest_desc: [ "Enfrente a Naga no seu santuário." ]
+quest.9000000000000003.title: "Twilight Lich"
+quest.9000000000000003.quest_subtitle: "Derrote o Lich"
+quest.9000000000000003.quest_desc: [ "Enfrente o Twilight Lich na sua torre." ]
+quest.9000000000000004.title: "Hydra"
+quest.9000000000000004.quest_subtitle: "Derrote a Hidra"
+quest.9000000000000004.quest_desc: [ "Enfrente a Hidra no seu pântano." ]
+quest.9000000000000005.title: "Ur-Ghast"
+quest.9000000000000005.quest_subtitle: "Derrote o Ur-Ghast"
+quest.9000000000000005.quest_desc: [ "Enfrente o Ur-Ghast nos céus do Crepúsculo." ]
+quest.9000000000000006.title: "Alpha Yeti"
+quest.9000000000000006.quest_subtitle: "Derrote o Yeti Alfa"
+quest.9000000000000006.quest_desc: [ "Enfrente o Yeti Alfa na sua toca de gelo." ]
+quest.9000000000000007.title: "Snow Queen"
+quest.9000000000000007.quest_subtitle: "Derrote a Rainha da Neve"
+quest.9000000000000007.quest_desc: [ "Enfrente a Rainha da Neve no seu castelo." ]
+quest.9000000000000008.title: "Fecho do tier 3"
+quest.9000000000000008.quest_subtitle: "Abra o Aether"
+quest.9000000000000008.quest_desc: [ "Depois dos chefes do Crepúsculo, receba a chave do Aether." ]
+
+quest.A000000000000001.title: "Entrar no Aether"
+quest.A000000000000001.quest_subtitle: "Use a chave do Aether"
+quest.A000000000000001.quest_desc: [ "Com a conquista do tier 3, entre no Aether." ]
+quest.A000000000000002.title: "Slider"
+quest.A000000000000002.quest_subtitle: "Derrote o Slider"
+quest.A000000000000002.quest_desc: [ "Enfrente o Slider no Aether." ]
+quest.A000000000000003.title: "Valkyrie Queen"
+quest.A000000000000003.quest_subtitle: "Derrote a Rainha Valquíria"
+quest.A000000000000003.quest_desc: [ "Enfrente a Valquíria Rainha no seu palácio." ]
+quest.A000000000000004.title: "Sun Spirit"
+quest.A000000000000004.quest_subtitle: "Derrote o Espírito do Sol"
+quest.A000000000000004.quest_desc: [ "Enfrente o Espírito do Sol nas nuvens." ]
+quest.A000000000000005.title: "Fecho do tier 4"
+quest.A000000000000005.quest_subtitle: "Abra o End"
+quest.A000000000000005.quest_desc: [ "Depois dos chefes do Aether, receba a chave do End e 20 olhos de ender." ]
+
+quest.B000000000000001.title: "Entrar no End"
+quest.B000000000000001.quest_subtitle: "Use a chave do End"
+quest.B000000000000001.quest_desc: [ "Com a conquista do tier 4, entre no End." ]
+quest.B000000000000002.title: "Ender Guardian"
+quest.B000000000000002.quest_subtitle: "Derrote o Guardião do End"
+quest.B000000000000002.quest_desc: [ "Enfrente o Ender Guardian na cidadela do End." ]
+quest.B000000000000003.title: "Ender Dragon"
+quest.B000000000000003.quest_subtitle: "Derrote o Dragão do End"
+quest.B000000000000003.quest_desc: [ "Mate o Dragão do End e vença o pack." ]
+quest.B000000000000004.title: "Pós-jogo"
+quest.B000000000000004.quest_subtitle: "Campeão do pack"
+quest.B000000000000004.quest_desc: [ "Depois do dragão, receba o título de campeão e pontos livres." ]
+
+chapter.C1D2E3F405162738.title: "Sidequests - Contratos e Encontros"
+chapter.C1D2E3F405162738.chapter_subtitle: [ "Atividades opcionais do pack: contratos do Bountiful e encontros do Realm RPG." ]
+
+quest.5D0E1F2A3B4C5D60.title: "O quadro de contratos"
+quest.5D0E1F2A3B4C5D60.quest_subtitle: "Encontre um quadro do Bountiful numa aldeia"
+quest.5D0E1F2A3B4C5D60.quest_desc: [ "Procure uma aldeia e localize o quadro de contratos do Bountiful. Depois confirme aqui que o encontrou.", "O quadro fica num gazebo da aldeia e existe em planicies, savana, neve, taiga e deserto. Nao bloqueia nenhum tier do pack." ]
+quest.5D0E1F2A3B4C5D61.title: "Primeiro contrato"
+quest.5D0E1F2A3B4C5D61.quest_subtitle: "Aceite um contrato do quadro"
+quest.5D0E1F2A3B4C5D61.quest_desc: [ "Aceite um contrato no quadro de uma aldeia e traga o papel do contrato para a mochila. Nao precisa de o entregar para esta quest contar." ]
+quest.5D0E1F2A3B4C5D62.title: "Contratos a sério"
+quest.5D0E1F2A3B4C5D62.quest_subtitle: "Fale com 10 aldeões"
+quest.5D0E1F2A3B4C5D62.quest_desc: [ "Contratos vivem das aldeias: fale com 10 aldeões para conhecer as profissões que tem para oferecer.", "Conte com os aldeões com que ja falou neste mundo, a estatistica e cumulativa." ]
+
+quest.6E1F2A3B4C5D6E70.title: "Um NPC pelo mundo"
+quest.6E1F2A3B4C5D6E70.quest_subtitle: "Obtenha o diário de quests"
+quest.6E1F2A3B4C5D6E70.quest_desc: [ "O Realm RPG espalha casas de NPC pelo Overworld. Obtenha o diário de quests do mod (tecla J) para começar a acompanhar os encontros." ]
+quest.6E1F2A3B4C5D6E71.title: "Primeira quest concluida"
+quest.6E1F2A3B4C5D6E71.quest_subtitle: "Conclua uma quest de NPC"
+quest.6E1F2A3B4C5D6E71.quest_desc: [ "Fale com um NPC do Realm RPG, aceite a quest que ele lhe der e cumpra o objetivo. Uma quest de cada vez, como o mod pede." ]
+quest.6E1F2A3B4C5D6E72.title: "Dez quests"
+quest.6E1F2A3B4C5D6E72.quest_subtitle: "Conclua 10 quests de NPC"
+quest.6E1F2A3B4C5D6E72.quest_desc: [ "Dez quests concluidas no Realm RPG. Os NPCs nao repetem a mesma quest seguida, por isso rode entre angler, cook e monster hunter." ]
+quest.6E1F2A3B4C5D6E73.title: "Cem quests"
+quest.6E1F2A3B4C5D6E73.quest_subtitle: "Conclua 100 quests de NPC"
+quest.6E1F2A3B4C5D6E73.quest_desc: [ "A meta longa do Realm RPG: cem quests concluidas. A recompensa e XP a serio para gastar no Pufferfish." ]
+
+task.5D0E1F2A3B4C5E01.title: "Encontrei um quadro de contratos"
+task.5D0E1F2A3B4C5E02.title: "Tenha um contrato do Bountiful"
+task.5D0E1F2A3B4C5E03.title: "Fale com 10 aldeoes"
+task.6E1F2A3B4C5E70.title: "Obtenha o diario de quests"
+task.6E1F2A3B4C5E71.title: "Conclua uma quest do Realm RPG"
+task.6E1F2A3B4C5E72.title: "Conclua 10 quests do Realm RPG"
+task.6E1F2A3B4C5E73.title: "Conclua 100 quests do Realm RPG"
+
+task.A100000000000001.title: "Obtenha um tronco de carvalho"
+task.A100000000000002.title: "Obtenha uma mesa de crafting"
+task.A100000000000003.title: "Mate um zumbi"
+task.A100000000000004.title: "Mate o Sandworm"
+task.A100000000000005.title: "Mate o Yeti"
+task.A100000000000006.title: "Mate o Kraken"
+task.A100000000000007.title: "Mate o Infernal Dragon"
+task.A100000000000008.title: "Mate o Ferrous Wroughtnaut"
+task.A100000000000009.title: "Mate o Frostmaw"
+task.A10000000000000A.title: "Mate o Umvuthi"
+task.A10000000000000B.title: "Mate a Capita Cornelia"

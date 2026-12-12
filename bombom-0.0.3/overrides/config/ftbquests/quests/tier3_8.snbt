@@ -1,0 +1,18 @@
+{
+	id: "9000000000000008"
+	dependencies: ["9000000000000007"]
+	icon: "minecraft:comparator"
+	x: 0.0d
+	y: 21.0d
+	shape: "circle"
+	size: 1.0d
+	tasks: [ ]
+	rewards: [
+		{
+			id: "900000000000030F"
+			type: "command"
+			command: "/advancement grant @p modpackbombom:tier4_aether"
+			permission_level: 1
+		}
+	]
+}

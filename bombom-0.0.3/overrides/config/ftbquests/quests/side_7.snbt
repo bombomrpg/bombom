@@ -1,0 +1,29 @@
+{
+	id: "6E1F2A3B4C5D6E73"
+	dependencies: ["6E1F2A3B4C5D6E72"]
+	title: "Cem quests"
+	subtitle: "Conclua 100 quests de NPC"
+	description: [
+		"A meta longa do Realm RPG: cem quests concluidas. A recompensa e XP a serio para gastar no Pufferfish."
+	]
+	icon: "minecraft:experience_bottle"
+	x: 6.0d
+	y: 9.0d
+	shape: "circle"
+	size: 1.0d
+	tasks: [
+		{
+			id: "6E1F2A3B4C5E73"
+			type: "advancement"
+			advancement: "realmrpg_quests:complete_100_quests"
+			criterion: ""
+		}
+	]
+	rewards: [
+		{
+			id: "6E1F2A3B4C5F73"
+			type: "xp"
+			xp: 1000
+		}
+	]
+}

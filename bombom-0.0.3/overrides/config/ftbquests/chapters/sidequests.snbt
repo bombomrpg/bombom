@@ -1,0 +1,22 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "sidequests"
+	group: ""
+	icon: { id: "minecraft:writable_book" }
+	id: "C1D2E3F405162738"
+	title: "Sidequests - Contratos e Encontros"
+	description: [ "Capitulo opcional do ModpackBombom. Contratos do Bountiful e encontros do Realm RPG, sem depender dos cinco tiers e sem bloquear nada." ]
+	images: [ ]
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{ id: "5D0E1F2A3B4C5D60" dependencies: [ ] x: 0.0d y: 0.0d shape: "circle" size: 1.0d }
+		{ id: "5D0E1F2A3B4C5D61" dependencies: ["5D0E1F2A3B4C5D60"] x: 0.0d y: 3.0d shape: "circle" size: 1.0d }
+		{ id: "5D0E1F2A3B4C5D62" dependencies: ["5D0E1F2A3B4C5D61"] x: 0.0d y: 6.0d shape: "circle" size: 1.0d }
+		{ id: "6E1F2A3B4C5D6E70" dependencies: [ ] x: 6.0d y: 0.0d shape: "circle" size: 1.0d }
+		{ id: "6E1F2A3B4C5D6E71" dependencies: ["6E1F2A3B4C5D6E70"] x: 6.0d y: 3.0d shape: "circle" size: 1.0d }
+		{ id: "6E1F2A3B4C5D6E72" dependencies: ["6E1F2A3B4C5D6E71"] x: 6.0d y: 6.0d shape: "circle" size: 1.0d }
+		{ id: "6E1F2A3B4C5D6E73" dependencies: ["6E1F2A3B4C5D6E72"] x: 6.0d y: 9.0d shape: "circle" size: 1.0d }
+	]
+}

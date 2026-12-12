@@ -1,0 +1,30 @@
+{
+	id: "B1C2D3E4F5061728"
+	dependencies: [ ]
+	icon: "minecraft:oak_log"
+	x: 0.0d
+	y: 0.0d
+	shape: "circle"
+	size: 1.0d
+	tasks: [
+		{
+			id: "A100000000000001"
+			type: "item"
+			item: { count: 1, id: "minecraft:oak_log" }
+			count: 1L
+			consume_items: true
+		}
+	]
+	rewards: [
+		{
+			id: "B100000000000001"
+			type: "item"
+			item: { count: 4, id: "minecraft:oak_planks" }
+		}
+		{
+			id: "B100000000000002"
+			type: "xp"
+			xp: 100
+		}
+	]
+}

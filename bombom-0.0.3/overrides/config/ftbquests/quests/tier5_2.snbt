@@ -1,0 +1,29 @@
+{
+	id: "B000000000000002"
+	dependencies: ["B000000000000001"]
+	icon: "minecraft:diamond"
+	x: 0.0d
+	y: 3.0d
+	shape: "circle"
+	size: 1.0d
+	tasks: [
+		{
+			id: "B000000000000021"
+			type: "kill"
+			entity: "cataclysm:ender_guardian"
+			value: 1
+		}
+	]
+	rewards: [
+		{
+			id: "B000000000000033"
+			type: "item"
+			item: { count: 1, id: "minecraft:diamond" }
+		}
+		{
+			id: "B000000000000034"
+			type: "xp"
+			xp: 400
+		}
+	]
+}

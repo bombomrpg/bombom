@@ -1,0 +1,32 @@
+{
+    "forca": {
+        "x": -100,
+        "y": -100,
+        "definition": "forca",
+        "root": true
+    },
+    "destreza": {
+        "x": -100,
+        "y": 100,
+        "definition": "destreza",
+        "root": true
+    },
+    "constituicao": {
+        "x": 0,
+        "y": 0,
+        "definition": "constituicao",
+        "root": true
+    },
+    "inteligencia": {
+        "x": 100,
+        "y": -100,
+        "definition": "inteligencia",
+        "root": true
+    },
+    "fe": {
+        "x": 100,
+        "y": 100,
+        "definition": "fe",
+        "root": true
+    }
+}

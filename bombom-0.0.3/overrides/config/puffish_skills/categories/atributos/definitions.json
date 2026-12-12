@@ -1,0 +1,107 @@
+{
+    "forca": {
+        "title": "Força",
+        "description": "Dano de corpo a corpo e de arma pesada.",
+        "icon": {
+            "type": "item",
+            "data": {
+                "item": "minecraft:iron_sword"
+            }
+        },
+        "cost": 1,
+        "rewards": [
+            {
+                "type": "puffish_skills:attribute",
+                "data": {
+                    "attribute": "minecraft:generic.attack_damage",
+                    "value": 1.0,
+                    "operation": "add"
+                }
+            }
+        ]
+    },
+    "destreza": {
+        "title": "Destreza",
+        "description": "Velocidade de ataque, alcance e dano de arco.",
+        "icon": {
+            "type": "item",
+            "data": {
+                "item": "minecraft:bow"
+            }
+        },
+        "cost": 1,
+        "rewards": [
+            {
+                "type": "puffish_skills:attribute",
+                "data": {
+                    "attribute": "minecraft:generic.attack_speed",
+                    "value": 0.05,
+                    "operation": "multiply_base"
+                }
+            }
+        ]
+    },
+    "constituicao": {
+        "title": "Constituição",
+        "description": "Vida máxima e resistência a dano.",
+        "icon": {
+            "type": "item",
+            "data": {
+                "item": "minecraft:shield"
+            }
+        },
+        "cost": 1,
+        "rewards": [
+            {
+                "type": "puffish_skills:attribute",
+                "data": {
+                    "attribute": "minecraft:generic.max_health",
+                    "value": 2.0,
+                    "operation": "add"
+                }
+            }
+        ]
+    },
+    "inteligencia": {
+        "title": "Inteligência",
+        "description": "Dano de feitiço e recarga de feitiço.",
+        "icon": {
+            "type": "item",
+            "data": {
+                "item": "minecraft:enchanted_book"
+            }
+        },
+        "cost": 1,
+        "rewards": [
+            {
+                "type": "puffish_skills:attribute",
+                "data": {
+                    "attribute": "spell_power:arcane",
+                    "value": 0.05,
+                    "operation": "multiply_base"
+                }
+            }
+        ]
+    },
+    "fe": {
+        "title": "Fé",
+        "description": "Cura, duração de efeito e dano sagrado.",
+        "icon": {
+            "type": "item",
+            "data": {
+                "item": "minecraft:golden_apple"
+            }
+        },
+        "cost": 1,
+        "rewards": [
+            {
+                "type": "puffish_skills:attribute",
+                "data": {
+                    "attribute": "spell_power:healing",
+                    "value": 0.05,
+                    "operation": "multiply_base"
+                }
+            }
+        ]
+    }
+}

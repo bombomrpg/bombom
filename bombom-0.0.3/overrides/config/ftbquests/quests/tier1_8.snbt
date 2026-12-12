@@ -1,0 +1,29 @@
+{
+	id: "28394A5B6C7D8E9F"
+	dependencies: ["1728394A5B6C7D8E"]
+	icon: "minecraft:iron_axe"
+	x: 0.0d
+	y: 21.0d
+	shape: "circle"
+	size: 1.0d
+	tasks: [
+		{
+			id: "A100000000000008"
+			type: "kill"
+			entity: "mowziesmobs:ferrous_wroughtnaut"
+			value: 1
+		}
+	]
+	rewards: [
+		{
+			id: "B10000000000000F"
+			type: "item"
+			item: { count: 1, id: "minecraft:iron_axe" }
+		}
+		{
+			id: "B100000000000010"
+			type: "xp"
+			xp: 300
+		}
+	]
+}

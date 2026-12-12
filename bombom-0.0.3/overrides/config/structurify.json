@@ -1,0 +1,40 @@
+{
+  "config_version": "2.0.43",
+  "config_datetime": "2026-11-15_07-40-02",
+  "general": {
+    "prevent_structure_overlap": true,
+    "enable_global_spacing_and_separation_modifier": true,
+    "global_spacing_and_separation_modifier": 0.8
+  },
+  "structure_namespaces": [
+    {
+      "name": "global",
+      "enable_min_distance_from_world_center": true,
+      "min_distance_from_world_center": 50
+    },
+    {
+      "name": "minecraft",
+      "override_global_distance_from_world_center": true,
+      "enable_min_distance_from_world_center": true,
+      "min_distance_from_world_center": 50
+    }
+  ],
+  "structures": [],
+  "structure_sets": [
+    {
+      "name": "betterend:end_bridge",
+      "structure_weights": {
+        "betterend:end_bridge": 3
+      }
+    },
+    {
+      "name": "minecraft:jungle_temples",
+      "frequency": 0.81900007
+    },
+    {
+      "name": "minecraft:villages",
+      "override_global_spacing_and_separation_modifier": true
+    }
+  ],
+  "structure_template_pools": []
+}

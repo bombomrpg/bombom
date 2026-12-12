@@ -1,0 +1,15 @@
+{
+    "title": "Atributos",
+    "description": "Um ponto por nivel. Cada no gasta um ponto e sobe um atributo.",
+    "icon": {
+        "type": "item",
+        "data": {
+            "item": "minecraft:experience_bottle"
+        }
+    },
+    "background": "textures/gui/advancements/backgrounds/end.png",
+    "unlocked_by_default": true,
+    "starting_points": 1,
+    "exclusive_root": false,
+    "erase_on_death": false
+}

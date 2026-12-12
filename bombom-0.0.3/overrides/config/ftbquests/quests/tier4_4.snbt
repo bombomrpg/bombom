@@ -1,0 +1,29 @@
+{
+	id: "A000000000000004"
+	dependencies: ["A000000000000003"]
+	icon: "minecraft:glowstone_dust"
+	x: 0.0d
+	y: 9.0d
+	shape: "circle"
+	size: 1.0d
+	tasks: [
+		{
+			id: "A000000000000023"
+			type: "kill"
+			entity: "aether:sun_spirit"
+			value: 1
+		}
+	]
+	rewards: [
+		{
+			id: "A000000000000037"
+			type: "item"
+			item: { count: 1, id: "minecraft:netherite_ingot" }
+		}
+		{
+			id: "A000000000000038"
+			type: "xp"
+			xp: 400
+		}
+	]
+}

@@ -1,0 +1,29 @@
+{
+	id: "D3E4F5061728394A"
+	dependencies: ["C2D3E4F506172839"]
+	icon: "minecraft:zombie_head"
+	x: 0.0d
+	y: 6.0d
+	shape: "circle"
+	size: 1.0d
+	tasks: [
+		{
+			id: "A100000000000003"
+			type: "kill"
+			entity: "minecraft:zombie"
+			value: 1
+		}
+	]
+	rewards: [
+		{
+			id: "B100000000000005"
+			type: "item"
+			item: { count: 4, id: "minecraft:cooked_beef" }
+		}
+		{
+			id: "B100000000000006"
+			type: "xp"
+			xp: 100
+		}
+	]
+}

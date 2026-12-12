@@ -1,0 +1,29 @@
+{
+	id: "9000000000000003"
+	dependencies: ["9000000000000002"]
+	icon: "minecraft:diamond"
+	x: 0.0d
+	y: 6.0d
+	shape: "circle"
+	size: 1.0d
+	tasks: [
+		{
+			id: "9000000000000202"
+			type: "kill"
+			entity: "twilightforest:twilight_lich"
+			value: 1
+		}
+	]
+	rewards: [
+		{
+			id: "9000000000000305"
+			type: "item"
+			item: { count: 1, id: "minecraft:diamond" }
+		}
+		{
+			id: "9000000000000306"
+			type: "xp"
+			xp: 300
+		}
+	]
+}

@@ -1,0 +1,22 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:ender_eye"
+    },
+    "title": {
+      "text": "O Fim abre"
+    },
+    "description": {
+      "text": "Fechaste o Aether e tens os olhos. O Fim espera."
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "concedida_pela_quest": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

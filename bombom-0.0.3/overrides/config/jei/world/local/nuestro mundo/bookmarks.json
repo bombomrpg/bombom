@@ -1,0 +1,6 @@
+[
+  {"version":1},
+  {"type":"item_stack","value":"{Count:1b,id:\"minecraft:cobblestone\"}"},
+  {"type":"item_stack","value":"{Count:1b,id:\"minecraft:birch_planks\"}"},
+  {"type":"item_stack","value":"{Count:1b,id:\"minecraft:moss_block\"}"}
+]

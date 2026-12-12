@@ -1,0 +1,29 @@
+{
+	id: "E4F5061728394A5B"
+	dependencies: ["D3E4F5061728394A"]
+	icon: "minecraft:iron_sword"
+	x: 0.0d
+	y: 9.0d
+	shape: "circle"
+	size: 1.0d
+	tasks: [
+		{
+			id: "A100000000000004"
+			type: "kill"
+			entity: "block_factorys_bosses:sandworm"
+			value: 1
+		}
+	]
+	rewards: [
+		{
+			id: "B100000000000007"
+			type: "item"
+			item: { count: 1, id: "minecraft:iron_sword" }
+		}
+		{
+			id: "B100000000000008"
+			type: "xp"
+			xp: 200
+		}
+	]
+}

@@ -1,0 +1,22 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:oak_sapling"
+    },
+    "title": {
+      "text": "A Floresta do Crepusculo abre"
+    },
+    "description": {
+      "text": "Sobreviveste ao Nether. A floresta aceita-te."
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "concedida_pela_quest": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

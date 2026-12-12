@@ -1,0 +1,22 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:flint_and_steel"
+    },
+    "title": {
+      "text": "O Nether abre"
+    },
+    "description": {
+      "text": "Fechaste o primeiro tier. O portal do Nether deixa passar."
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "concedida_pela_quest": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

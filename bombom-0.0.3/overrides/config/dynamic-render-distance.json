@@ -1,0 +1,30 @@
+{
+  # Enable or disable Dynamic Render Distance
+  "enabled": true,
+
+  # Show render distance changes in the action bar
+  "showMessages": false,
+
+  # FPS you want to keep (30-240). Capped automatically by VSync, your framerate limit and inactive windows
+  "targetFps": 144,
+
+  # Tolerance in % below the target before the distance is lowered (5-30)
+  # The distance goes up again when FPS reach 97% of the target
+  "tolerancePercent": 15,
+
+  # Never go below this render distance (2-32). The maximum is your own render distance
+  "minRenderDistance": 6,
+
+  # Most chunks removed at once (1-8). The drop follows how far FPS are below the target
+  # (about 1 chunk per 7% under the target) and slides one chunk at a time
+  "maxDecreaseStep": 8,
+
+  # Advanced: ticks between FPS checks (20 ticks = 1 second, minimum 20)
+  "checkIntervalTicks": 100,
+
+  # Advanced: wait after each change, in ticks (minimum 40). FPS measured while waiting are ignored
+  "cooldownTicks": 200,
+
+  # Advanced: chunks added when FPS are high enough (1-8)
+  "increaseStep": 1
+}

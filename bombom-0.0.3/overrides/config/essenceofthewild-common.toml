@@ -1,0 +1,11 @@
+
+[cheese_maker]
+	#How many seconds the cheese maker takes to turn one sheep milk bucket into sheep cheese.
+	#Range: 1 ~ 86400
+	process_seconds = 300
+
+[nest]
+	#How many minutes nest eggs take to hatch.
+	#Range: 1 ~ 1440
+	hatch_minutes = 8
+

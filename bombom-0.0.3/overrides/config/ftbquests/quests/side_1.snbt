@@ -1,0 +1,33 @@
+{
+	id: "5D0E1F2A3B4C5D60"
+	dependencies: [ ]
+	title: "O quadro de contratos"
+	subtitle: "Encontre um quadro do Bountiful numa aldeia"
+	description: [
+		"Procure uma aldeia e localize o quadro de contratos do Bountiful. Depois confirme aqui que o encontrou."
+		"O quadro fica num gazebo da aldeia e existe em planicies, savana, neve, taiga e deserto. Nao bloqueia nenhum tier do pack."
+	]
+	icon: "bountiful:bountyboard"
+	x: 0.0d
+	y: 0.0d
+	shape: "circle"
+	size: 1.0d
+	tasks: [
+		{
+			id: "5D0E1F2A3B4C5E01"
+			type: "checkmark"
+		}
+	]
+	rewards: [
+		{
+			id: "5D0E1F2A3B4C5F01"
+			type: "item"
+			item: { count: 8, id: "minecraft:emerald" }
+		}
+		{
+			id: "5D0E1F2A3B4C5F02"
+			type: "item"
+			item: { count: 1, id: "bountiful:decree" }
+		}
+	]
+}

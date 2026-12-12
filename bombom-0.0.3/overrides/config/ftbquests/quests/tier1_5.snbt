@@ -1,0 +1,29 @@
+{
+	id: "F5061728394A5B6C"
+	dependencies: ["E4F5061728394A5B"]
+	icon: "minecraft:leather_boots"
+	x: 0.0d
+	y: 12.0d
+	shape: "circle"
+	size: 1.0d
+	tasks: [
+		{
+			id: "A100000000000005"
+			type: "kill"
+			entity: "block_factorys_bosses:yeti"
+			value: 1
+		}
+	]
+	rewards: [
+		{
+			id: "B100000000000009"
+			type: "item"
+			item: { count: 1, id: "minecraft:leather_boots" }
+		}
+		{
+			id: "B10000000000000A"
+			type: "xp"
+			xp: 200
+		}
+	]
+}

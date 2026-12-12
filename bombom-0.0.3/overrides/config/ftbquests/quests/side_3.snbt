@@ -1,0 +1,30 @@
+{
+	id: "5D0E1F2A3B4C5D62"
+	dependencies: ["5D0E1F2A3B4C5D61"]
+	title: "Contratos a serio"
+	subtitle: "Fale com 10 aldeoes"
+	description: [
+		"Contratos vivem das aldeias: fale com 10 aldeoes para conhecer as profissoes que tem para oferecer."
+		"Conta com os aldeoes com que ja falou neste mundo, a estatistica e cumulativa."
+	]
+	icon: "minecraft:emerald"
+	x: 0.0d
+	y: 6.0d
+	shape: "circle"
+	size: 1.0d
+	tasks: [
+		{
+			id: "5D0E1F2A3B4C5E03"
+			type: "stat"
+			stat: "minecraft:talked_to_villager"
+			value: 10
+		}
+	]
+	rewards: [
+		{
+			id: "5D0E1F2A3B4C5F06"
+			type: "xp"
+			xp: 200
+		}
+	]
+}

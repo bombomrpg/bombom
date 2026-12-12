@@ -1,0 +1,29 @@
+{
+	id: "A000000000000003"
+	dependencies: ["A000000000000002"]
+	icon: "minecraft:diamond"
+	x: 0.0d
+	y: 6.0d
+	shape: "circle"
+	size: 1.0d
+	tasks: [
+		{
+			id: "A000000000000022"
+			type: "kill"
+			entity: "aether:valkyrie_queen"
+			value: 1
+		}
+	]
+	rewards: [
+		{
+			id: "A000000000000035"
+			type: "item"
+			item: { count: 1, id: "minecraft:diamond" }
+		}
+		{
+			id: "A000000000000036"
+			type: "xp"
+			xp: 300
+		}
+	]
+}

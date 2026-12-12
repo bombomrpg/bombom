@@ -1,0 +1,22 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:feather"
+    },
+    "title": {
+      "text": "O Aether abre"
+    },
+    "description": {
+      "text": "Fechaste a floresta. O ceu deixa entrar."
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "concedida_pela_quest": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

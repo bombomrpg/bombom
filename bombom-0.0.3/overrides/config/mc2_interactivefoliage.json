@@ -1,0 +1,11 @@
+{
+  "gpuRenderer": true,
+  "gpuDistance": "performance",
+  "wavingFoliage": false,
+  "wavingLeaves": true,
+  "weatherWind": false,
+  "weatherWindDistance": "half",
+  "wavingIntensity": 0.6,
+  "defaultRadiusApplied": true,
+  "windWalls": []
+}
