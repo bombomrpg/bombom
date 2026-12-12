@@ -1,395 +1,395 @@
-# Mods do ModpackBombom
+# Mods of ModpackBombom
 
-Análise dos 269 itens declarados no pack bombom-0.0.2: 236 mods, 6 shaders e 27 pacotes de textura.
-Minecraft 1.20.1, Forge 47.4.28, Java 17. O manifest declara 264 ficheiros.
+Analysis of the 269 items declared in the pack bombom-0.0.2: 236 mods, 6 shaders and 27 texture packs.
+Minecraft 1.20.1, Forge 47.4.28, Java 17. The manifest declares 264 files.
 
-Análise feita a 2026-12-06 a partir de:
+Analysis made on 2026-12-06 from:
 
-- `bombom-0.0.2/manifest.json`, que declara os ficheiros por `projectID` e `fileID`;
-- `bombom-0.0.2/modlist.html`, que dá o nome, o autor e o link de cada item;
-- a API pública do Modrinth, para a descrição de 226 dos itens originais;
-- a página do CurseForge, para os 37 originais que só existem lá;
-- a página do CurseForge e a API do Modrinth, para os 6 mods que entraram na 0.0.2.
+- `bombom-0.0.2/manifest.json`, which declares the files by `projectID` and `fileID`;
+- `bombom-0.0.2/modlist.html`, which gives the name, the author and the link of each item;
+- the public Modrinth API, for the description of 226 of the original items;
+- the CurseForge page, for the 37 originals that only exist there;
+- the CurseForge page and the Modrinth API, for the 6 mods that came in 0.0.2.
 
-Uma linha por item: nome, autor e o que faz. A categoria é a função principal;
-um mod que serve a duas coisas aparece naquela que mais pesa no pack.
+One line per item: name, author and what it does. The category is the main function;
+a mod that serves two things appears in the one that weighs most in the pack.
 
-## Resumo por categoria
+## Summary by category
 
-| Categoria | Itens |
+| Category | Items |
 |---|---:|
-| Otimização e performance | 24 |
-| RPG: classes, magia e progressão | 12 |
-| Armas, armaduras e equipamento | 10 |
-| Combate e mecânicas de luta | 3 |
-| Criaturas e chefes | 26 |
-| Estruturas e dungeons | 21 |
-| Biomas, dimensões e geração do mundo | 10 |
-| Agricultura, comida e bebida | 6 |
-| Utilidade, inventário e transporte | 18 |
-| Construção, decoração e mobília | 5 |
-| Interface, HUD e ferramentas | 10 |
-| Visual, imersão e animações | 18 |
-| Bibliotecas e APIs | 60 |
-| Compatibilidade e correções | 13 |
+| Optimization and performance | 24 |
+| RPG: classes, magic and progression | 12 |
+| Weapons, armour and equipment | 10 |
+| Combat and fighting mechanics | 3 |
+| Creatures and bosses | 26 |
+| Structures and dungeons | 21 |
+| Biomes, dimensions and world generation | 10 |
+| Farming, food and drink | 6 |
+| Utility, inventory and transport | 18 |
+| Building, decoration and furniture | 5 |
+| Interface, HUD and tools | 10 |
+| Visuals, immersion and animations | 18 |
+| Libraries and APIs | 60 |
+| Compatibility and fixes | 13 |
 | Shaders | 6 |
 | Resource packs | 27 |
 | **Total** | **269** |
 
-## O que este pack é
+## What this pack is
 
-Um pack de RPG e exploração, não um pack técnico. A espinha é a série RPG
-do daedelus (Better Combat, Wizards, Archers, Paladins & Priests, Rogues &
-Warriors, Skill Tree, Jewelry, Relics, Runes) com as classes extra do
-Fichteee (Berserker, Elemental Wizards, Forcemaster, Witcher). Por cima
-disso, muito conteúdo de mundo e de chefes: YUNG's, Moog's, Towns and Towers,
+An RPG and exploration pack, not a technical pack. The backbone is the RPG series
+of daedelus (Better Combat, Wizards, Archers, Paladins & Priests, Rogues &
+Warriors, Skill Tree, Jewelry, Relics, Runes) with the extra classes of
+Fichteee (Berserker, Elemental Wizards, Forcemaster, Witcher). On top
+of that, a lot of world and boss content: YUNG's, Moog's, Towns and Towers,
 Structory, Mowzie's Mobs, L_Ender's Cataclysm, Bosses of Mass Destruction,
-Bosses'Rise, Bosses Oddities, e os biomas do Terralith, Alex's Caves,
-BetterEnd e Unusual End.
+Bosses'Rise, Bosses Oddities, and the biomes of Terralith, Alex's Caves,
+BetterEnd and Unusual End.
 
-O lado visual é o segundo maior bloco: Fresh Animations com todas as
-extensões, EMF e ETF para os modelos animados, 6 shaders e 27 pacotes de
-textura. A performance fica por conta de Embeddium, ModernFix, FerriteCore,
-Radium, Entity Culling, BadOptimizations e afins, e há 60 bibliotecas e 13
-correções a segurar o resto.
+The visual side is the second biggest block: Fresh Animations with all the
+extensions, EMF and ETF for the animated models, 6 shaders and 27 texture
+packs. Performance is handled by Embeddium, ModernFix, FerriteCore,
+Radium, Entity Culling, BadOptimizations and the like, and there are 60 libraries and 13
+fixes holding the rest up.
 
-A partir da 0.0.2 entram seis mods de progressão e de mundo: FTB Quests, FTB
-Teams e FTB Library fazem o guião, o Advancement Portals tranca as dimensões
-atrás de conquistas, e o Twilight Forest e o Aether acrescentam os dois
-últimos tiers. O plano completo está em `docs/progression.md`.
+From 0.0.2 on, six progression and world mods come in: FTB Quests, FTB
+Teams and FTB Library make the script, Advancement Portals gates the dimensions
+behind advancements, and the Twilight Forest and the Aether add the two
+last tiers. The complete plan is in `docs/progression.md`.
 
-## Otimização e performance (24)
+## Optimization and performance (24)
 
-- **[DRD] Dynamic Render Distance** (Bahanos) - Ajusta a distância de render em tempo real conforme os FPS; sem cortes visíveis e compatível com o Bobby.
-- **AI Improvements: Performance Tuning** (QueenOfMissiles) - Alivia o custo da IA vanilla, com opção de desligar comportamentos.
-- **AllTheLeaks (Memory Leak Fix)** (Uncandango) - Corrige fugas de memória conhecidas do Forge.
-- **Alternate Current** (SpaceWalkerRS) - Reimplementação do redstone sem depender de ticks de localização; menos CPU.
-- **BadOptimizations** (thosea) - Otimizações fora do render: luz, partículas, HUD.
-- **Chunky (Forge/NeoForge)** (pop4959) - Pré-geração de chunks, para deixar o mundo pronto antes de explorar.
-- **Clumps** (Jaredlll08) - Junta orbes de experiência para reduzir entidades e lag.
-- **Collections Of Optimizations** (Misanthropy) - Conjunto de microlotimizações de cliente e servidor.
-- **Connectivity** (someaddon) - Melhora a camada de rede entre cliente e servidor e reduz cortes de ligação.
-- **Dynamic FPS** (juliand665) - Baixa o consumo quando a janela está em segundo plano ou em pausa.
-- **Embeddium** (FiniteReality) - Porte do Sodium para Forge: render rápido e compatível com shaders.
-- **Embeddium (Rubidium) Extra** (dima_dencep) - Definições extra de render por cima do Embeddium.
-- **Entity Culling Fabric/Forge** (tr7zw) - Esconde blocos e entidades fora do campo de visão, com tracado assíncrono.
-- **FastFurnace** (Shadows_of_Fire) - Fornalhas mais rápidas através de cache de receitas.
-- **FastSuite** (Shadows_of_Fire) - Otimiza o sistema de receitas inteiro.
-- **FastWorkbench** (Shadows_of_Fire) - Otimiza a bancada de trabalho.
-- **FerriteCore ((Neo)Forge)** (malte0811) - Reduz o consumo de memória dos modelos de bloco e de item.
-- **Ksyxis** (VidTu) - Acelera o carregamento do mundo cortando chunks que não são precisos.
-- **ModernFix** (embeddedt) - Performance e correções: menos memória, arranque mais rápido, vários bugs do Forge.
-- **Radium Reforged** (Asek3) - Porte do Lithium para Forge: otimização do lado do servidor.
-- **Server Performance - Smooth Chunk Save** (someaddon) - Espalha a gravação de chunks, evitando picos de lag.
-- **Sodium/Embeddium Extras** (Txni) - Definições extra do Embeddium/Rubidium, no espírito do Sodium Extra.
-- **spark** (Iucko) - Profiler: encontra o que está a travar o cliente ou o servidor.
-- **Structure Layout Optimizer** (telepathicgrunt) - Otimiza a geração de estruturas jigsaw.
+- **[DRD] Dynamic Render Distance** (Bahanos) - Adjusts the render distance in real time according to the FPS; no visible cuts and compatible with Bobby.
+- **AI Improvements: Performance Tuning** (QueenOfMissiles) - Relieves the cost of vanilla AI, with an option to turn behaviours off.
+- **AllTheLeaks (Memory Leak Fix)** (Uncandango) - Fixes known memory leaks of Forge.
+- **Alternate Current** (SpaceWalkerRS) - Redstone reimplementation without depending on location ticks; less CPU.
+- **BadOptimizations** (thosea) - Optimizations outside the render: light, particles, HUD.
+- **Chunky (Forge/NeoForge)** (pop4959) - Chunk pre-generation, to have the world ready before exploring.
+- **Clumps** (Jaredlll08) - Merges experience orbs to reduce entities and lag.
+- **Collections Of Optimizations** (Misanthropy) - A set of micro-optimizations for client and server.
+- **Connectivity** (someaddon) - Improves the network layer between client and server and reduces connection drops.
+- **Dynamic FPS** (juliand665) - Lowers the consumption when the window is in the background or paused.
+- **Embeddium** (FiniteReality) - Port of Sodium to Forge: fast render and compatible with shaders.
+- **Embeddium (Rubidium) Extra** (dima_dencep) - Extra render settings on top of Embeddium.
+- **Entity Culling Fabric/Forge** (tr7zw) - Hides blocks and entities outside the field of view, with async tracing.
+- **FastFurnace** (Shadows_of_Fire) - Faster furnaces through recipe caching.
+- **FastSuite** (Shadows_of_Fire) - Optimizes the whole recipe system.
+- **FastWorkbench** (Shadows_of_Fire) - Optimizes the crafting table.
+- **FerriteCore ((Neo)Forge)** (malte0811) - Reduces the memory consumption of block and item models.
+- **Ksyxis** (VidTu) - Speeds up world loading by cutting chunks that are not needed.
+- **ModernFix** (embeddedt) - Performance and fixes: less memory, faster startup, several Forge bugs.
+- **Radium Reforged** (Asek3) - Port of Lithium to Forge: server-side optimization.
+- **Server Performance - Smooth Chunk Save** (someaddon) - Spreads chunk saving out, avoiding lag spikes.
+- **Sodium/Embeddium Extras** (Txni) - Extra settings for Embeddium/Rubidium, in the spirit of Sodium Extra.
+- **spark** (Iucko) - Profiler: finds what is slowing the client or the server down.
+- **Structure Layout Optimizer** (telepathicgrunt) - Optimizes jigsaw structure generation.
 
-## RPG: classes, magia e progressão (12)
+## RPG: classes, magic and progression (12)
 
-- **Berserker (RPG Series Plus)** (Fichteee) - Classe Berserker: transe de combate e dano crescente.
-- **Elemental Wizards (RPG Series Plus)** (Fichteee) - Classe de mago elemental, com feitiços de cada elemento.
-- **Forcemaster (RPG Series Plus)** (Fichteee) - Classe Forcemaster: punhos, artes marciais e feitiços de impacto.
-- **More RPG Classes - Skill Tree (RPG Series Plus)** (Fichteee) - Árvore de habilidades para as classes do More RPG.
-- **Paladins & Priests (RPG Series)** (daedelus_dev) - Classes de paladino e sacerdote, com cura e proteção.
-- **Pufferfish's Skills [Fabric & Forge & NeoForge]** (Pufferfish) - Sistema de skills e atributos com árvore própria.
-- **Realm RPG: Quests & Rewards** (NoCube) - Missões dadas por aldeões, com recompensas.
-- **Rogues & Warriors (RPG Series)** (daedelus_dev) - Classes de ladino e guerreiro, com habilidades marciais.
-- **Runes** (daedelus_dev) - Runas que servem de munição para feitiços.
-- **Skill Tree (RPG Series)** (daedelus_dev) - Árvore de habilidades que define a classe do jogador.
-- **Witcher (RPG Series Plus)** (Fichteee) - Classe Witcher: caça a monstros com poções e sinais.
-- **Wizards (RPG Series)** (daedelus_dev) - Classe de mago: arcano, fogo e gelo.
+- **Berserker (RPG Series Plus)** (Fichteee) - Berserker class: combat trance and growing damage.
+- **Elemental Wizards (RPG Series Plus)** (Fichteee) - Elemental wizard class, with spells of each element.
+- **Forcemaster (RPG Series Plus)** (Fichteee) - Forcemaster class: fists, martial arts and impact spells.
+- **More RPG Classes - Skill Tree (RPG Series Plus)** (Fichteee) - Skill tree for the More RPG classes.
+- **Paladins & Priests (RPG Series)** (daedelus_dev) - Paladin and priest classes, with healing and protection.
+- **Pufferfish's Skills [Fabric & Forge & NeoForge]** (Pufferfish) - Skill and attribute system with its own tree.
+- **Realm RPG: Quests & Rewards** (NoCube) - Quests given by villagers, with rewards.
+- **Rogues & Warriors (RPG Series)** (daedelus_dev) - Rogue and warrior classes, with martial abilities.
+- **Runes** (daedelus_dev) - Runes that serve as ammunition for spells.
+- **Skill Tree (RPG Series)** (daedelus_dev) - Skill tree that defines the player's class.
+- **Witcher (RPG Series Plus)** (Fichteee) - Witcher class: monster hunting with potions and signs.
+- **Wizards (RPG Series)** (daedelus_dev) - Mage class: arcane, fire and ice.
 
-## Armas, armaduras e equipamento (10)
+## Weapons, armour and equipment (10)
 
-- **Accessories** (Blodhgarm) - Sistema de acessórios data-driven, alternativa ao Curios para slots extra.
-- **Archers (RPG Series)** (daedelus_dev) - Série RPG dos arqueiros: arcos, flechas e habilidades de pontaria.
-- **Archers Expansion (RPG Series Plus)** (Fichteee) - Extensão do Archers com conteúdo extra e feitiços.
-- **Armory (RPG Series)** (daedelus_dev) - Conjuntos de armadura com desenhos próprios e bónus de conjunto.
-- **Arsenal (RPG Series)** (daedelus_dev) - Armas lendárias obtidas por conquista, não por crafting.
-- **Artifacts** (ochotonida) - Itens de tesouro (trinkets) encontrados a explorar.
-- **Better Weaponry - Better Combat [Fabric & Forge]** (WoroxIV) - Armas novas desenhadas para o Better Combat.
-- **Fantasy Armor (Medieval Series)** (Kenddie) - Conjuntos de armadura medievais com modelos 3D.
-- **Jewelry (RPG Series)** (daedelus_dev) - Gemas encontradas em profundidade, transformadas em joias com poderes.
-- **Relics (RPG Series)** (daedelus_dev) - Trinkets poderosos da série RPG.
+- **Accessories** (Blodhgarm) - Data-driven accessory system, an alternative to Curios for extra slots.
+- **Archers (RPG Series)** (daedelus_dev) - The RPG series of the archers: bows, arrows and aiming abilities.
+- **Archers Expansion (RPG Series Plus)** (Fichteee) - Extension of Archers with extra content and spells.
+- **Armory (RPG Series)** (daedelus_dev) - Armour sets with their own designs and set bonuses.
+- **Arsenal (RPG Series)** (daedelus_dev) - Legendary weapons obtained by advancement, not by crafting.
+- **Artifacts** (ochotonida) - Treasure items (trinkets) found while exploring.
+- **Better Weaponry - Better Combat [Fabric & Forge]** (WoroxIV) - New weapons designed for Better Combat.
+- **Fantasy Armor (Medieval Series)** (Kenddie) - Medieval armour sets with 3D models.
+- **Jewelry (RPG Series)** (daedelus_dev) - Gems found deep down, turned into jewellery with powers.
+- **Relics (RPG Series)** (daedelus_dev) - Powerful trinkets of the RPG series.
 
-## Combate e mecânicas de luta (3)
+## Combat and fighting mechanics (3)
 
-- **Better Combat [Fabric & Forge]** (daedelus_dev) - Reescreve o combate corpo a corpo: alcance real, arcos de golpe, duas mãos.
-- **Combat Roll [Fabric & Forge]** (daedelus_dev) - Rolamento de combate, com atributos e encantamentos ligados.
-- **Cut Through** (Fuzs) - Deixa acertar em criaturas através de erva alta e blocos transparentes sem os partir.
+- **Better Combat [Fabric & Forge]** (daedelus_dev) - Rewrites melee combat: real reach, swing arcs, two hands.
+- **Combat Roll [Fabric & Forge]** (daedelus_dev) - Combat roll, with linked attributes and enchantments.
+- **Cut Through** (Fuzs) - Lets you hit creatures through tall grass and transparent blocks without breaking them.
 
-## Criaturas e chefes (26)
+## Creatures and bosses (26)
 
-- **Adorable Hamster Pets** (The_Scarlet_Fox) - Hamsters de estimação com genética processual, variantes selvagens e inventário nas bochechas.
-- **Alex's Mobs** (sbom_xela) - Mais de 85 criaturas novas, com equipamento e drops próprios.
-- **Alex's Mobs Continued** (CodxIO) - Continuação não oficial do Alex's Mobs, com correções e portes para versões novas.
-- **Aquamirae 🧩 Forge/NeoForge** (Obscuria) - Cemitério de navios e criaturas abissais, com chefe próprio.
-- **Archie's Dinosaurs** (eternalcreations) - Dinossauros domesticáveis e montáveis.
-- **Ben's Sharks** (benndevs) - Tubarões com comportamento simples e drops.
-- **Bosses Oddities** (praizazdd) - Chefe Queen of Orchid, com santuário, coração de invocação e equipamento próprio.
-- **Bosses of Mass Destruction [Forge | NeoForge]** (Cerbon) - Chefes com arena própria desenhados para combate de equipa.
-- **Bosses'Rise - Epic Souls like boss fights** (blockfactorystudio) - Chefes estilo souls-like, com esquiva e padrões de ataque.
-- **Crazy Chocobos!** (DragN0007) - Chocobos do Final Fantasy, domesticáveis e montáveis.
-- **Essence of the Wild** (Funado15) - Refaz animais vanilla (ratos, raposas, ovelhas com leite, patos, lebres) e acrescenta javali montável, saco-cama, canhão de teia e árvores de manga.
-- **Faunify** (Peppercorn) - Animais selvagens e de estimação adicionais.
-- **Goblin Traders** (MrCrayfish) - Goblins comerciantes escondidos em cavernas, com trocas próprias.
-- **Guard Ribbits** (sunbatheproductions28) - Guardas nas aldeias dos Ribbits.
-- **Guard Villagers** (almightytallestred) - Aldeões armados que defendem as aldeias.
-- **H's bosses** (Heilru) - Chefes adicionais do autor Heilru.
-- **Hybrid Aquatic** (HybridLabs) - Rios, pântanos, oceanos e cavernas submersas mais ricos, com fauna nova.
-- **Icy's Better Horses** (icywhenhot) - Reescreve os cavalos como companheiros de longo prazo, com progressão.
-- **Inhabitants** (JeremySeq) - Criaturas novas com comportamentos e interações distintas.
-- **Insects: Recrafted** (fapdos) - Insetos espalhados pelo mundo, alguns comestíveis.
-- **L_Ender 's Cataclysm** (mcl_ender) - Dungeons e chefes de combate pesado, com equipamento próprio.
-- **Mowzie's Mobs** (bobmowzie) - Criaturas e chefes com IA, atmosfera e animação próprias.
-- **New Gem Crabs** (praizazdd) - Caranguejos que dão gemas.
-- **Oceanic Realms** (leomard0_o) - Vida marinha nova: tubarões, atuns, peixe-vela e dolphinfish; projeto já sem atualizações.
-- **Ribbits** (joosh_7889) - Aldeias de sapos no pântano, com música.
-- **Useful Ribbits** (Rogue_one12) - Ribbits que trabalham para ti: apoio e armazenamento.
+- **Adorable Hamster Pets** (The_Scarlet_Fox) - Pet hamsters with procedural genetics, wild variants and an inventory in the cheeks.
+- **Alex's Mobs** (sbom_xela) - More than 85 new creatures, with their own equipment and drops.
+- **Alex's Mobs Continued** (CodxIO) - Unofficial continuation of Alex's Mobs, with fixes and ports to new versions.
+- **Aquamirae 🧩 Forge/NeoForge** (Obscuria) - Ship graveyard and abyssal creatures, with a boss of its own.
+- **Archie's Dinosaurs** (eternalcreations) - Tameable and rideable dinosaurs.
+- **Ben's Sharks** (benndevs) - Sharks with simple behaviour and drops.
+- **Bosses Oddities** (praizazdd) - Queen of Orchid boss, with a shrine, a summoning heart and its own equipment.
+- **Bosses of Mass Destruction [Forge | NeoForge]** (Cerbon) - Bosses with their own arena designed for team combat.
+- **Bosses'Rise - Epic Souls like boss fights** (blockfactorystudio) - Souls-like bosses, with dodging and attack patterns.
+- **Crazy Chocobos!** (DragN0007) - Chocobos from Final Fantasy, tameable and rideable.
+- **Essence of the Wild** (Funado15) - Reworks vanilla animals (mice, foxes, milk sheep, ducks, hares) and adds a rideable boar, a sleeping bag, a web cannon and mango trees.
+- **Faunify** (Peppercorn) - Additional wild and pet animals.
+- **Goblin Traders** (MrCrayfish) - Trading goblins hidden in caves, with trades of their own.
+- **Guard Ribbits** (sunbatheproductions28) - Guards in the villages of the Ribbits.
+- **Guard Villagers** (almightytallestred) - Armed villagers that defend the villages.
+- **H's bosses** (Heilru) - Additional bosses from the author Heilru.
+- **Hybrid Aquatic** (HybridLabs) - Richer rivers, swamps, oceans and submerged caves, with new fauna.
+- **Icy's Better Horses** (icywhenhot) - Rewrites horses as long-term companions, with progression.
+- **Inhabitants** (JeremySeq) - New creatures with distinct behaviours and interactions.
+- **Insects: Recrafted** (fapdos) - Insects spread across the world, some of them edible.
+- **L_Ender 's Cataclysm** (mcl_ender) - Dungeons and heavy combat bosses, with their own equipment.
+- **Mowzie's Mobs** (bobmowzie) - Creatures and bosses with their own AI, atmosphere and animation.
+- **New Gem Crabs** (praizazdd) - Crabs that give gems.
+- **Oceanic Realms** (leomard0_o) - New sea life: sharks, tuna, sailfish and dolphinfish; project no longer updated.
+- **Ribbits** (joosh_7889) - Frog villages in the swamp, with music.
+- **Useful Ribbits** (Rogue_one12) - Ribbits that work for you: support and storage.
 
-## Estruturas e dungeons (21)
+## Structures and dungeons (21)
 
-- **Box of Structures: Aquamirae** (boxknight) - Cinco estruturas novas para o Ice Maze do Aquamirae: faróis, cavernas de gelo com tesouro.
-- **Call of Yucatán** (Unusual_Squad) - Dungeons inspiradas na mitologia maia.
-- **Epic Structures: Jungle Temples** (ATii) - Templos de selva grandes, com salas e loot.
-- **Farmers Structures** (BlackAuresArt) - Estruturas que ensinam as mecânicas do Farmer's Delight.
-- **Legendary Shrines** (legendary_workshop) - Santuários espalhados pelo mundo, com loot e desafios.
-- **MES - Moog's End Structures** (finndog_123) - Muitas estruturas no End, no estilo vanilla.
-- **MOS - Moog's Ocean Structures** (finndog_123) - Mais de 100 estruturas oceânicas no estilo vanilla.
-- **MSS - Moog's Soaring Structures** (finndog_123) - Ilhas flutuantes com loot, criaturas e dungeons.
-- **Realm RPG: Fallen Adventurers** (NoCube) - Esqueletos de aventureiros caídos com tesouro, no estilo vanilla.
-- **Structory** (botanydev) - Estruturas atmosféricas com um fio de história leve.
-- **Structure Essentials** (someaddon) - Localiza estruturas e alivia o custo da geração.
-- **Structurify - Structure Control** (Faboslav) - Controlo de estruturas sem datapacks: espaçamento, sobreposição, terreno plano.
-- **TONI's Better Shipwrecks: Sunken Ships & Pirate Wrecks (Forge/Fabric)** (Toni_Carter) - Naufrágios e restos de piratas melhorados.
-- **Towns and Towers** (Biban_Auriu) - Aldeias, postos de pillagers e navios novos.
-- **YUNG's Better Desert Temples (Forge/NeoForge)** (YUNGNICKYOUNG) - Redesenho dos templos do deserto.
-- **YUNG's Better Dungeons (Forge/NeoForge)** (YUNGNICKYOUNG) - Redesenho das dungeons vanilla.
-- **YUNG's Better End Island (Forge/NeoForge)** (YUNGNICKYOUNG) - Reformula a ilha principal do End e a luta com o dragão.
-- **YUNG's Better Ocean Monuments (Forge/NeoForge)** (YUNGNICKYOUNG) - Redesenho dos monumentos oceânicos.
-- **YUNG's Better Strongholds (Forge/NeoForge)** (YUNGNICKYOUNG) - Redesenho das fortalezas.
-- **YUNG's Better Witch Huts (Forge/NeoForge)** (YUNGNICKYOUNG) - Cabanas de bruxa reformuladas no pântano.
-- **YUNG's Bridges (Forge/NeoForge)** (YUNGNICKYOUNG) - Pontes naturais espalhadas pelo mundo.
+- **Box of Structures: Aquamirae** (boxknight) - Five new structures for the Ice Maze of Aquamirae: lighthouses, ice caves with treasure.
+- **Call of Yucatán** (Unusual_Squad) - Dungeons inspired by Mayan mythology.
+- **Epic Structures: Jungle Temples** (ATii) - Large jungle temples, with rooms and loot.
+- **Farmers Structures** (BlackAuresArt) - Structures that teach the mechanics of Farmer's Delight.
+- **Legendary Shrines** (legendary_workshop) - Shrines spread across the world, with loot and challenges.
+- **MES - Moog's End Structures** (finndog_123) - Many structures in the End, in the vanilla style.
+- **MOS - Moog's Ocean Structures** (finndog_123) - More than 100 ocean structures in the vanilla style.
+- **MSS - Moog's Soaring Structures** (finndog_123) - Floating islands with loot, creatures and dungeons.
+- **Realm RPG: Fallen Adventurers** (NoCube) - Skeletons of fallen adventurers with treasure, in the vanilla style.
+- **Structory** (botanydev) - Atmospheric structures with a light thread of story.
+- **Structure Essentials** (someaddon) - Locates structures and relieves the cost of generation.
+- **Structurify - Structure Control** (Faboslav) - Structure control without datapacks: spacing, overlapping, flat terrain.
+- **TONI's Better Shipwrecks: Sunken Ships & Pirate Wrecks (Forge/Fabric)** (Toni_Carter) - Improved shipwrecks and pirate remains.
+- **Towns and Towers** (Biban_Auriu) - New villages, pillager outposts and ships.
+- **YUNG's Better Desert Temples (Forge/NeoForge)** (YUNGNICKYOUNG) - Redesign of the desert temples.
+- **YUNG's Better Dungeons (Forge/NeoForge)** (YUNGNICKYOUNG) - Redesign of the vanilla dungeons.
+- **YUNG's Better End Island (Forge/NeoForge)** (YUNGNICKYOUNG) - Reworks the main End island and the fight with the dragon.
+- **YUNG's Better Ocean Monuments (Forge/NeoForge)** (YUNGNICKYOUNG) - Redesign of the ocean monuments.
+- **YUNG's Better Strongholds (Forge/NeoForge)** (YUNGNICKYOUNG) - Redesign of the strongholds.
+- **YUNG's Better Witch Huts (Forge/NeoForge)** (YUNGNICKYOUNG) - Reworked witch huts in the swamp.
+- **YUNG's Bridges (Forge/NeoForge)** (YUNGNICKYOUNG) - Natural bridges spread across the world.
 
-## Biomas, dimensões e geração do mundo (10)
+## Biomes, dimensions and world generation (10)
 
-- **Alex's Caves** (sbom_xela) - Seis biomas de caverna raros no Overworld, com criaturas e chefes próprios.
-- **BetterEnd: Before Dawn** (Raijin2312) - Porte do BetterEnd: biomas e conteúdo do End.
-- **Coral Up** (Coda1552) - Corais arbustivos e altos, obtidos com farinha de osso.
-- **Geophilic – Vanilla Biome Overhauls** (bebebea_loste) - Reformula biomas vanilla do Overworld sem os substituir.
-- **Streams Reflowing** (NiceJohn) - Riachos que correm pelo terreno.
-- **Terralith** (Starmute) - Quase 100 biomas novos, construídos só com blocos vanilla.
-- **The Aether** (TheAetherTeam) - Dimensão do céu, com três dungeons, chefes e sistema de acessórios.
-- **The Endergetic Expansion** (TeamAbnormals) - Reformula o visual e os biomas do End.
-- **The Twilight Forest** (Benimatic) - Dimensão da floresta do crepúsculo, com progressão própria por chefes.
-- **Unusual End** (Sweetygamer) - End melhorado no estilo vanilla+.
+- **Alex's Caves** (sbom_xela) - Six rare cave biomes in the Overworld, with their own creatures and bosses.
+- **BetterEnd: Before Dawn** (Raijin2312) - Port of BetterEnd: End biomes and content.
+- **Coral Up** (Coda1552) - Bushy and tall corals, obtained with bone meal.
+- **Geophilic – Vanilla Biome Overhauls** (bebebea_loste) - Reworks vanilla Overworld biomes without replacing them.
+- **Streams Reflowing** (NiceJohn) - Streams that run through the terrain.
+- **Terralith** (Starmute) - Almost 100 new biomes, built only with vanilla blocks.
+- **The Aether** (TheAetherTeam) - Sky dimension, with three dungeons, bosses and an accessory system.
+- **The Endergetic Expansion** (TeamAbnormals) - Reworks the look and the biomes of the End.
+- **The Twilight Forest** (Benimatic) - Twilight forest dimension, with its own progression through bosses.
+- **Unusual End** (Sweetygamer) - Improved End in the vanilla+ style.
 
-## Agricultura, comida e bebida (6)
+## Farming, food and drink (6)
 
-- **[Let's Do] Lili's Lucky Lures** (satisfy) - Pesca com equipamento novo: cana, chapéu, dinamite, e pools de peixe e detritos.
-- **Aquamirae Delight** (tinfoilknight) - Pratos e compatibilidade entre o Aquamirae e o Farmer's Delight.
-- **Drink Beer Refill** (DragonsPlus) - Cerveja, destilaria e trocas de bar.
-- **Farmer's Delight** (vectorwing) - Expansão de agricultura e cozinha, com panela, tábua de cortar e novos cultivos.
-- **Hybrid Delights** (HybridLabs) - Pratos que ligam a fauna do Hybrid Aquatic ao Farmer's Delight.
-- **Stardew Fishing** (garflemn) - Minijogo de pesca inspirado no Stardew Valley.
+- **[Let's Do] Lili's Lucky Lures** (satisfy) - Fishing with new equipment: rod, hat, dynamite, and fish and junk pools.
+- **Aquamirae Delight** (tinfoilknight) - Dishes and compatibility between Aquamirae and Farmer's Delight.
+- **Drink Beer Refill** (DragonsPlus) - Beer, distillery and bar trades.
+- **Farmer's Delight** (vectorwing) - Farming and cooking expansion, with a pot, a cutting board and new crops.
+- **Hybrid Delights** (HybridLabs) - Dishes that link the fauna of Hybrid Aquatic to Farmer's Delight.
+- **Stardew Fishing** (garflemn) - Fishing minigame inspired by Stardew Valley.
 
-## Utilidade, inventário e transporte (18)
+## Utility, inventory and transport (18)
 
-- **Advancement Portals** (Bandit_Bytes) - Tranca dimensões atrás de conquistas e diz ao jogador o que ainda falta.
-- **Bountiful** (Ejektaflex) - Quadros de contratos que pagam por recolher blocos e itens.
-- **Bridging Mod** (CG360) - Coloca blocos à distância, estilo reacharound, sem construir pontes à mão.
-- **Carry On** (Tschipp) - Levantar e transportar baús, fornalhas e animais.
-- **Corpse** (henkelmax) - Deixa um corpo com o inventário onde morres, em vez de espalhar tudo pelo chão.
-- **Essential Mod** (SparkUniverse_) - Mundos hospedados, chat de amigos e cosméticos, num só mod.
-- **FTB Quests** (FTB) - Guião do pack: capítulos, tarefas e recompensas. É a espinha da progressão.
-- **FTB Teams** (FTB) - Equipas e progressão partilhada das quests.
-- **Gliders** (Jeryn) - Planadores para atravessar terreno e amortecer quedas.
-- **Lootr (Forge & NeoForge)** (Noobanidus) - Baús de loot instanciados por jogador, ninguém fica sem nada.
-- **PlayerRevive** (CreativeMD) - Reanimação de jogadores caídos em vez de morte imediata.
-- **Profet's Timber** (Profet) - Corta a árvore inteira com um golpe.
-- **Quark** (Vazkii) - Coleção grande de pequenas melhorias vanilla, com decoração e automação simples.
-- **Shippy Ships** (Caesius_Leo) - Navios navegáveis para explorar o mundo.
-- **Sophisticated Backpacks** (P3pp3rF1y) - Mochilas colocáveis no mundo, com cores e melhorias.
-- **Trade Cycling** (henkelmax) - Troca as ofertas dos aldeões sem partir a bancada.
-- **TrashSlot** (BlayTheNinth) - Slot de lixo arrastável em todos os inventários.
-- **Weather Glass** (duffopuffo) - Item que mostra a previsão do tempo.
+- **Advancement Portals** (Bandit_Bytes) - Gates the dimensions behind advancements and tells the player what is still missing.
+- **Bountiful** (Ejektaflex) - Contract boards that pay for gathering blocks and items.
+- **Bridging Mod** (CG360) - Places blocks at a distance, reacharound style, without building bridges by hand.
+- **Carry On** (Tschipp) - Lifting and carrying chests, furnaces and animals.
+- **Corpse** (henkelmax) - Leaves a body with the inventory where you die, instead of spreading everything on the ground.
+- **Essential Mod** (SparkUniverse_) - Hosted worlds, friends chat and cosmetics, in a single mod.
+- **FTB Quests** (FTB) - The pack's script: chapters, tasks and rewards. It is the backbone of the progression.
+- **FTB Teams** (FTB) - Teams and shared quest progression.
+- **Gliders** (Jeryn) - Gliders to cross terrain and soften falls.
+- **Lootr (Forge & NeoForge)** (Noobanidus) - Loot chests instanced per player, nobody is left with nothing.
+- **PlayerRevive** (CreativeMD) - Reviving fallen players instead of immediate death.
+- **Profet's Timber** (Profet) - Chops the whole tree in one swing.
+- **Quark** (Vazkii) - Large collection of small vanilla improvements, with decoration and simple automation.
+- **Shippy Ships** (Caesius_Leo) - Navigable ships to explore the world.
+- **Sophisticated Backpacks** (P3pp3rF1y) - Backpacks placeable in the world, with colours and upgrades.
+- **Trade Cycling** (henkelmax) - Cycles the villagers' offers without breaking the table.
+- **TrashSlot** (BlayTheNinth) - Draggable trash slot in every inventory.
+- **Weather Glass** (duffopuffo) - Item that shows the weather forecast.
 
-## Construção, decoração e mobília (5)
+## Building, decoration and furniture (5)
 
-- **Amendments** (plantspookable) - Pequenas mudanças em blocos vanilla: lanternas penduradas, tochas, vasos.
-- **MrCrayfish's Furniture Mod (Legacy)** (MrCrayfish) - Mobília clássica do MrCrayfish, versão Legacy.
-- **MrCrayfish's Furniture Mod: Refurbished** (MrCrayfish) - A mobília reformulada, com blocos funcionais como frigorífico e forno.
-- **Placeable Items** (Ferdz_) - Deixa colocar itens no chão como decoração.
-- **Supplementaries** (MehVahdJukaar) - Blocos e objetos vanilla+: frascos, placas, torneiras, catapultas, vasos, luzes.
+- **Amendments** (plantspookable) - Small changes to vanilla blocks: hanging lanterns, torches, pots.
+- **MrCrayfish's Furniture Mod (Legacy)** (MrCrayfish) - Classic MrCrayfish furniture, Legacy version.
+- **MrCrayfish's Furniture Mod: Refurbished** (MrCrayfish) - The reworked furniture, with working blocks such as a fridge and an oven.
+- **Placeable Items** (Ferdz_) - Lets you place items on the ground as decoration.
+- **Supplementaries** (MehVahdJukaar) - Vanilla+ blocks and objects: jars, signs, faucets, catapults, pots, lights.
 
-## Interface, HUD e ferramentas (10)
+## Interface, HUD and tools (10)
 
-- **Advancement Plaques [Neo/Forge]** (Grend_G) - Substitui o aviso de conquista do canto do ecrã por placas animadas.
-- **AppleSkin** (squeek502) - Mostra fome, saturação e o valor de comida na barra e na tooltip dos itens.
-- **Better Search** (Rivalzin) - Pesquisa tolerante a erros na busca de itens do jogo e dos mods.
-- **Equipment Compare [Neo/Forge]** (Grend_G) - Compara o equipamento vestido com o que tens na mão, na tooltip.
-- **Jade 🔍** (Snownee) - Mostra o que estás a olhar: bloco, criatura, conteúdo, com ícones.
-- **JEI++(JEI Plus)** (lingmu) - Extras e ajustes de qualidade de vida por cima do JEI.
-- **Just Enough Items (JEI)** (mezz) - Ver receitas e usos de qualquer item; é a base de muitos outros mods.
-- **Just Zoom** (Keksuccino) - Zoom com mais opções e melhoria da luneta.
-- **Modmenu (Forge Port)** (AizOf_Developer) - Lista de mods com ícones, busca, ordenação e edição de configs dentro do jogo.
-- **Nature's Compass** (Chaosyr) - Localiza biomas em qualquer ponto do mundo.
+- **Advancement Plaques [Neo/Forge]** (Grend_G) - Replaces the advancement notice in the corner of the screen with animated plaques.
+- **AppleSkin** (squeek502) - Shows hunger, saturation and the food value on the bar and in the item tooltip.
+- **Better Search** (Rivalzin) - Typo-tolerant search in the item search of the game and of the mods.
+- **Equipment Compare [Neo/Forge]** (Grend_G) - Compares the worn equipment with what you have in hand, in the tooltip.
+- **Jade 🔍** (Snownee) - Shows what you are looking at: block, creature, contents, with icons.
+- **JEI++(JEI Plus)** (lingmu) - Extras and quality-of-life adjustments on top of JEI.
+- **Just Enough Items (JEI)** (mezz) - See recipes and uses of any item; it is the base of many other mods.
+- **Just Zoom** (Keksuccino) - Zoom with more options and an improved spyglass.
+- **Modmenu (Forge Port)** (AizOf_Developer) - Mod list with icons, search, sorting and config editing inside the game.
+- **Nature's Compass** (Chaosyr) - Locates biomes anywhere in the world.
 
-## Visual, imersão e animações (18)
+## Visuals, immersion and animations (18)
 
-- **[EMF] Entity Model Features [Fabric & Forge]** (Traben) - Substitui os modelos das entidades pelo formato OptiFine (CEM), o que permite modelos animados.
-- **[ETF] Entity Texture Features - [Fabric & Forge]** (Traben) - Texturas de entidade aleatórias e emissivas no formato OptiFine; é a base dos pacotes com Fresh Animations.
-- **Chat Heads** (dzwdz) - Mostra a cara de quem fala no chat.
-- **Fancy World Animations [FWA]** (maDU59_) - Anima blocos interativos: portas, alçapões, alavancas, botões, lanternas.
-- **Fusion (Connected Textures)** (SuperMartijn642) - Texturas ligadas e modelos extra para resource packs.
-- **Immersive Melodies** (Conczin) - Instrumentos tocáveis, com melodias próprias e audíveis em multiplayer.
-- **Immersive Walk** (Javieljefe) - Tecla para andar devagar, a pé ou montado.
-- **Oculus** (Asek3) - Porte do Iris para Forge, carrega os shaders.
-- **Particular ✨ Reforged** (Project8gbDeRam) - Efeitos visuais de ambiente feitos à mão.
-- **Show the Lyrics** (FireStund) - Mostra a letra da música que está a tocar, no ecrã.
-- **Smooth Loading Screen** (TechyTechster) - Transição suave entre a seleção de mundo e o jogo.
-- **Sodium/Embeddium Dynamic Lights** (Txni) - Luzes dinâmicas (item na mão ilumina) para o Embeddium.
-- **Subtle Effects** (MincraftEinstein) - Partículas e sons discretos que dão vida ao mundo.
-- **SWAY API** (RazorPlay01) - Interação e deformação realista da folhagem.
-- **Swivel - Better 3rd Person / Third Person Camera, Free Look & Orbit Camera (Controller Support)** (comedy) - Câmara em terceira pessoa reformulada, com free look e suporte de comando.
-- **Toni's Immersive Lanterns** (Txni) - Lanternas com luz dinâmica e física, compatíveis com acessórios.
-- **Touch'n Motion** (stradat) - Anima as mãos e os pés do jogador ao interagir com o mundo; precisa de um modelo EMF como o Fresh Animations Player Extension.
-- **Windy: Configurable** (MacatMovie) - Vento configurável: folhagem e partículas com movimento.
+- **[EMF] Entity Model Features [Fabric & Forge]** (Traben) - Replaces entity models with the OptiFine format (CEM), which allows animated models.
+- **[ETF] Entity Texture Features - [Fabric & Forge]** (Traben) - Random and emissive entity textures in the OptiFine format; it is the base of the packs with Fresh Animations.
+- **Chat Heads** (dzwdz) - Shows the face of whoever is talking in the chat.
+- **Fancy World Animations [FWA]** (maDU59_) - Animates interactive blocks: doors, trapdoors, levers, buttons, lanterns.
+- **Fusion (Connected Textures)** (SuperMartijn642) - Connected textures and extra models for resource packs.
+- **Immersive Melodies** (Conczin) - Playable instruments, with their own melodies and audible in multiplayer.
+- **Immersive Walk** (Javieljefe) - Key to walk slowly, on foot or mounted.
+- **Oculus** (Asek3) - Port of Iris to Forge, loads the shaders.
+- **Particular ✨ Reforged** (Project8gbDeRam) - Hand-made ambient visual effects.
+- **Show the Lyrics** (FireStund) - Shows the lyrics of the song that is playing, on screen.
+- **Smooth Loading Screen** (TechyTechster) - Smooth transition between the world selection and the game.
+- **Sodium/Embeddium Dynamic Lights** (Txni) - Dynamic lights (item in hand lights up) for Embeddium.
+- **Subtle Effects** (MincraftEinstein) - Discreet particles and sounds that bring the world to life.
+- **SWAY API** (RazorPlay01) - Realistic interaction and deformation of foliage.
+- **Swivel - Better 3rd Person / Third Person Camera, Free Look & Orbit Camera (Controller Support)** (comedy) - Reworked third-person camera, with free look and controller support.
+- **Toni's Immersive Lanterns** (Txni) - Lanterns with dynamic light and physics, compatible with accessories.
+- **Touch'n Motion** (stradat) - Animates the player's hands and feet when interacting with the world; it needs an EMF model such as Fresh Animations Player Extension.
+- **Windy: Configurable** (MacatMovie) - Configurable wind: foliage and particles with movement.
 
-## Bibliotecas e APIs (60)
+## Libraries and APIs (60)
 
-- **Advanced Wall Climber API** (Nyfaria) - API que dá a entidades a capacidade de trepar paredes como aranhas.
-- **Architectury API** (shedaniel) - Camada comum entre Forge e Fabric.
-- **Armor Model API** (daedelus_dev) - Renderiza armaduras com modelos Bedrock/GeckoLib pelo pipeline vanilla.
-- **Astemir Re Lib** (Astemir) - Biblioteca do Astemir para os mods dele.
-- **Athena** (terrariumearth) - Biblioteca do Terrarium, usada para texturas e eventos dos mods do autor.
-- **BaguetteLib** (Project8gbDeRam) - Biblioteca para morte e inventário (Project8gbDeRam).
-- **Balm** (BlayTheNinth) - Camada de abstração multi-loader do BlayTheNinth.
-- **BCLib: Before Dawn** (Raijin2312) - Porte do BCLib, base dos mods BetterX (BetterEnd) no Forge.
-- **Biolith** (Prospector) - Colocação de biomas com distribuição controlada.
-- **Blueprint** (TeamAbnormals) - Framework dos mods da Team Abnormals.
-- **CERBON's API [Forge | Fabric | NeoForge]** (Cerbon) - Biblioteca dos mods do CERBON.
-- **Citadel** (sbom_xela) - Biblioteca leve do sbom_xela, usada pelo Alex's Mobs.
-- **Cloth Config API (Fabric/Forge/NeoForge)** (shedaniel) - Biblioteca de ecrãs de configuração.
-- **Codxlib** (CodxIO) - Biblioteca partilhada dos mods do Codx.
-- **CreativeCore** (CreativeMD) - Biblioteca base do CreativeMD.
-- **Cristel Lib** (Cristelknight) - Biblioteca de configuração de estruturas e de datapacks em runtime.
-- **Cupboard** (someaddon) - Utilitários partilhados dos mods do someaddon.
-- **Curios API** (TheIllusiveC4) - API de slots de acessório: anéis, cintos, amuletos.
-- **Forgified Fabric API** (Su5eD) - Reimplementa a Fabric API em cima do Forge, para mods Fabric via Connector.
-- **Fragmentum 🧩 Forge** (Obscuria) - Framework leve da coleção Obscuria.
-- **Framework** (MrCrayfish) - Biblioteca do MrCrayfish, base dos mods dele.
-- **FTB Library** (FTB) - Biblioteca de GUI e código comum dos mods da FTB.
-- **Fzzy Config** (fzzyhmstrs) - Biblioteca de configuração com ecrã automático e sincronização cliente-servidor.
-- **GeckoLib** (Gecko) - Biblioteca de animação 3D para entidades, blocos, itens e armaduras.
-- **Hybrid API [HAPI]** (HybridLabs) - Biblioteca que liga os mods da Hybrid Labs.
-- **Iceberg [Neo/Forge]** (Grend_G) - Biblioteca de eventos e utilitários (Grend).
-- **Ingenium API** (Caesius_Leo) - API de base para o Shippy Ships e canhões.
-- **Integrated API** (CraisinLord) - Biblioteca da série Integrated Structures.
-- **Kambrik** (Ejektaflex) - Biblioteca Kotlin.
-- **Konkrete** (Keksuccino) - Biblioteca do Keksuccino.
-- **Kotlin for Forge** (thedarkcolour) - Carregador de Kotlin para mods Forge.
-- **Library Ferret - Forge** (jtl_elisa) - Biblioteca dos mods do jtl_elisa.
-- **Lionfish API** (mcl_ender) - API de animação leve, usada pelo L_Ender's Cataclysm.
-- **Lithostitched** (Apollo) - Mais controlo e compatibilidade na geração de mundo.
-- **Modonomicon** (kli_kli) - Documentação dentro do jogo, estilo Thaumonomicon.
-- **Moog's Structure Lib (moogs_structures)** (finndog_123) - Biblioteca das estruturas do Moog.
-- **Moonlight Lib** (MehVahdJukaar) - Moonlight Lib: datapacks dinâmicos, atividades de aldeões, marcadores de mapa.
-- **More RPG Library** (Fichteee) - Biblioteca das classes e do conteúdo More RPG.
-- **Obscure API 🧩 Forge** (Obscuria) - Biblioteca auxiliar dos mods da Obscuria.
-- **Patchouli** (Vazkii) - Documentação em livro para mods e modpacks.
-- **Placebo** (Shadows_of_Fire) - Biblioteca dos mods do Shadows_of_Fire.
-- **Platform** (BlackGear) - Camada comum Forge/Fabric em cima do Architectury.
-- **playerAnimator** (KosmX) - Anima jogadores e modelos; é a base do Better Combat.
-- **Puzzles Lib** (Fuzs) - Biblioteca dos mods do Fuzs.
-- **Ranged Weapon API** (daedelus_dev) - API para criar arcos e bestas funcionais.
-- **Resourceful Config** (ThatGravyBoat) - Configuração multiplataforma para mods.
-- **Shield API** (TheRedBrain) - Escudos com modelos próprios.
-- **Sinytra Connector** (Su5eD) - Deixa correr mods Fabric no Forge e no NeoForge.
-- **Sophisticated Core** (P3pp3rF1y) - Biblioteca das mochilas e dos baús Sophisticated.
-- **Spell Engine** (daedelus_dev) - Biblioteca de magia data-driven.
-- **Spell Power Attributes** (daedelus_dev) - Atributos de poder de feitiço e efeitos ligados.
-- **Structure Pool API** (daedelus_dev) - API para injetar estruturas nos pools.
-- **TerraBlender (Forge)** (TheAdubbz) - Registo de biomas de forma compatível com outros mods.
-- **TONI's Core Lib** (Toni_Carter) - Biblioteca base dos mods do Toni.
-- **TONI's Structure Lib** (Toni_Carter) - Biblioteca de estruturas do Toni.
-- **TxniLib** (Txni) - Biblioteca dos projetos do Txni.
-- **WunderLib: Before Dawn** (Raijin2312) - Biblioteca dos mods BetterX no Forge.
-- **YetAnotherConfigLib** (isXander) - Biblioteca de ecrãs de configuração (YACL).
-- **YUNG's API (Forge/NeoForge)** (YUNGNICKYOUNG) - Biblioteca dos mods do YUNG.
-- **Zeta** (Vazkii) - Biblioteca dos mods modulares do Vazkii.
+- **Advanced Wall Climber API** (Nyfaria) - API that gives entities the ability to climb walls like spiders.
+- **Architectury API** (shedaniel) - Common layer between Forge and Fabric.
+- **Armor Model API** (daedelus_dev) - Renders armour with Bedrock/GeckoLib models through the vanilla pipeline.
+- **Astemir Re Lib** (Astemir) - Astemir's library for his mods.
+- **Athena** (terrariumearth) - Terrarium library, used for textures and events of the author's mods.
+- **BaguetteLib** (Project8gbDeRam) - Library for death and inventory (Project8gbDeRam).
+- **Balm** (BlayTheNinth) - BlayTheNinth's multi-loader abstraction layer.
+- **BCLib: Before Dawn** (Raijin2312) - Port of BCLib, the base of the BetterX (BetterEnd) mods on Forge.
+- **Biolith** (Prospector) - Biome placement with controlled distribution.
+- **Blueprint** (TeamAbnormals) - Framework of the Team Abnormals mods.
+- **CERBON's API [Forge | Fabric | NeoForge]** (Cerbon) - Library of the CERBON mods.
+- **Citadel** (sbom_xela) - Lightweight library of sbom_xela, used by Alex's Mobs.
+- **Cloth Config API (Fabric/Forge/NeoForge)** (shedaniel) - Library of configuration screens.
+- **Codxlib** (CodxIO) - Shared library of the Codx mods.
+- **CreativeCore** (CreativeMD) - Base library of CreativeMD.
+- **Cristel Lib** (Cristelknight) - Library for structure configuration and runtime datapacks.
+- **Cupboard** (someaddon) - Shared utilities of the someaddon mods.
+- **Curios API** (TheIllusiveC4) - Accessory slot API: rings, belts, amulets.
+- **Forgified Fabric API** (Su5eD) - Reimplements the Fabric API on top of Forge, for Fabric mods through Connector.
+- **Fragmentum 🧩 Forge** (Obscuria) - Lightweight framework of the Obscuria collection.
+- **Framework** (MrCrayfish) - MrCrayfish library, the base of his mods.
+- **FTB Library** (FTB) - GUI and common code library of the FTB mods.
+- **Fzzy Config** (fzzyhmstrs) - Configuration library with an automatic screen and client-server sync.
+- **GeckoLib** (Gecko) - 3D animation library for entities, blocks, items and armour.
+- **Hybrid API [HAPI]** (HybridLabs) - Library that links the Hybrid Labs mods.
+- **Iceberg [Neo/Forge]** (Grend_G) - Event and utility library (Grend).
+- **Ingenium API** (Caesius_Leo) - Base API for Shippy Ships and cannons.
+- **Integrated API** (CraisinLord) - Library of the Integrated Structures series.
+- **Kambrik** (Ejektaflex) - Kotlin library.
+- **Konkrete** (Keksuccino) - Keksuccino's library.
+- **Kotlin for Forge** (thedarkcolour) - Kotlin loader for Forge mods.
+- **Library Ferret - Forge** (jtl_elisa) - Library of the jtl_elisa mods.
+- **Lionfish API** (mcl_ender) - Lightweight animation API, used by L_Ender's Cataclysm.
+- **Lithostitched** (Apollo) - More control and compatibility in world generation.
+- **Modonomicon** (kli_kli) - In-game documentation, Thaumonomicon style.
+- **Moog's Structure Lib (moogs_structures)** (finndog_123) - Library of the Moog structures.
+- **Moonlight Lib** (MehVahdJukaar) - Moonlight Lib: dynamic datapacks, villager activities, map markers.
+- **More RPG Library** (Fichteee) - Library of the More RPG classes and content.
+- **Obscure API 🧩 Forge** (Obscuria) - Auxiliary library of the Obscuria mods.
+- **Patchouli** (Vazkii) - Book documentation for mods and modpacks.
+- **Placebo** (Shadows_of_Fire) - Library of the Shadows_of_Fire mods.
+- **Platform** (BlackGear) - Common Forge/Fabric layer on top of Architectury.
+- **playerAnimator** (KosmX) - Animates players and models; it is the base of Better Combat.
+- **Puzzles Lib** (Fuzs) - Library of the Fuzs mods.
+- **Ranged Weapon API** (daedelus_dev) - API to create functional bows and crossbows.
+- **Resourceful Config** (ThatGravyBoat) - Cross-platform configuration for mods.
+- **Shield API** (TheRedBrain) - Shields with their own models.
+- **Sinytra Connector** (Su5eD) - Lets Fabric mods run on Forge and on NeoForge.
+- **Sophisticated Core** (P3pp3rF1y) - Library of the Sophisticated backpacks and chests.
+- **Spell Engine** (daedelus_dev) - Data-driven magic library.
+- **Spell Power Attributes** (daedelus_dev) - Spell power attributes and linked effects.
+- **Structure Pool API** (daedelus_dev) - API to inject structures into the pools.
+- **TerraBlender (Forge)** (TheAdubbz) - Biome registration in a way compatible with other mods.
+- **TONI's Core Lib** (Toni_Carter) - Base library of the Toni mods.
+- **TONI's Structure Lib** (Toni_Carter) - Toni's structure library.
+- **TxniLib** (Txni) - Library of the Txni projects.
+- **WunderLib: Before Dawn** (Raijin2312) - Library of the BetterX mods on Forge.
+- **YetAnotherConfigLib** (isXander) - Configuration screen library (YACL).
+- **YUNG's API (Forge/NeoForge)** (YUNGNICKYOUNG) - Library of the YUNG mods.
+- **Zeta** (Vazkii) - Library of the modular Vazkii mods.
 
-## Compatibilidade e correções (13)
+## Compatibility and fixes (13)
 
-- **Blueprint Texture Issue Fix** (Txni) - Corrige problemas de textura causados pelo Blueprint.
-- **BossesRise DodgeRoll Removal Fix** (Maaavs) - Tira o rolamento de esquiva do Bosses'Rise para não colidir com o Combat Roll.
-- **Corpse x Curios API Compat** (Project8gbDeRam) - Faz o Corpse equipar outra vez os itens de Curios depois de recuperar o corpo.
-- **EMF Compat: Better Combat** (stradat) - Faz o Better Combat funcionar com modelos de jogador animados pelo EMF.
-- **EMF Compat: Carry On** (stradat) - O mesmo para o Carry On.
-- **EMF Compat: Core** (stradat) - Base comum da família EMF Compat.
-- **EMF Compat: Gliders** (stradat) - O mesmo para os Gliders.
-- **EMF Compat: Immersive Melodies** (stradat) - O mesmo para os Immersive Melodies.
-- **Integrated Bosses of Mass Destruction** (Aarods) - Reintegra as estruturas do BOMD no mundo com as melhorias da série Integrated.
-- **Integrated Mowzie's Mobs** (Aarods) - O mesmo para as estruturas do Mowzie's Mobs.
-- **Integrated Patches** (Aarods) - Correções para problemas de geração do Integrated API.
-- **Model Gap Fix** (MehVahdJukaar) - Corrige fendas nos modelos de bloco e de item.
-- **Not Enough Crashes (Forge)** (NatanFudge) - Relatórios de crash melhores e menos perda de mundo quando algo falha.
+- **Blueprint Texture Issue Fix** (Txni) - Fixes texture problems caused by Blueprint.
+- **BossesRise DodgeRoll Removal Fix** (Maaavs) - Removes the dodge roll of Bosses'Rise so it does not collide with Combat Roll.
+- **Corpse x Curios API Compat** (Project8gbDeRam) - Makes Corpse equip the Curios items again after recovering the body.
+- **EMF Compat: Better Combat** (stradat) - Makes Better Combat work with player models animated by EMF.
+- **EMF Compat: Carry On** (stradat) - The same for Carry On.
+- **EMF Compat: Core** (stradat) - Common base of the EMF Compat family.
+- **EMF Compat: Gliders** (stradat) - The same for the Gliders.
+- **EMF Compat: Immersive Melodies** (stradat) - The same for Immersive Melodies.
+- **Integrated Bosses of Mass Destruction** (Aarods) - Reintegrates the BOMD structures into the world with the improvements of the Integrated series.
+- **Integrated Mowzie's Mobs** (Aarods) - The same for the Mowzie's Mobs structures.
+- **Integrated Patches** (Aarods) - Fixes for generation problems of the Integrated API.
+- **Model Gap Fix** (MehVahdJukaar) - Fixes gaps in block and item models.
+- **Not Enough Crashes (Forge)** (NatanFudge) - Better crash reports and less world loss when something fails.
 
 ## Shaders (6)
 
-- **ARTShade** (Arthiya) - Shader estilizado, brilhante, de fantasia.
-- **Complementary Shaders - Unbound** (EminGT) - Shader de referência: qualidade alta com bom desempenho.
-- **E-LITE shaders (MakeUp edit)** (Entokito) - Edição leve do MakeUp: rápido e muito configurável.
-- **I Like Vanilla** (what42pizza) - Melhora o estilo vanilla sem o substituir.
-- **MakeUp - Ultra Fast | Shaders** (XavierFST) - Melhor relação qualidade/desempenho, adaptável a PCs fracos.
-- **Miniature Shader** (ukrech) - Muito leve, com sombras e reflexos.
+- **ARTShade** (Arthiya) - Stylized, bright fantasy shader.
+- **Complementary Shaders - Unbound** (EminGT) - Reference shader: high quality with good performance.
+- **E-LITE shaders (MakeUp edit)** (Entokito) - Light edition of MakeUp: fast and very configurable.
+- **I Like Vanilla** (what42pizza) - Improves the vanilla style without replacing it.
+- **MakeUp - Ultra Fast | Shaders** (XavierFST) - Best quality/performance ratio, adaptable to weak PCs.
+- **Miniature Shader** (ukrech) - Very light, with shadows and reflections.
 
 ## Resource packs (27)
 
-- **(Bee's) Fancy Crops** (bebebea_loste) - Plantações mais bonitas, compatíveis com mods.
-- **[Moonsu] Better GUI for Villagers!** (Moongosu) - Interface de trocas com aldeões inspirada num mercado.
-- **Armory Conglomery** (lukidon) - Armaduras vanilla com aspeto renovado.
-- **Bees Reimagined** (Reijvi) - Abelhas redesenhadas.
-- **Better Lily Pads** (Jacosvaldo) - Deixa apoiar tochas e outros blocos em nenúfares.
-- **Better Minecarts** (synth_24) - Minecarts de diamante; na prática é um mod pequeno, veio no pacote como textura.
-- **BetterHotbar+** (T2rtleStudio) - Barra de atalhos e interface clara/escura, mais bonitas.
-- **Boss Refreshed** (lukidon) - Modelos de chefes renovados.
-- **Canoe Boats** (caninegray) - Barcos em forma de canoa.
-- **Colourful Containers Dark Mode GUI** (Kingybu) - Interfaces de contentores em modo escuro, por cor de bloco.
-- **Enchanting Table Magic Circle** (Jacosvaldo) - Círculo mágico na mesa de encantamentos quando te aproximas.
-- **Fast Better Grass** (robotkoer) - Erva que usa a textura do topo nos lados, sem custo de desempenho.
-- **Fast Better Grass For Simple Grass Flowers** (Jacosvaldo) - Compatibilidade entre o Fast Better Grass e o Simple Grass Flowers.
-- **Fishing Rod 3D Reimagined** (Mweed) - Cana de pesca em 3D no estilo vanilla.
-- **Fragrant Flowers: Expanded** (MacatMovie) - Flores com mais detalhe.
-- **Fresh Animations** (FreshLX) - Animações de entidades ao estilo dos trailers.
-- **Fresh Animations: Creepers** (FreshLX) - Extensão do Fresh Animations para creepers.
-- **Fresh Animations: Player Extension** (FreshLX) - Animações de jogador no estilo Fresh Animations; é o modelo que o Touch'n Motion usa.
-- **Fresh Animations: Quivers** (FreshLX) - Aljavas nos esqueletos.
-- **Golems Refreshed + Fresh Animations** (lukidon) - Golems renovados, compatíveis com Fresh Animations.
-- **Hydron - Clear Water** (PrecisionZero) - Água mais transparente.
-- **Just Fancy Torches** (SR400X) - Tochas com modelo novo.
-- **Leaves Experience+** (Kryqu) - Folhagem mais densa, no estilo vanilla.
-- **Mobs Refreshed + Fresh Animations** (lukidon) - Criaturas renovadas com Fresh Animations.
-- **More Piglins with Fresh Animation** (Fabich_GM) - Variantes de piglin com Fresh Animations.
-- **Simple Grass Flowers** (2dwisp) - Flores e pedras discretas na erva, podzol, micélio e nylium.
-- **Villagers Refreshed** (lukidon) - Aldeões redesenhados.
+- **(Bee's) Fancy Crops** (bebebea_loste) - Prettier crops, compatible with mods.
+- **[Moonsu] Better GUI for Villagers!** (Moongosu) - Trading interface with villagers inspired by a market.
+- **Armory Conglomery** (lukidon) - Vanilla armours with a renewed look.
+- **Bees Reimagined** (Reijvi) - Redesigned bees.
+- **Better Lily Pads** (Jacosvaldo) - Lets you rest torches and other blocks on lily pads.
+- **Better Minecarts** (synth_24) - Diamond minecarts; in practice it is a small mod, it came in the bundle as a texture.
+- **BetterHotbar+** (T2rtleStudio) - Hotbar and light/dark interface, both prettier.
+- **Boss Refreshed** (lukidon) - Renewed boss models.
+- **Canoe Boats** (caninegray) - Canoe-shaped boats.
+- **Colourful Containers Dark Mode GUI** (Kingybu) - Container interfaces in dark mode, by block colour.
+- **Enchanting Table Magic Circle** (Jacosvaldo) - Magic circle on the enchanting table when you get close.
+- **Fast Better Grass** (robotkoer) - Grass that uses the top texture on the sides, with no performance cost.
+- **Fast Better Grass For Simple Grass Flowers** (Jacosvaldo) - Compatibility between Fast Better Grass and Simple Grass Flowers.
+- **Fishing Rod 3D Reimagined** (Mweed) - 3D fishing rod in the vanilla style.
+- **Fragrant Flowers: Expanded** (MacatMovie) - Flowers with more detail.
+- **Fresh Animations** (FreshLX) - Entity animations in the style of the trailers.
+- **Fresh Animations: Creepers** (FreshLX) - Extension of Fresh Animations for creepers.
+- **Fresh Animations: Player Extension** (FreshLX) - Player animations in the Fresh Animations style; it is the model that Touch'n Motion uses.
+- **Fresh Animations: Quivers** (FreshLX) - Quivers on the skeletons.
+- **Golems Refreshed + Fresh Animations** (lukidon) - Renewed golems, compatible with Fresh Animations.
+- **Hydron - Clear Water** (PrecisionZero) - More transparent water.
+- **Just Fancy Torches** (SR400X) - Torches with a new model.
+- **Leaves Experience+** (Kryqu) - Denser foliage, in the vanilla style.
+- **Mobs Refreshed + Fresh Animations** (lukidon) - Renewed creatures with Fresh Animations.
+- **More Piglins with Fresh Animation** (Fabich_GM) - Piglin variants with Fresh Animations.
+- **Simple Grass Flowers** (2dwisp) - Discreet flowers and stones on the grass, podzol, mycelium and nylium.
+- **Villagers Refreshed** (lukidon) - Redesigned villagers.
 
-## Notas da análise
+## Notes from the analysis
 
-- `overrides/mods` está vazio. Os 269 itens vêm todos do CurseForge pelo
-  `manifest.json`, por isso a lista deste documento é a lista real do pack.
-- O `modlist.html` classifica 27 itens como pacote de textura e 6 como shader.
-  O Better Minecarts aparece como textura mas é um mod pequeno, e é assim que
-  o pack o vai instalar.
-- `overrides/shaderpacks` só tem os nomes dos 4 shaders com extensão `.zip.txt`,
-  ou seja os ficheiros não estão no export. Os shaders desta lista são os que
-  o `manifest.json` instala.
-- As bibliotecas existem para servir outros mods e não mudam o jogo sozinhas.
-  Se o pack falhar ao arrancar, a falta de uma delas é a primeira coisa a
-  verificar; com a 0.0.2 passam a ser 60.
-- As entradas de compatibilidade e correção existem por causa de conflitos
-  concretos: os EMF Compat porque o Fresh Animations muda os modelos do
-  jogador, o BossesRise DodgeRoll Removal Fix porque o Combat Roll e o
-  Bosses'Rise usam a mesma tecla, e o Integrated Patches porque a geração do
-  Integrated API parte com certas combinações de estruturas.
+- `overrides/mods` is empty. The 269 items all come from CurseForge through the
+  `manifest.json`, so the list in this document is the real list of the pack.
+- The `modlist.html` classifies 27 items as a texture pack and 6 as a shader.
+  Better Minecarts shows up as a texture but is a small mod, and that is how
+  the pack is going to install it.
+- `overrides/shaderpacks` only has the names of the 4 shaders with extension `.zip.txt`,
+  that is, the files are not in the export. The shaders in this list are the ones
+  the `manifest.json` installs.
+- Libraries exist to serve other mods and do not change the game on their own.
+  If the pack fails to start, the absence of one of them is the first thing to
+  check; with 0.0.2 there are 60 of them.
+- The compatibility and fix entries exist because of concrete conflicts:
+  the EMF Compat because Fresh Animations changes the player
+  models, the BossesRise DodgeRoll Removal Fix because Combat Roll and
+  Bosses'Rise use the same key, and Integrated Patches because the generation of
+  the Integrated API breaks with certain combinations of structures.
