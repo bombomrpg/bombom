@@ -1,414 +1,414 @@
-# Progressão do ModpackBombom
+# Progression of ModpackBombom
 
-Plano de conteúdo: níveis, atributos, quests e desbloqueio de dimensões.
-Escrito a 2026-12-06. Este documento é o plano, não o estado. O estado vive na
-nota do vault, `02 Projetos/ModpackBombom.md`.
+Content plan: levels, attributes, quests and dimension unlocking.
+Written on 2026-12-06. This document is the plan, not the state. The state lives in the
+vault note, `02 Projetos/ModpackBombom.md`.
 
-## 1. Ponto de partida
+## 1. Starting point
 
-Factos medidos no export `bombom-0.0.1`, não supostos:
+Facts measured in the export `bombom-0.0.1`, not assumed:
 
-- 263 itens: 230 mods, 6 shaders, 27 pacotes de textura. A lista está em
+- 263 items: 230 mods, 6 shaders, 27 texture packs. The list is in
   `docs/mods.md`.
-- 26 mods de criaturas e chefes, 21 de estruturas, 12 de classes e magia.
-  Há conteúdo de sobra para encher uma progressão longa.
-- **Zero conteúdo de progressão.** Não há FTB Quests, não há KubeJS, não há
-  Game Stages. Não há um único ficheiro de quest.
-- `Pufferfish's Skills` está instalado mas é só o motor: `overrides/config/puffish_skills`
-  tem apenas um `config.json` com `{"version": 3, "show_warnings": true}`. Não
-  existe skill tree nenhuma. O autor diz na página do mod que o mod sozinho não
-  faz nada.
-- **Zero dimensões modded.** Hoje: Overworld, Nether, End.
+- 26 creature and boss mods, 21 structure mods, 12 class and magic mods.
+  There is content to spare to fill a long progression.
+- **Zero progression content.** There is no FTB Quests, there is no KubeJS, there is no
+  Game Stages. There is not a single quest file.
+- `Pufferfish's Skills` is installed but it is only the engine: `overrides/config/puffish_skills`
+  has only a `config.json` with `{"version": 3, "show_warnings": true}`. There is no
+  skill tree at all. The author says on the mod page that the mod alone does
+  nothing.
+- **Zero modded dimensions.** Today: Overworld, Nether, End.
 
-## 2. Decisões já tomadas
+## 2. Decisions already made
 
-- Cinco tiers, todos fechados por chefes: Overworld, Nether, Twilight Forest,
-  Aether, End. O End é o último, é o fim do pack.
-- Duas dimensões novas: Twilight Forest e The Aether. Nada mais por agora.
-- Guião em FTB Quests. Níveis e atributos no Pufferfish, não num mod novo de
-  leveling.
+- Five tiers, all closed by bosses: Overworld, Nether, Twilight Forest,
+  Aether, End. The End is the last one, it is the end of the pack.
+- Two new dimensions: Twilight Forest and The Aether. Nothing else for now.
+- Script in FTB Quests. Levels and attributes in Pufferfish, not in a new levelling
+  mod.
 
-## 3. A escada
+## 3. The ladder
 
-Cada tier abre quando o anterior está fechado. O que fecha um tier são os
-chefes obrigatórios desse tier, não uma lista de tarefas aleatórias.
+Each tier opens when the previous one is closed. What closes a tier are the
+required bosses of that tier, not a list of random tasks.
 
 ### Tier 1: Overworld
 
-O tier mais largo, porque é onde o pack tem mais conteúdo. Serve para ensinar
-os sistemas: Better Combat, as classes RPG, a mesa de skills, a comida.
+The widest tier, because it is where the pack has the most content. It serves to teach
+the systems: Better Combat, the RPG classes, the skills table, the food.
 
-Chefes obrigatórios (medidos nos jars, confirmados):
+Required bosses (measured in the jars, confirmed):
 
 - Bosses'Rise: infernal_dragon (Ashlord), kraken (Nerakyss), sandworm (Sirok),
   yeti (Skor).
 - Mowzie's Mobs: ferrous_wroughtnaut, frostmaw, umvuthi.
 - Aquamirae: captain_cornelia (Captain Cornelia).
 
-Mini-chefes secundários (abrem side-quests, não fecham o tier):
+Secondary minibosses (they open side-quests, they do not close the tier):
 
 - Mowzie's Mobs: naga.
 - H's bosses: sand_warrior.
 
-Secundários do Cataclysm (Overworld, para depois do tier 1): the_leviathan,
+Secondary ones of the Cataclysm (Overworld, for after tier 1): the_leviathan,
 the_harbinger, maledictus, ancient_remnant, kobolediator.
 
-A sequencia abaixo e a ordem de dificuldade crescente. Cada quest tem condition
-(e o que desbloqueia) e reward (o que o jogador recebe). Ainda sem FTB Quests;
-isto e o plano que vira quests no passo seguinte.
+The sequence below is the order of increasing difficulty. Each quest has a condition
+(and what it unlocks) and a reward (what the player receives). Still without FTB Quests;
+this is the plan that turns into quests in the next step.
 
-| # | Quest | Condition (abre quando) | Reward |
+| # | Quest | Condition (opens when) | Reward |
 |---|-------|-------------------------|--------|
-| T1-1 | Primeiros passos | Abrir o mundo pela primeira vez | Livro de guião do pack + primeiro ponto de atributo |
-| T1-2 | Mesa de skills | Ter aberto o inventário | Desbloqueia a mesa de skills (Pufferfish) + 1 ponto de atributo |
-| T1-3 | Primeiro chefe | Matar um monstro qualquer | 1 ponto de atributo + item de cura |
-| T1-4 | Sandworm do deserto | Matar sandworm (sandworm_nest, deserto) | 2 pontos de atributo + recompensa de arena |
-| T1-5 | Yeti da neve | Matar yeti (yeti_hideout, neve) | 2 pontos de atributo + equipamento de frio |
-| T1-6 | Kraken do oceano | Matar kraken (kraken_ship, oceano profundo) | 2 pontos de atributo + recompensa de mar |
-| T1-7 | Infernal Dragon | Matar infernal_dragon (dragon_tower) | 3 pontos de atributo + item de fogo |
-| T1-8 | Ferrous Wroughtnaut | Matar ferrous_wroughtnaut (wrought_chamber) | 3 pontos de atributo + arma pesada |
-| T1-9 | Frostmaw | Matar frostmaw (frostmaw_spawn) | 3 pontos de atributo + equipamento de gelo |
-| T1-10 | Umvuthi, o Pássaro do Sol | Matar umvuthi (umvuthana_grove) | 3 pontos de atributo + item de sol |
-| T1-11 | Capitã Cornelia | Matar captain_cornelia (pirate_outpost, oceano) | 3 pontos de atributo + recompensa de pirata |
-| T1-12 | Fecho do tier 1 | Ter matado todos os chefes obrigatórios acima | Chave do Nether: `/advancement grant @p modpackbombom:tier2_nether` |
+| T1-1 | First steps | Open the world for the first time | Pack script book + first attribute point |
+| T1-2 | Skills table | Have opened the inventory | Unlocks the skills table (Pufferfish) + 1 attribute point |
+| T1-3 | First boss | Kill any monster | 1 attribute point + healing item |
+| T1-4 | Desert sandworm | Kill sandworm (sandworm_nest, desert) | 2 attribute points + arena reward |
+| T1-5 | Snow yeti | Kill yeti (yeti_hideout, snow) | 2 attribute points + cold equipment |
+| T1-6 | Ocean kraken | Kill kraken (kraken_ship, deep ocean) | 2 attribute points + sea reward |
+| T1-7 | Infernal Dragon | Kill infernal_dragon (dragon_tower) | 3 attribute points + fire item |
+| T1-8 | Ferrous Wroughtnaut | Kill ferrous_wroughtnaut (wrought_chamber) | 3 attribute points + heavy weapon |
+| T1-9 | Frostmaw | Kill frostmaw (frostmaw_spawn) | 3 attribute points + ice equipment |
+| T1-10 | Umvuthi, the Sunbird | Kill umvuthi (umvuthana_grove) | 3 attribute points + sun item |
+| T1-11 | Captain Cornelia | Kill captain_cornelia (pirate_outpost, ocean) | 3 attribute points + pirate reward |
+| T1-12 | Closing of tier 1 | Have killed all the required bosses above | Nether key: `/advancement grant @p modpackbombom:tier2_nether` |
 
-Abre: o Nether (tier 2).
+Opens: the Nether (tier 2).
 
 ### Tier 2: Nether
 
-Chefes obrigatórios (medidos nos jars):
+Required bosses (measured in the jars):
 
-- Cataclysm: ignis (burning_arena, nether_wastes) — a confirmar em jogo.
+- Cataclysm: ignis (burning_arena, nether_wastes) — to confirm in game.
 - Cataclysm: netherite_monstrosity (soul_black_smith, Nether).
 - Vanilla: Wither.
 
-Abre: o Twilight Forest (tier 3).
+Opens: the Twilight Forest (tier 3).
 
 | # | Quest | Condition | Reward |
 |---|-------|-----------|--------|
-| T2-1 | Entrar no Nether | Ter a chave do nether (conquista tier2_nether) | 1 ponto de atributo |
-| T2-2 | Igni, o chefe do Nether | Matar ignis (burning_arena) | 3 pontos de atributo + equipamento de fogo |
-| T2-3 | Monstruosidade de Netherite | Matar netherite_monstrosity (soul_black_smith) | 3 pontos de atributo + armadura de netherite |
-| T2-4 | Wither | Invocar e matar o Wither | 4 pontos de atributo + estrela do nether |
-| T2-5 | Fecho do tier 2 | Ter matado os 3 chefes obrigatórios | Chave do Twilight Forest: `/advancement grant @p modpackbombom:tier3_twilight` |
+| T2-1 | Enter the Nether | Have the nether key (tier2_nether advancement) | 1 attribute point |
+| T2-2 | Igni, the Nether boss | Kill ignis (burning_arena) | 3 attribute points + fire equipment |
+| T2-3 | Netherite Monstrosity | Kill netherite_monstrosity (soul_black_smith) | 3 attribute points + netherite armour |
+| T2-4 | Wither | Summon and kill the Wither | 4 attribute points + nether star |
+| T2-5 | Closing of tier 2 | Have killed the 3 required bosses | Twilight Forest key: `/advancement grant @p modpackbombom:tier3_twilight` |
 
 ### Tier 3: Twilight Forest
 
-A progressão do próprio Twilight Forest, que já é feita por ordem de chefes:
-Naga, Twilight Lich, Hydra, Ur-Ghast, Alpha Yeti, Snow Queen. Aqui as quests não
-inventam ordem, seguem a do mod.
+The progression of the Twilight Forest itself, which is already made by boss order:
+Naga, Twilight Lich, Hydra, Ur-Ghast, Alpha Yeti, Snow Queen. Here the quests do not
+invent an order, they follow the mod's.
 
 | # | Quest | Condition | Reward |
 |---|-------|-----------|--------|
-| T3-1 | Entrar no Twilight Forest | Ter a chave do twilight (conquista tier3_twilight) | 1 ponto de atributo |
-| T3-2 | Naga | Matar Naga | 2 pontos de atributo |
-| T3-3 | Twilight Lich | Matar Twilight Lich | 3 pontos de atributo |
-| T3-4 | Hydra | Matar Hydra | 3 pontos de atributo |
-| T3-5 | Ur-Ghast | Matar Ur-Ghast | 4 pontos de atributo |
-| T3-6 | Alpha Yeti | Matar Alpha Yeti | 4 pontos de atributo |
-| T3-7 | Snow Queen | Matar Snow Queen | 4 pontos de atributo |
-| T3-8 | Fecho do tier 3 | Ter matado todos os chefes do Twilight Forest | Chave do Aether: `/advancement grant @p modpackbombom:tier4_aether` |
+| T3-1 | Enter the Twilight Forest | Have the twilight key (tier3_twilight advancement) | 1 attribute point |
+| T3-2 | Naga | Kill Naga | 2 attribute points |
+| T3-3 | Twilight Lich | Kill Twilight Lich | 3 attribute points |
+| T3-4 | Hydra | Kill Hydra | 3 attribute points |
+| T3-5 | Ur-Ghast | Kill Ur-Ghast | 4 attribute points |
+| T3-6 | Alpha Yeti | Kill Alpha Yeti | 4 attribute points |
+| T3-7 | Snow Queen | Kill Snow Queen | 4 attribute points |
+| T3-8 | Closing of tier 3 | Have killed all the bosses of the Twilight Forest | Aether key: `/advancement grant @p modpackbombom:tier4_aether` |
 
-Abre: o Aether (tier 4).
+Opens: the Aether (tier 4).
 
 ### Tier 4: Aether
 
-Chefes: Slider, Valkyrie Queen, Sun Spirit. O Aether é curto e serve de
-antecâmara do fecho: dá o equipamento e o nível que o End vai exigir.
+Bosses: Slider, Valkyrie Queen, Sun Spirit. The Aether is short and serves as
+the antechamber of the closing: it gives the equipment and the level that the End will demand.
 
 | # | Quest | Condition | Reward |
 |---|-------|-----------|--------|
-| T4-1 | Entrar no Aether | Ter a chave do aether (conquista tier4_aether) | 1 ponto de atributo |
-| T4-2 | Slider | Matar Slider | 3 pontos de atributo |
-| T4-3 | Valkyrie Queen | Matar Valkyrie Queen | 3 pontos de atributo |
-| T4-4 | Sun Spirit | Matar Sun Spirit | 4 pontos de atributo |
-| T4-5 | Fecho do tier 4 | Ter matado os 3 chefes do Aether | Chave do End: `/advancement grant @p modpackbombom:tier5_end` + 20 olhos de ender |
+| T4-1 | Enter the Aether | Have the aether key (tier4_aether advancement) | 1 attribute point |
+| T4-2 | Slider | Kill Slider | 3 attribute points |
+| T4-3 | Valkyrie Queen | Kill Valkyrie Queen | 3 attribute points |
+| T4-4 | Sun Spirit | Kill Sun Spirit | 4 attribute points |
+| T4-5 | Closing of tier 4 | Have killed the 3 bosses of the Aether | End key: `/advancement grant @p modpackbombom:tier5_end` + 20 eyes of ender |
 
-Abre: o End (tier 5).
+Opens: the End (tier 5).
 
 ### Tier 5: End
 
-O último tier, e o fim do modpack. Chefes: o Ender Guardian do Cataclysm na
-cidadela, e o Ender Dragon como derradeiro, com o YUNG's Better End Island a
-mudar a arena. Matar o dragão fecha o pack: é a vitória do Minecraft, e depois
-dele não há outra dimensão para abrir.
+The last tier, and the end of the modpack. Bosses: the Ender Guardian of the Cataclysm in the
+citadel, and the Ender Dragon as the final one, with YUNG's Better End Island
+changing the arena. Killing the dragon closes the pack: it is the victory of Minecraft, and after
+it there is no other dimension to open.
 
 | # | Quest | Condition | Reward |
 |---|-------|-----------|--------|
-| T5-1 | Entrar no End | Ter a chave do end (conquista tier5_end) | 1 ponto de atributo |
-| T5-2 | Ender Guardian | Matar cataclysm:ender_guardian (ruined_citadel, End) | 4 pontos de atributo |
-| T5-3 | Ender Dragon | Matar o Ender Dragon | 6 pontos de atributo + vitória do pack |
-| T5-4 | Pós-jogo | Ter matado o dragão | Título de campeão + pontos de atributo livres |
+| T5-1 | Enter the End | Have the end key (tier5_end advancement) | 1 attribute point |
+| T5-2 | Ender Guardian | Kill cataclysm:ender_guardian (ruined_citadel, End) | 4 attribute points |
+| T5-3 | Ender Dragon | Kill the Ender Dragon | 6 attribute points + pack victory |
+| T5-4 | Post-game | Have killed the dragon | Champion title + free attribute points |
 
-Abre: nada. O que sobra depois do dragão é pós-jogo opcional.
+Opens: nothing. What is left after the dragon is optional post-game.
 
-## 4. O jogador
+## 4. The player
 
-### Nível e atributos
+### Level and attributes
 
-Cinco atributos, um ponto por nível:
+Five attributes, one point per level:
 
-| Atributo | O que faz |
+| Attribute | What it does |
 |---|---|
-| Força | Dano de corpo a corpo e de arma pesada |
-| Destreza | Velocidade de ataque, alcance e dano de arco |
-| Constituição | Vida máxima e resistência a dano |
-| Inteligência | Dano de feitiço e recarga de feitiço |
-| Fé | Cura, duração de efeito e dano sagrado |
+| Strength | Melee and heavy weapon damage |
+| Dexterity | Attack speed, reach and bow damage |
+| Constitution | Maximum health and damage resistance |
+| Intelligence | Spell damage and spell cooldown |
+| Faith | Healing, effect duration and holy damage |
 
-Níveis por tier, para o jogador não passar o tier 1 a nível 40:
+Levels per tier, so the player does not spend tier 1 up to level 40:
 
-| Tier | Níveis | Total de pontos |
+| Tier | Levels | Total points |
 |---|---|---|
-| 1 Overworld | 1 a 15 | 15 |
-| 2 Nether | 16 a 25 | 25 |
-| 3 Twilight Forest | 26 a 35 | 35 |
-| 4 Aether | 36 a 48 | 48 |
-| 5 End | 49 a 60 | 60 |
+| 1 Overworld | 1 to 15 | 15 |
+| 2 Nether | 16 to 25 | 25 |
+| 3 Twilight Forest | 26 to 35 | 35 |
+| 4 Aether | 36 to 48 | 48 |
+| 5 End | 49 to 60 | 60 |
 
-Um ponto extra a cada cinco níveis, para haver escolhas que doem. O tecto é 60 e
-o tecto de cada atributo é 20.
+One extra point every five levels, so that there are choices that hurt. The ceiling is 60 and
+the ceiling of each attribute is 20.
 
-### De onde vem a experiência
+### Where the experience comes from
 
-O XP tem de vir de ações de qualquer mod, não só de matar. As fontes, por ordem
-de peso:
+The XP has to come from actions of any mod, not only from killing. The sources, by order
+of weight:
 
-1. Matar criatura, com peso maior nos chefes.
-2. Quebrar minério.
-3. Craftar item novo (primeira vez apenas, para não haver farm de bancada).
-4. Completar uma quest do FTB Quests.
-5. Descobrir estrutura nova.
-6. Pescar e cozinhar, em peso baixo.
+1. Kill a creature, with a bigger weight on the bosses.
+2. Break ore.
+3. Craft a new item (first time only, so there is no workbench farm).
+4. Complete a quest of FTB Quests.
+5. Discover a new structure.
+6. Fish and cook, at a low weight.
 
-O detalhe que faz isto funcionar com 263 mods: as fontes usam tags
-(`#forge:ores`, `#minecraft:bosses` não existe, por isso entidade a entidade),
-não listas de IDs de vanilla.
+The detail that makes this work with 263 mods: the sources use tags
+(`#forge:ores`, `#minecraft:bosses` does not exist, so entity by entity),
+not lists of vanilla IDs.
 
-### Onde os atributos vivem
+### Where the attributes live
 
-O `Pufferfish's Skills` já traz o que é preciso: a documentação do mod lista, nos
-rewards, um tipo `attribute` que aplica modificadores de atributo do jogo. Não é
-preciso o `Pufferfish's Attributes`, que existe no Modrinth mas não tem projeto
-no CurseForge (o slug `attributes` lá é outro mod, de 2018). Uma dependência a
-menos.
+`Pufferfish's Skills` already brings what is needed: the mod documentation lists, in the
+rewards, an `attribute` type that applies attribute modifiers of the game. There is no need
+for `Pufferfish's Attributes`, which exists on Modrinth but has no project
+on CurseForge (the slug `attributes` there is another mod, from 2018). One dependency
+less.
 
-A árvore gasta os pontos e o reward `attribute` aplica o valor. Tudo JSON em
-`config/puffish_skills/`, recarregável com `/reload`.
+The tree spends the points and the `attribute` reward applies the value. All JSON in
+`config/puffish_skills/`, reloadable with `/reload`.
 
-Três categorias de árvore, alinhadas com o pack:
+Three categories of tree, aligned with the pack:
 
-- **Combate:** dano, alcance, esquiva (fala com o Combat Roll e o Better Combat).
-- **Ofícios:** mineração, agricultura, cozinha, encantamento.
-- **Arcano:** feitiços, mana, runas (fala com o Spell Engine e o Runes).
+- **Combat:** damage, reach, dodge (it talks to Combat Roll and Better Combat).
+- **Crafts:** mining, farming, cooking, enchanting.
+- **Arcane:** spells, mana, runes (it talks to Spell Engine and Runes).
 
-Cada categoria tem um tier máximo e abre com o tier do mundo:
-`/puffish_skills category lock` e `unlock` fazem isto sem código.
+Each category has a maximum tier and opens with the tier of the world:
+`/puffish_skills category lock` and `unlock` do this without code.
 
-## 5. As quests
+## 5. The quests
 
-Um capítulo do FTB Quests por tier, mais três capítulos laterais que nunca
-fecham:
+One FTB Quests chapter per tier, plus three side chapters that never
+close:
 
-- **Guia:** o primeiro capítulo, obrigatório, ensina a abrir a mesa de skills,
-  a ver os atributos e a ler o livro.
-- **Tier 1 a 5:** um por dimensão (quests T1-1 a T5-4 acima).
-- **Chefes opcionais:** tudo o que não é obrigatório, para não haver um jogador
-  preso num chefe que não consegue matar.
-- **Ofícios:** agricultura, cozinha, encantamento, colecções.
-- **Pós-jogo:** metas depois de matar o Ender Dragon.
+- **Guide:** the first chapter, required, teaches how to open the skills table,
+  see the attributes and read the book.
+- **Tier 1 to 5:** one per dimension (quests T1-1 to T5-4 above).
+- **Optional bosses:** everything that is not required, so that there is no player
+  stuck on a boss he cannot kill.
+- **Crafts:** farming, cooking, enchanting, collections.
+- **Post-game:** goals after killing the Ender Dragon.
 
-### Capítulo: Chefes opcionais
+### Chapter: Optional bosses
 
-Estes nunca bloqueiam a progressão principal; dão pontos de atributo e itens
-extra para quem os quiser enfrentar.
-
-| # | Quest | Condition | Reward |
-|---|-------|-----------|--------|
-| OPT-1 | Naga (Mowzie, minichefe) | Ter matado o primeiro chefe do tier 1 | 1 ponto de atributo |
-| OPT-2 | Sand Warrior (H's bosses, minichefe) | Ter visitado o deserto | 1 ponto de atributo |
-| OPT-3 | The Leviathan (Cataclysm, oceano) | Ter entrado no Nether | 2 pontos de atributo |
-| OPT-4 | The Harbinger (Cataclysm, caverna) | Ter entrado no Nether | 2 pontos de atributo |
-| OPT-5 | Maledictus (Cataclysm, neve) | Ter entrado no Nether | 2 pontos de atributo |
-| OPT-6 | Ancient Remnant (Cataclysm, deserto) | Ter entrado no Nether | 2 pontos de atributo |
-| OPT-7 | Kobolediator (Cataclysm, minichefe, deserto) | Ter entrado no Nether | 1 ponto de atributo |
-| OPT-8 | Scylla (Cataclysm, oceano) | A confirmar em jogo | 2 pontos de atributo |
-| OPT-9 | The Prowler (Cataclysm) | A confirmar em jogo | 2 pontos de atributo |
-| OPT-10 | The Watcher (Cataclysm) | A confirmar em jogo | 2 pontos de atributo |
-| OPT-11 | Wadjet (Cataclysm, minichefe) | A confirmar em jogo | 1 ponto de atributo |
-| OPT-12 | Atlatitan (Alex's Caves) | A confirmar em jogo | 2 pontos de atributo |
-| OPT-13 | Relicheirus (Alex's Caves) | A confirmar em jogo | 2 pontos de atributo |
-| OPT-14 | Luxtructosaurus (Alex's Caves) | A confirmar em jogo | 3 pontos de atributo |
-| OPT-15 | Maze Mother (Aquamirae) | A confirmar em jogo | 2 pontos de atributo |
-| OPT-16 | Shipbreaker (Aquamirae) | A confirmar em jogo | 2 pontos de atributo |
-| OPT-17 | Pirate Captain (Bosses'Rise, minichefe) | A confirmar em jogo | 1 ponto de atributo |
-
-### Capítulo: Ofícios
+These never block the main progression; they give attribute points and extra
+items to whoever wants to face them.
 
 | # | Quest | Condition | Reward |
 |---|-------|-----------|--------|
-| CRAFT-1 | Primeiro minério | Quebrar um minério | 1 ponto de atributo |
-| CRAFT-2 | Primeiro craft | Craftar um item pela primeira vez | 1 ponto de atributo |
-| CRAFT-3 | Agricultura | Plantar e colher uma cultura | 1 ponto de atributo |
-| CRAFT-4 | Cozinha | Cozinhar um alimento | 1 ponto de atributo |
-| CRAFT-5 | Encantamento | Encantar um item | 1 ponto de atributo |
-| CRAFT-6 | Colecção de estruturas | Visitar 5 estruturas diferentes | 2 pontos de atributo |
+| OPT-1 | Naga (Mowzie, miniboss) | Have killed the first boss of tier 1 | 1 attribute point |
+| OPT-2 | Sand Warrior (H's bosses, miniboss) | Have visited the desert | 1 attribute point |
+| OPT-3 | The Leviathan (Cataclysm, ocean) | Have entered the Nether | 2 attribute points |
+| OPT-4 | The Harbinger (Cataclysm, cave) | Have entered the Nether | 2 attribute points |
+| OPT-5 | Maledictus (Cataclysm, snow) | Have entered the Nether | 2 attribute points |
+| OPT-6 | Ancient Remnant (Cataclysm, desert) | Have entered the Nether | 2 attribute points |
+| OPT-7 | Kobolediator (Cataclysm, miniboss, desert) | Have entered the Nether | 1 attribute point |
+| OPT-8 | Scylla (Cataclysm, ocean) | To confirm in game | 2 attribute points |
+| OPT-9 | The Prowler (Cataclysm) | To confirm in game | 2 attribute points |
+| OPT-10 | The Watcher (Cataclysm) | To confirm in game | 2 attribute points |
+| OPT-11 | Wadjet (Cataclysm, miniboss) | To confirm in game | 1 attribute point |
+| OPT-12 | Atlatitan (Alex's Caves) | To confirm in game | 2 attribute points |
+| OPT-13 | Relicheirus (Alex's Caves) | To confirm in game | 2 attribute points |
+| OPT-14 | Luxtructosaurus (Alex's Caves) | To confirm in game | 3 attribute points |
+| OPT-15 | Maze Mother (Aquamirae) | To confirm in game | 2 attribute points |
+| OPT-16 | Shipbreaker (Aquamirae) | To confirm in game | 2 attribute points |
+| OPT-17 | Pirate Captain (Bosses'Rise, miniboss) | To confirm in game | 1 attribute point |
 
-### Capítulo: Pós-jogo
+### Chapter: Crafts
 
 | # | Quest | Condition | Reward |
 |---|-------|-----------|--------|
-| POST-1 | Todas as classes ao máximo | Ter gasto todos os 60 pontos de atributo | Título de mestre |
-| POST-2 | Coleção completa | Ter obtido um item de cada chefe | Item de exibição |
-| POST-3 | Pós-End | Ter matado o Ender Dragon e explorado o End | Pontos de atributo livres |
+| CRAFT-1 | First ore | Break an ore | 1 attribute point |
+| CRAFT-2 | First craft | Craft an item for the first time | 1 attribute point |
+| CRAFT-3 | Farming | Plant and harvest a crop | 1 attribute point |
+| CRAFT-4 | Cooking | Cook a food | 1 attribute point |
+| CRAFT-5 | Enchanting | Enchant an item | 1 attribute point |
+| CRAFT-6 | Structure collection | Visit 5 different structures | 2 attribute points |
 
-Tipos de tarefa a usar, por esta ordem de preferência: matar (kill), obter item,
-conquista (advancement), estrutura visitada, dimensão visitada. Evitar tarefas
-que peçam quantidades grandes de itens raros: transformam o pack em grinding.
+### Chapter: Post-game
 
-Recompensas: XP, pontos de atributo, e as chaves de dimensão. Nunca diamantes
-como recompensa genérica, isso esvazia a economia.
+| # | Quest | Condition | Reward |
+|---|-------|-----------|--------|
+| POST-1 | All classes at maximum | Have spent all 60 attribute points | Master title |
+| POST-2 | Complete collection | Have obtained one item of each boss | Display item |
+| POST-3 | Post-End | Have killed the Ender Dragon and explored the End | Free attribute points |
 
-Estimativa: 60 a 80 quests para os cinco tiers. É uma estimativa, não uma
-medição.
+Task types to use, in this order of preference: kill, obtain item,
+advancement, structure visited, dimension visited. Avoid tasks
+that ask for large amounts of rare items: they turn the pack into grinding.
 
-## 6. Como as dimensões fecham
+Rewards: XP, attribute points, and the dimension keys. Never diamonds
+as a generic reward, that empties the economy.
 
-O FTB Quests sozinho não tranca dimensões. A peça que falta é o
-`Advancement Portals`, que tranca qualquer dimensão atrás de conquistas e fala
-com FTB Quests e FTB Teams.
+Estimate: 60 to 80 quests for the five tiers. It is an estimate, not a
+measurement.
 
-O circuito, para cada dimensão:
+## 6. How the dimensions close
 
-1. A quest do último chefe do tier anterior tem como recompensa um comando:
+FTB Quests alone does not gate dimensions. The missing piece is
+`Advancement Portals`, which gates any dimension behind advancements and talks
+to FTB Quests and FTB Teams.
+
+The circuit, for each dimension:
+
+1. The quest of the last boss of the previous tier has as a reward a command:
    `/advancement grant @p modpackbombom:tier2_nether`.
-2. O `Advancement Portals` tem o Nether trancado à espera dessa conquista.
-3. O jogador entra no portal e passa, porque a conquista já lá está.
+2. `Advancement Portals` has the Nether gated waiting for that advancement.
+3. The player enters the portal and goes through, because the advancement is already there.
 
-Vantagem: se o jogador perder o progresso das quests, a conquista fica e a
-dimensão não fecha outra vez. E funciona em servidor com FTB Teams.
+Advantage: if the player loses the quest progress, the advancement stays and the
+dimension does not close again. And it works on a server with FTB Teams.
 
-As duas dimensões modded entram por portal normal, Twilight Forest pelo seu e
-Aether pelo seu. O End tem duas trancas, e precisa das duas:
+The two modded dimensions come in through their normal portal, the Twilight Forest through its own and
+the Aether through its own. The End has two gates, and needs both:
 
-1. **A entrada.** O portal do End é vanilla e o jogador pode construí-lo cedo,
-   por isso é ele que precisa mesmo do `Advancement Portals` trancado à espera
-   da conquista do Aether. Sem isto, o último tier podia ser saltado.
-2. **O olho de ender.** Sem olho não se acende o portal, e sem portal não há
-   entrada. O olho nunca foi craftável neste pack: um datapack substitui a
-   receita vanilla por um `forge:conditional` vazio e limpa o olho das 9 loot
-   tables que o davam (7 baús do BetterEnd, o `gloopy_urn` do Unusual End e o
-   `crystal_skeleton` do Realm RPG: Skeletons, o único que cai no Overworld).
-   O Paxi carrega esse datapack de `overrides/config/paxi/datapacks`.
+1. **The entrance.** The End portal is vanilla and the player can build it early,
+   so it is the one that really needs `Advancement Portals` gated waiting
+   for the Aether advancement. Without this, the last tier could be skipped.
+2. **The eye of ender.** Without an eye the portal is not lit, and without a portal there is no
+   entrance. The eye has never been craftable in this pack: a datapack replaces the
+   vanilla recipe with an empty `forge:conditional` and clears the eye from the 9 loot
+   tables that gave it (7 chests of BetterEnd, the `gloopy_urn` of Unusual End and the
+   `crystal_skeleton` of Realm RPG: Skeletons, the only one that drops in the Overworld).
+   Paxi loads that datapack from `overrides/config/paxi/datapacks`.
 
-Os olhos passam a ser recompensa, não artesanato: a quest que fecha o Aether dá
-20, que chegam para os 12 quadros do portal e para os lançamentos que localizam
-a fortaleza, porque cada lançamento tem 80% de se perder. O gate e o presente
-saem do mesmo sítio, e não há como haver um sem o outro.
+The eyes become a reward, not a craft: the quest that closes the Aether gives
+20, which are enough for the 12 frames of the portal and for the throws that locate
+the stronghold, because each throw has an 80% chance of being lost. The gate and the gift
+come from the same place, and there is no way to have one without the other.
 
-Isto tranca sobrevivência, não criativo. Em criativo o olho está no inventário
-e o jogador voa até ao portal; nenhum datapack muda isso.
+This gates survival, not creative. In creative the eye is in the inventory
+and the player flies to the portal; no datapack changes that.
 
-### Construído a 2026-12-07
+### Built on 2026-12-07
 
-As quatro trancas existem e estão na instância. As conquistas vivem no datapack
-`bombom-gates`, em `data/modpackbombom/advancements/`, com o critério
-`minecraft:impossible`: só o comando da quest as concede. A config
-`overrides/config/advancement_portals-common.toml` exige-as assim:
+The four gates exist and are in the instance. The advancements live in the datapack
+`bombom-gates`, in `data/modpackbombom/advancements/`, with the criterion
+`minecraft:impossible`: only the quest command grants them. The config
+`overrides/config/advancement_portals-common.toml` requires them like this:
 
-| Dimensão | Conquista que abre |
+| Dimension | Advancement that opens it |
 |---|---|
 | `minecraft:the_nether` | `modpackbombom:tier2_nether` |
 | `twilightforest:twilight_forest` | `modpackbombom:tier3_twilight` |
 | `aether:the_aether` | `modpackbombom:tier4_aether` |
 | `minecraft:the_end` | `modpackbombom:tier5_end` |
 
-O `operatorsBypassGates` está a **false**, senão quem joga com cheats (operador)
-passava as trancas sem dar por elas. O `creativePlayersBypassGates` fica a true,
-para o criativo servir para construir.
+`operatorsBypassGates` is at **false**, otherwise whoever plays with cheats (operator)
+would pass the gates without noticing them. `creativePlayersBypassGates` stays at true,
+so that creative serves to build.
 
-Tudo gerado por `.backups/gerar-trancas.py`. Não se editam estes ficheiros à mão.
+All of it generated by `.backups/gerar-trancas.py`. These files are not edited by hand.
 
-**Provado em jogo a 2026-12-07.** Com o mundo de teste, o Nether barrou a
-passagem e abriu depois do `/advancement grant @s only modpackbombom:tier2_nether`.
-O log confirma a leitura da config: `Loaded 4 dimension gate(s) containing 4
-unique advancements`, e a partilha de conquistas por FTB Teams ficou activa.
+**Proven in game on 2026-12-07.** With the test world, the Nether barred the
+passage and opened after `/advancement grant @s only modpackbombom:tier2_nether`.
+The log confirms the reading of the config: `Loaded 4 dimension gate(s) containing 4
+unique advancements`, and the sharing of advancements through FTB Teams stayed active.
 
-Duas armadilhas que o teste revelou e que ficam registadas:
+Two traps that the test revealed and that stay recorded:
 
-1. **O jogo reescreve a config ao arrancar.** Se a config do pack e a da instância
-   divergirem, quem ganha é a do jogo. O `sincronizar-instancia.py` passou a
-   comparar conteúdo para apanhar isto.
-2. **Config só é lida no arranque.** `/reload` recarrega data packs e conquistas,
-   não configs. Mudar uma tranca obriga a fechar e abrir o jogo.
+1. **The game rewrites the config on startup.** If the config of the pack and the one of the instance
+   diverge, the one that wins is the game's. `sincronizar-instancia.py` started to
+   compare content to catch this.
+2. **Config is only read on startup.** `/reload` reloads data packs and advancements,
+   not configs. Changing a gate forces you to close and reopen the game.
 
-## 7. Mods a instalar
+## 7. Mods to install
 
-Todos 1.20.1 Forge. A instalação é pelo launcher da CurseForge, na instância,
-seguida de um export novo para `bombom-0.0.2`. Não se escreve à mão no
-`manifest.json`: sem chave da API do CurseForge não há como confirmar o
-`fileID`, e um `fileID` errado quebra a instalação do pack inteiro.
+All 1.20.1 Forge. The installation is through the CurseForge launcher, in the instance,
+followed by a new export to `bombom-0.0.2`. Nothing is written by hand in the
+`manifest.json`: without a CurseForge API key there is no way to confirm the
+`fileID`, and a wrong `fileID` breaks the installation of the whole pack.
 
-| Mod | Porque entra |
+| Mod | Why it comes in |
 |---|---|
-| FTB Quests | O guião e os capítulos |
-| FTB Teams | Progressão de equipa nas quests |
-| FTB Library | Dependência dos dois acima |
-| Advancement Portals | Trancar dimensões atrás de conquistas |
-| Paxi | Ler o datapack que mata a receita do olho de ender |
+| FTB Quests | The script and the chapters |
+| FTB Teams | Team progression in the quests |
+| FTB Library | Dependency of the two above |
+| Advancement Portals | Gating dimensions behind advancements |
+| Paxi | Reading the datapack that kills the ender eye recipe |
 | Twilight Forest | Tier 3 |
 | The Aether | Tier 4 |
 
-Dependências verificadas: o Aether pede o Curios, que o pack já tem, e traz o
-Cumulus embutido no jar. O Twilight Forest não pede nada. O FTB Quests pede o
-FTB Library e o FTB Teams. Nenhuma outra linha entra por adivinhar.
+Dependencies checked: the Aether asks for Curios, which the pack already has, and brings
+Cumulus embedded in the jar. The Twilight Forest asks for nothing. FTB Quests asks for
+FTB Library and FTB Teams. No other line comes in by guesswork.
 
-IDs confirmados nas páginas do CurseForge (versão 1.20.1, Forge, release):
+IDs confirmed on the CurseForge pages (version 1.20.1, Forge, release):
 
-| Mod | projectID | fileID | Ficheiro |
+| Mod | projectID | fileID | File |
 |---|---:|---:|---|
 | FTB Quests | 289412 | 8078538 | ftb-quests-forge-2001.4.22.jar |
 | FTB Teams | 404468 | 7499810 | ftb-teams-forge-2001.3.2.jar |
 | FTB Library | 404465 | 8226927 | ftb-library-forge-2001.2.13.jar |
 | Advancement Portals | 1107136 | 8397623 | advancement_portals-3.1.0-1.20.1 |
 | Twilight Forest | 227639 | 5468648 | twilightforest-1.20.1-4.3.2508-universal.jar |
-| The Aether | 255308 | 6134920 | aether-1.20.1-1.5.2-neoforge.jar (Forge e NeoForge) |
+| The Aether | 255308 | 6134920 | aether-1.20.1-1.5.2-neoforge.jar (Forge and NeoForge) |
 
-## 8. Ordem de trabalho
+## 8. Order of work
 
-- **F0. Instalar e arrancar.** Os 6 mods, arrancar o jogo, confirmar que os 263
-  itens antigos continuam a carregar. Sem isto, nada do resto conta.
-- **F1. Atributos.** Os cinco atributos como rewards `attribute` e uma árvore
-  mínima de um nó por atributo, para provar que o ponto chega ao jogo.
-- **F2. Tier 1.** Capítulo 1 do FTB Quests completo, do primeiro pau ao último
-  chefe obrigatório, com o gate do Nether a funcionar de ponta a ponta.
-- **F3. Tiers 2 e 3.** Nether e Twilight Forest, com os chefes confirmados.
-- **F4. Tiers 4 e 5.** Aether e o End, já com o formato provado. O End fecha o
-  pack, por isso é o último capítulo a ser escrito.
-- **F5. Laterais.** Chefes opcionais, ofícios e pós-jogo.
+- **F0. Install and start.** The 6 mods, start the game, confirm that the 263
+  old items keep loading. Without this, nothing of the rest counts.
+- **F1. Attributes.** The five attributes as `attribute` rewards and a minimal tree
+  of one node per attribute, to prove that the point reaches the game.
+- **F2. Tier 1.** Chapter 1 of FTB Quests complete, from the first stick to the last
+  required boss, with the Nether gate working from end to end.
+- **F3. Tiers 2 and 3.** Nether and Twilight Forest, with the confirmed bosses.
+- **F4. Tiers 4 and 5.** Aether and the End, already with the proven format. The End closes the
+  pack, so it is the last chapter to be written.
+- **F5. Side ones.** Optional bosses, crafts and post-game.
 
-O F0 e o F2 são os que provam o conceito. Se o gate do Nether funcionar no F2, o
-resto é repetição.
+F0 and F2 are the ones that prove the concept. If the Nether gate works in F2, the
+rest is repetition.
 
-## 9. Riscos
+## 9. Risks
 
-- **Duas progressões dentro de uma.** O Twilight Forest tem ordem de chefes
-  própria. Se as quests do pack pedirem outra ordem, o jogador fica preso.
-  Solução: no tier 3, o pack não impõe ordem, só regista.
-- **Conflito de teclas e de atributos.** O Better Combat e o Combat Roll já
-  mexem em alcance e velocidade de ataque. O atributo Destreza tem de ser
-  testado contra eles, não somado às cegas.
-- **Chefes sem ID confirmado.** Quatro mods do tier 1 têm nomes de chefe que eu
-  não verifiquei. Cada quest desses é escrita depois de confirmar o ID no jogo.
-- **Peso do pack.** 269 itens e 8 GB de RAM recomendada. Duas dimensões e três
-  bibliotecas novas aproximam o pack do limite do que um PC médio aguenta.
-- **O ficheiro de quests é SNBT.** Um erro de sintaxe e o capítulo não carrega.
-  Testar com `/reload` e com o log aberto, nunca às cegas.
+- **Two progressions inside one.** The Twilight Forest has a boss order of its
+  own. If the quests of the pack ask for another order, the player gets stuck.
+  Solution: in tier 3, the pack imposes no order, it only records.
+- **Conflict of keys and of attributes.** Better Combat and Combat Roll already
+  touch reach and attack speed. The Dexterity attribute has to be
+  tested against them, not added blindly.
+- **Bosses without a confirmed ID.** Four mods of tier 1 have boss names that I
+  did not verify. Each quest of those is written after confirming the ID in the game.
+- **Weight of the pack.** 269 items and 8 GB of RAM recommended. Two dimensions and three new
+  libraries bring the pack close to the limit of what an average PC can take.
+- **The quest file is SNBT.** One syntax error and the chapter does not load.
+  Test with `/reload` and with the log open, never blindly.
 
-## 10. Fora deste plano
+## 10. Outside this plan
 
-- Publicar no CurseForge.
-- Balanceamento fino de dano e de vida dos chefes.
-- Traduções.
-- Um sexto tier com uma terceira dimensão. Fica para depois de o quinto estar
-  a funcionar em jogo.
+- Publishing on CurseForge.
+- Fine balancing of damage and of boss health.
+- Translations.
+- A sixth tier with a third dimension. It stays for after the fifth is
+  working in game.
