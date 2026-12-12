@@ -1,69 +1,69 @@
-# Dependências entre os mods do ModpackBombom 0.0.2
+# Dependencies between the mods of ModpackBombom 0.0.2
 
-Relatório gerado a partir da API oficial do CurseForge em 2026-12-06.
-Cobre os 270 itens do pack da versão `bombom-0.0.2`: 264 declarados no `manifest.json` e
-6 jars que viajam em `overrides/mods` porque os autores desativaram a
-distribuição por API. Os locais entram nas contas abaixo como os declarados.
-Cada dependência foi lida no ficheiro exato que o pack instala, por
-`projectID` e `fileID`, e resolvida contra a lista dos 270 itens do próprio pack.
+Report generated from the official CurseForge API on 2026-12-06.
+It covers the 270 items of the pack of version `bombom-0.0.2`: 264 declared in the `manifest.json` and
+6 jars that travel in `overrides/mods` because the authors disabled
+distribution through the API. The local ones enter the counts below like the declared ones.
+Each dependency was read in the exact file that the pack installs, by
+`projectID` and `fileID`, and resolved against the list of the 270 items of the pack itself.
 
-## Resumo em números
+## Summary in numbers
 
-| Dependências | Total | Satisfeitas no pack | Em falta |
+| Dependencies | Total | Satisfied in the pack | Missing |
 |---|---:|---:|---:|
-| Obrigatórias (`relationType` 3) | 202 | 193 | 9 |
-| Opcionais (`relationType` 2) | 94 | 94 | 0 |
+| Required (`relationType` 3) | 202 | 193 | 9 |
+| Optional (`relationType` 2) | 94 | 94 | 0 |
 
-- **Obrigatórias encontradas:** 202, pedidas por 116 dos 270 itens.
-- **Obrigatórias satisfeitas dentro do pack:** 193 de 202 (95.5%).
-- **Obrigatórias em falta:** 9, em 7 mods distintos.
-- **Opcionais (`relationType` 2):** 94, das quais 94 apontam para algo que o pack tem e
-  0 para nada que esteja no pack ou seja conhecido.
-- **Embutidas (`relationType` 1, biblioteca dentro do jar):** 3, não exigem mod extra.
-- **Itens sem nenhuma dependência declarada:** 135.
-- **Pacotes de recursos declarados no manifest:** 33. Não são mods e não
-  passam pelo carregador de mods, o que muda a leitura do que está em falta.
+- **Required ones found:** 202, asked for by 116 of the 270 items.
+- **Required ones satisfied inside the pack:** 193 of 202 (95.5%).
+- **Required ones missing:** 9, in 7 distinct mods.
+- **Optional ones (`relationType` 2):** 94, of which 94 point to something the pack has and
+  0 to anything that is in the pack or is known.
+- **Embedded ones (`relationType` 1, library inside the jar):** 3, they do not require an extra mod.
+- **Items with no declared dependency at all:** 135.
+- **Resource packs declared in the manifest:** 33. They are not mods and do not
+  go through the mod loader, which changes the reading of what is missing.
 
-## O que está em falta
+## What is missing
 
-As 9 dependências obrigatórias em falta não valem todas o mesmo. Separo-as
-por origem, porque nenhuma delas deve impedir um mod de carregar.
+The 9 missing required dependencies are not all worth the same. I separate them
+by origin, because none of them should stop a mod from loading.
 
-### Pedidas por pacotes de recursos (4)
+### Asked for by resource packs (4)
 
-Quem as pede é um ficheiro `.zip`, não um jar. Não há carregador de
-mods a exigi-las, por isso não bloqueiam nada; fica a nota de que estes
-pacotes perdem a funcionalidade extra que esses mods de cliente dariam.
+What asks for them is a `.zip` file, not a jar. There is no mod
+loader to require them, so they block nothing; the note remains that these
+packs lose the extra functionality that those client mods would give.
 
-| Dependência | `modId` | É exigida por |
+| Dependency | `modId` | Is asked for by |
 |---|---:|---|
 | Animatica | 533006 | Enchanting Table Magic Circle |
 | LibJF | 482600 | Enchanting Table Magic Circle |
 | Pommel - Held Item Models | 1066931 | Fishing Rod 3D Reimagined |
 | Respackopts | 430090 | Enchanting Table Magic Circle |
 
-### Tapadas por outro mod do pack (3)
+### Covered by another mod of the pack (3)
 
-O pack não tem o `projectID` que a API indica, mas tem outro mod que
-fornece a mesma API. Este cruzamento é meu, pelo que cada mod faz, e não
-sai da API.
+The pack does not have the `projectID` that the API indicates, but it has another mod that
+provides the same API. This crossing is mine, by what each mod does, and does not
+come from the API.
 
-| Dependência | `modId` | É exigida por | Tapada no pack por |
+| Dependency | `modId` | Is asked for by | Covered in the pack by |
 |---|---:|---|---|
 | Fabric API | 306612 | Fancy World Animations [FWA], Platform | Forgified Fabric API |
 | Sodium | 394468 | [DRD] Dynamic Render Distance | Embeddium |
 | Sodium/Embeddium Options API | 1103431 | Sodium/Embeddium Dynamic Lights, Sodium/Embeddium Extras | Embeddium |
 
-Sobra o grupo por verificar: nenhuma dependência obrigatória ficou sem
-explicação. Nada, à vista da API, impede o pack de carregar por falta de
-dependência.
+What is left is the group to verify: no required dependency was left without
+an explanation. Nothing, in view of the API, stops the pack from loading for lack of
+a dependency.
 
-## Os 10 mods que mais dependências obrigatórias exigem
+## The 10 mods that require the most required dependencies
 
-Só jars. Os pacotes de recursos ficam de fora do ranking, porque declaram
-dependências de mods de cliente que não passam pelo carregador.
+Jars only. Resource packs stay out of the ranking, because they declare
+dependencies of client mods that do not go through the loader.
 
-| # | Mod | Obrigatórias | Satisfeitas | Em falta |
+| # | Mod | Required | Satisfied | Missing |
 |---:|---|---:|---:|---:|
 | 1 | Integrated Mowzie's Mobs | 6 | 6 | 0 |
 | 2 | Integrated Bosses of Mass Destruction | 5 | 5 | 0 |
@@ -76,12 +76,12 @@ dependências de mods de cliente que não passam pelo carregador.
 | 9 | Arsenal (RPG Series) | 3 | 3 | 0 |
 | 10 | Artifacts | 3 | 3 | 0 |
 
-## Candidatos a estar a fazer nada
+## Candidates for doing nothing
 
-Critério: ninguém no pack os declara como dependência, não são bibliotecas
-segundo `docs/mods.md`, e não são pacotes de textura nem shaders. Sobram 143
-itens. Ser folha é normal num mod de conteúdo, por isso esta lista serve para
-triagem e não para remoção: o que interessa é se o mod muda alguma coisa em jogo.
+Criterion: nobody in the pack declares them as a dependency, they are not libraries
+according to `docs/mods.md`, and they are not texture packs nor shaders. 143
+items are left. Being a leaf is normal in a content mod, so this list serves for
+triage and not for removal: what matters is whether the mod changes anything in game.
 
 - YUNG's Bridges (Forge/NeoForge)
 - Guard Villagers
@@ -227,20 +227,20 @@ triagem e não para remoção: o que interessa é se o mod muda alguma coisa em 
 - H's bosses
 - Realm RPG: Quests & Rewards
 
-## Versões dos ficheiros
+## Versions of the files
 
-Os 237 jars declaram todos 1.20.1 e Forge nas `gameVersions` do ficheiro.
-Os outros 33 itens são `.zip`: pacotes de recursos e shaders, que não
-dependem do carregador de mods e por isso não têm versão de Forge a declarar.
+All 237 jars declare 1.20.1 and Forge in the `gameVersions` of the file.
+The other 33 items are `.zip`: resource packs and shaders, which do not
+depend on the mod loader and therefore have no Forge version to declare.
 
-## Nomes de ficheiro com outro carregador
+## File names with another loader
 
-Estes 5 jars trazem o nome de outro carregador no ficheiro, e ao mesmo
-tempo declaram Forge e 1.20.1 nas `gameVersions`. Em 1.20.1 isso é normal:
-o NeoForge ainda era o Forge 47.x e os dois lados partilhavam o mesmo jar.
-Fica a lista para conferir no log se algum deles reclamar do carregador.
+These 5 jars carry the name of another loader in the file, and at the same
+time declare Forge and 1.20.1 in the `gameVersions`. In 1.20.1 that is normal:
+NeoForge was still Forge 47.x and the two sides shared the same jar.
+The list stays so it can be checked in the log if any of them complains about the loader.
 
-| Mod | Ficheiro | Marcador |
+| Mod | File | Marker |
 |---|---|---|
 | Accessories | `accessories-neoforge-1.0.0-beta.48+1.20.1.jar` | neoforge |
 | Advanced Wall Climber API | `awcapi-neoforge-1.20.1-1.0.3.jar` | neoforge |
@@ -248,17 +248,17 @@ Fica a lista para conferir no log se algum deles reclamar do carregador.
 | The Aether | `aether-1.20.1-1.5.2-neoforge.jar` | neoforge |
 | Towns and Towers | `Towns-and-Towers-1.12-Fabric+Forge.jar` | fabric |
 
-## O que este relatório não prova
+## What this report does not prove
 
-- Uma dependência obrigatória satisfeita dentro do pack só prova que o
-  `projectID` está no manifest. Não prova que a versão do ficheiro seja
-  compatível com quem a pede, nem que carregue sem erro em jogo.
-- Um `modId` em falta pode estar tapado por outro mod que forneça a mesma API
-  com outro `projectID`. A API não diz isso, e o relatório marca como em falta.
-- `relationType` 1 é uma biblioteca embutida no jar de quem a declara. Conta
-  como resolvida por definição, sem verificação do conteúdo do jar.
-- Nada disto foi testado em jogo. A prova é o arranque do pack no launcher.
-- Um `.zip` no manifest é tratado como pacote de recursos pelo nome do
-  ficheiro. Se algum desses itens for outra coisa, a classificação de origem
-  das dependências em falta muda.
-- O `overrides/mods` está vazio, por isso não há jars locais a analisar.
+- A required dependency satisfied inside the pack only proves that the
+  `projectID` is in the manifest. It does not prove that the version of the file is
+  compatible with whoever asks for it, nor that it loads without error in game.
+- A missing `modId` may be covered by another mod that provides the same API
+  with another `projectID`. The API does not say that, and the report marks it as missing.
+- `relationType` 1 is a library embedded in the jar of whoever declares it. It counts
+  as resolved by definition, without verification of the jar's contents.
+- None of this was tested in game. The proof is the pack starting in the launcher.
+- A `.zip` in the manifest is treated as a resource pack by the name of the
+  file. If any of those items is something else, the origin classification of the
+  missing dependencies changes.
+- The `overrides/mods` is empty, so there are no local jars to analyse.
