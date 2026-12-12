@@ -7,7 +7,7 @@ no world was opened and nothing was synced with the instance.
 
 ## Files created
 
-| File (inside `bombom-0.0.3\`) | Bytes | What it is |
+| File (inside `bombom-0.0.3\`, the layout before the restructure; paths below are relative to it) | Bytes | What it is |
 |---|---|---|
 | `overrides\mods\realmrpg_quests-0.1.1-forge-1.20.1.jar` | 981 055 | copy of `.backups\jars-manuais\`, same SHA1 (`72aee7d0…`) |
 | `overrides\config\ftbquests\chapters\sidequests.snbt` | 1 143 | new chapter |
@@ -98,12 +98,13 @@ in the quest file).
 
 ## What was not touched
 
-- `bombom-0.0.3\manifest.json` — modification date 2026-12-08 00:32, before
+- `bombom-0.0.3\manifest.json` (the old layout; now `pack\manifest.json`) — modification date 2026-12-08 00:32, before
   this session. Realm RPG enters as a local jar, like Advancement Portals and
   Aether, and not as an entry in the manifest.
 - `.backups\gerar-datapack-olho.py`, `.backups\gerar-trancas.py`,
-  `.backups\sincronizar-instancia.py`, `.backups\gerar-zip.py` — modification
-  dates 2026-12-07/08, all before this session.
+  `.backups\sincronizar-instancia.py`, `.backups\gerar-zip.py` — the `.backups\`
+  layout of the time (all but `gerar-trancas.py` are now in `tools\`) —
+  modification dates 2026-12-07/08, all before this session.
 - `config\paxi\datapacks\bombom-gates\`, `config\advancement_portals-common.toml`,
   `options.txt`, `modlist.html`.
 - Nothing was copied to the OffPrism instance and no zip was generated: they are left
