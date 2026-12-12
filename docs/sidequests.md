@@ -1,161 +1,161 @@
-# Sidequests: Bountiful e Realm RPG: Quests & Rewards
+# Sidequests: Bountiful and Realm RPG: Quests & Rewards
 
-Plano para o pack `bombom-0.0.3` (Minecraft 1.20.1, Forge 47.4.28, Java 17).
-Escrito a 2026-12-09 a partir do estado real do pack, dos jars da instância e da
-API do CurseForge. **Nada foi alterado no pack nem na instância**: este documento
-é só o plano.
+Plan for the pack `bombom-0.0.3` (Minecraft 1.20.1, Forge 47.4.28, Java 17).
+Written on 2026-12-09 from the real state of the pack, from the instance's jars and from the
+CurseForge API. **Nothing was changed in the pack nor in the instance**: this document
+is only the plan.
 
-## Resumo em três linhas
+## Summary in three lines
 
-- **Bountiful já está no pack e a correr.** Está no `manifest.json`
-  (`projectID 309516`, `fileID 5937417`, `required: true`), o jar
-  `Bountiful-6.0.4+1.20.1-forge.jar` está na instância e o `latest.log` mostra o
-  mod a registar os quadros de contratos nas aldeias. Não há nada a instalar.
-  Falta só configurar/integrar.
-- **Realm RPG: Quests & Rewards não está no pack nem na instância**, mas o jar
-  `realmrpg_quests-0.1.1-forge-1.20.1.jar` (958 KB, `fileID 5388398`) está em
-  `.backups\jars-manuais\`, que é o ficheiro mais recente que existe para 1.20.1
-  Forge. A config do mod (`overrides\config\realmrpg\quests\`) já viaja no pack.
-- **Não é preciso o owner descarregar nada da CurseForge.** Ver secção 5.
+- **Bountiful is already in the pack and running.** It is in the `manifest.json`
+  (`projectID 309516`, `fileID 5937417`, `required: true`), the jar
+  `Bountiful-6.0.4+1.20.1-forge.jar` is in the instance and the `latest.log` shows the
+  mod registering the contract boards in the villages. There is nothing to install.
+  All that is missing is configuring/integrating it.
+- **Realm RPG: Quests & Rewards is not in the pack nor in the instance**, but the jar
+  `realmrpg_quests-0.1.1-forge-1.20.1.jar` (958 KB, `fileID 5388398`) is in
+  `.backups\jars-manuais\`, which is the most recent file that exists for 1.20.1
+  Forge. The mod config (`overrides\config\realmrpg\quests\`) already travels in the pack.
+- **The owner does not need to download anything from CurseForge.** See section 5.
 
-## 1. O que cada mod faz
+## 1. What each mod does
 
 ### Bountiful — 6.0.4+1.20.1 (Ejektaflex, `projectID 309516`)
 
-Quadros de contratos ("bounty boards") em aldeias. Cada quadro tem um **decreto**
-que decide o que oferece:
+Contract boards ("bounty boards") in villages. Each board has a **decree**
+that decides what it offers:
 
-- **Objetivos** (`bounty_pools/*_objs.json`): entregar X de um item, num
-  intervalo de quantidades. Cada entrada tem `type`, `content` (id do item),
-  `amount {min,max}` e `unitWorth` (quanto vale em "valor" para calcular a
-  recompensa).
-- **Recompensas** (`bounty_pools/*_rews.json`): itens com pesos, raridade
-  (`COMMON`…`EPIC`) e o mesmo `unitWorth`.
-- **Decretos** (`bounty_decrees/<profissao>.json`): só listam nomes de pools por
-  profissão — `farmer`, `fisherman`, `toolsmith`, `librarian`, `cleric`,
+- **Objectives** (`bounty_pools/*_objs.json`): deliver X of an item, in a
+  range of amounts. Each entry has `type`, `content` (item id),
+  `amount {min,max}` and `unitWorth` (how much it is worth in "value" to calculate the
+  reward).
+- **Rewards** (`bounty_pools/*_rews.json`): items with weights, rarity
+  (`COMMON`…`EPIC`) and the same `unitWorth`.
+- **Decrees** (`bounty_decrees/<profession>.json`): they only list the names of pools per
+  profession — `farmer`, `fisherman`, `toolsmith`, `librarian`, `cleric`,
   `armorer`, `butcher`, `fletcher`, `leatherer`, `shepherd`, `mapper`,
-  `inventor`, mais os pools "genéricos" `_all_objs`, `_all_rews`,
+  `inventor`, plus the "generic" pools `_all_objs`, `_all_rews`,
   `_metal_objs`, `_gardening_rews`, `_equip_rews`.
-- Conteúdo registado no jar: bloco **`bountiful:bountyboard`**, itens
-  **`bountiful:bounty`** (o contrato que o jogador leva) e **`bountiful:decree`**
-  (aplica um decreto a um quadro).
-- Os quadros entram nas aldeias por peça de jigsaw
-  (`data/bountiful/structures/village/common/bounty_gazebo.nbt`), registada para
-  plains, savanna, snowy, taiga e desert — o log confirma as cinco.
-- **Tudo é data-driven e recarregável.** O mod lê pools e decretos de
-  `data/bountiful/...` (datapacks) **e** de `config/bountiful/bounty_pools` e
-  `config/bountiful/bounty_decrees`, como o próprio log diz:
+- Content registered in the jar: block **`bountiful:bountyboard`**, items
+  **`bountiful:bounty`** (the contract the player takes) and **`bountiful:decree`**
+  (applies a decree to a board).
+- The boards come into the villages through a jigsaw piece
+  (`data/bountiful/structures/village/common/bounty_gazebo.nbt`), registered for
+  plains, savanna, snowy, taiga and desert — the log confirms the five.
+- **Everything is data-driven and reloadable.** The mod reads pools and decrees from
+  `data/bountiful/...` (datapacks) **and** from `config/bountiful/bounty_pools` and
+  `config/bountiful/bounty_decrees`, as the log itself says:
   `Trying to load unloaded files from: config\bountiful\bounty_pools`.
-- Config existente: `overrides\config\bountiful\bountiful.json` com
+- Existing config: `overrides\config\bountiful\bountiful.json` with
   `boardUpdateFrequency: 45`, `boardGenFrequency: 2`,
   `shouldBountiesHaveTimersAndExpire: true`, `maxNumRewards: 2`,
-  `objectiveModifier: 0`, `showCompletionToast: true` e `dataPackExclusions`
-  (que já exclui `bounty_pools/bountiful/example_pool`,
-  `bounty_pools/*/another_example` e `bounty_decrees/other/*`).
+  `objectiveModifier: 0`, `showCompletionToast: true` and `dataPackExclusions`
+  (which already excludes `bounty_pools/bountiful/example_pool`,
+  `bounty_pools/*/another_example` and `bounty_decrees/other/*`).
 
 ### Realm RPG: Quests & Rewards — 0.1.1-forge-1.20.1 (NoCube, `projectID 1021783`)
 
-Sistema de quests repetíveis estilo MMORPG, feito em MCreator:
+Repeatable MMORPG-style quest system, made in MCreator:
 
-- Estruturas novas no Overworld com **NPCs** (angler, cook, monster hunter)
-  dentro; falar com o NPC dá uma quest gerada proceduralmente.
-- **Diário de quests** (tecla `J`) e **overlay de seguimento** (tecla `K`);
+- New structures in the Overworld with **NPCs** (angler, cook, monster hunter)
+  inside; talking to the NPC gives a procedurally generated quest.
+- **Quest journal** (key `J`) and **tracking overlay** (key `K`);
   item `realmrpg_quests:quest_book`.
-- Uma quest de cada vez; recusa-se no diário; o NPC não repete a mesma quest
-  seguida; quests competitivas em multiplayer (quem entrega primeiro leva).
-- **Conteúdo data-driven**: a definição das quests está em
-  `config/realmrpg/quests/<npc>.json`, com 15 pares de blocos `_c1..` (comuns) e
-  `_r1..` (raras). Tipos usados no ficheiro atual: `deliver`, `kill`, `catch`,
-  `tillage`, `craft`, `crit`. Cada bloco aponta para
-  `questTarget = realmrpg_quests:quests/<npc>/<nome>` (uma **tag** de itens ou de
-  entidades) e `questReward = realmrpg_quests:rewards/<...>` (uma **loot
-  table**), o que quer dizer que **tanto os alvos como as recompensas se podem
-  substituir por datapack**, sem tocar no jar (licença All Rights Reserved).
-- Conquistas próprias, confirmadas dentro do jar:
+- One quest at a time; it is refused in the journal; the NPC does not repeat the same quest
+  in a row; competitive quests in multiplayer (whoever delivers first takes it).
+- **Data-driven content**: the definition of the quests is in
+  `config/realmrpg/quests/<npc>.json`, with 15 pairs of blocks `_c1..` (common) and
+  `_r1..` (rare). Types used in the current file: `deliver`, `kill`, `catch`,
+  `tillage`, `craft`, `crit`. Each block points to
+  `questTarget = realmrpg_quests:quests/<npc>/<nome>` (a **tag** of items or of
+  entities) and `questReward = realmrpg_quests:rewards/<...>` (a **loot
+  table**), which means that **both the targets and the rewards can be
+  replaced by datapack**, without touching the jar (All Rights Reserved licence).
+- Its own advancements, confirmed inside the jar:
   `realmrpg_quests:root`, `complete_quest`, `complete_10_quests`,
-  `complete_100_quests`, `refuse_quest`, e as três do chefe sem cabeça.
-  São o gancho natural para o FTB Quests verificar atividade **sem** rewards
-  duplicados.
-- Estruturas: 127 `.nbt` (casas de angler, casa do cook, etc.) mais 9 receitas,
-  22 loot tables e 57 worldgen JSONs.
-- Dependências declaradas no `mods.toml`: `loaderVersion="[47,)"`,
-  `minecraft [1.20.1]`, e `geckolib` + `curios_api` (ambas opcionais no toml,
-  mas a CurseForge lista-as como obrigatórias). **As duas já estão na instância**
+  `complete_100_quests`, `refuse_quest`, and the three of the headless boss.
+  They are the natural hook for FTB Quests to check activity **without** duplicated
+  rewards.
+- Structures: 127 `.nbt` (angler houses, the cook's house, etc.) plus 9 recipes,
+  22 loot tables and 57 worldgen JSONs.
+- Dependencies declared in the `mods.toml`: `loaderVersion="[47,)"`,
+  `minecraft [1.20.1]`, and `geckolib` + `curios_api` (both optional in the toml,
+  but CurseForge lists them as required). **Both are already in the instance**
   (`geckolib-forge-1.20.1-4.8.4.jar`, `curios-forge-5.14.1+1.20.1.jar`).
 
-## 2. Compatibilidade com 1.20.1 / Forge 47.4.28
+## 2. Compatibility with 1.20.1 / Forge 47.4.28
 
-| Verificação | Bountiful 6.0.4 | Realm RPG 0.1.1 |
+| Check | Bountiful 6.0.4 | Realm RPG 0.1.1 |
 |---|---|---|
-| Versões do ficheiro na CurseForge | só 1.20.1 Forge | só 1.20.1 Forge |
-| Último ficheiro para 1.20.1 | **6.0.4 (5937417), 2024-11-25** — é o que temos | **0.1.1 (5388398), 2024-05-31** — é o que temos |
-| Dependências | `kotlinforforge 4.12.0` ✓ na instância, `Kambrik 6.1.1` ✓ na instância | GeckoLib ✓, Curios ✓ |
-| Já carregou neste pack | **sim**, provado no `latest.log` (2026-12-09) | nunca carregou aqui |
-| Risco de conflito conhecido | nenhum; só gere as próprias peças de aldeia | adiciona estruturas e worldgen ao Overworld (convive com Terralith/lithostitched; esperar avisos de jigsaw, não erros) |
+| File versions on CurseForge | only 1.20.1 Forge | only 1.20.1 Forge |
+| Last file for 1.20.1 | **6.0.4 (5937417), 2024-11-25** — it is the one we have | **0.1.1 (5388398), 2024-05-31** — it is the one we have |
+| Dependencies | `kotlinforforge 4.12.0` ✓ in the instance, `Kambrik 6.1.1` ✓ in the instance | GeckoLib ✓, Curios ✓ |
+| Has it already loaded in this pack | **yes**, proven in the `latest.log` (2026-12-09) | it has never loaded here |
+| Known conflict risk | none; it only manages its own village pieces | adds structures and worldgen to the Overworld (it lives with Terralith/lithostitched; expect jigsaw warnings, not errors) |
 
-Notas de compatibilidade que valem para o pack:
+Compatibility notes that are worth it for the pack:
 
-- Bountiful **não** tem qualquer integração com o FTB Quests, e o Realm RPG
-  também não. Não há tarefa "bounty" nem "npc" no FTB Quests — a ligação faz-se
-  pelos itens e pelas conquistas dos dois mods (secção 3).
-- Tipos de tarefa realmente disponíveis no FTB Quests instalado
-  (`ftb-quests-forge-2001.4.22.jar`), lidos do jar:
+- Bountiful has **no** integration with FTB Quests at all, and Realm RPG
+  neither. There is no "bounty" nor "npc" task in FTB Quests — the link is made
+  through the items and the advancements of the two mods (section 3).
+- Task types really available in the installed FTB Quests
+  (`ftb-quests-forge-2001.4.22.jar`), read from the jar:
   `item`, `fluid`, `forge_energy`, `xp`, `checkmark`, `advancement`, `biome`,
   `dimension`, `kill`, `stat`, `observation`, `stage`, `custom`, `location`,
-  `structure`. **Não existe** `structure` para templates de jigsaw — o
-  `StructureTask` procura estruturas do registo `worldgen/structure`, e nem o
-  quadro do Bountiful nem as casas do Realm RPG estão lá (são peças de jigsaw).
-  Por isso o plano usa item/conquista/checkmark, que são detetáveis.
-- O Realm RPG vai dar **mais uma** loot table com o olho de ender? **Não.**
-  Varrido o jar inteiro a 2026-12-09: das 22 loot tables (incluindo as de
-  `loot_tables/rewards/`), **nenhuma** menciona `ender_eye`. A tranca do
-  `bombom-gates` não é afetada e o `.backups\gerar-datapack-olho.py` fica como
-  está.
+  `structure`. There **is no** `structure` for jigsaw templates — the
+  `StructureTask` looks for structures of the `worldgen/structure` registry, and neither the
+  Bountiful board nor the Realm RPG houses are there (they are jigsaw pieces).
+  That is why the plan uses item/advancement/checkmark, which are detectable.
+- Is Realm RPG going to add **one more** loot table with the eye of ender? **No.**
+  The whole jar was swept on 2026-12-09: of the 22 loot tables (including those of
+  `loot_tables/rewards/`), **none** mentions `ender_eye`. The gate of
+  `bombom-gates` is not affected and `.backups\gerar-datapack-olho.py` stays as
+  it is.
 
-## 3. Plano de integração
+## 3. Integration plan
 
-Filosofia: **o FTB Quests é o índice, os dois mods são o conteúdo.** O FTB
-Quests não passa a controlar quests do Realm RPG (não consegue) nem bounties do
-Bountiful (não consegue). Serve para (a) apresentar as duas atividades, (b)
-marcar progresso com o que é detetável, (c) dar recompensas do pack sem duplicar
-as dos mods, e (d) nunca bloquear a progressão dos tiers.
+Philosophy: **FTB Quests is the index, the two mods are the content.** FTB
+Quests does not start controlling Realm RPG quests (it cannot) nor Bountiful
+bounties (it cannot). It serves to (a) present the two activities, (b)
+mark progress with what is detectable, (c) give pack rewards without duplicating
+the mods' ones, and (d) never block the progression of the tiers.
 
-### Fase 1 — Ligar os dois mods à progressão com um capítulo novo do FTB Quests
+### Phase 1 — Linking the two mods to the progression with a new FTB Quests chapter
 
-Capítulo: `sidequests.snbt`, `order_index: 5` (depois dos cinco tiers),
+Chapter: `sidequests.snbt`, `order_index: 5` (after the five tiers),
 `id: "C1D2E3F405162738"`, `title: "Sidequests - Contratos e Encontros"`,
-`icon: "minecraft:writable_book"`. Sem dependências vindas dos tiers 1-5, e
-nenhum tier depende dele: é opcional por construção.
+`icon: "minecraft:writable_book"`. With no dependencies coming from tiers 1-5, and
+no tier depends on it: it is optional by construction.
 
-Duas colunas dentro do capítulo:
+Two columns inside the chapter:
 
-**Coluna A — Contratos (Bountiful), x = 0**
+**Column A — Contracts (Bountiful), x = 0**
 
-| Id da quest | Título | Tarefa | Recompensa |
+| Quest id | Title (pt-BR, translated) | Task | Reward |
 |---|---|---|---|
-| `5D0E1F2A3B4C5D60` | O quadro de contratos | `checkmark` (o jogador procura uma aldeia e confirma) | 8 esmeraldas + `bountiful:decree` |
-| `5D0E1F2A3B4C5D61` | Primeiro contrato | `item` `bountiful:bounty` ×1, `consume_items: false` | 1 baú de loot do pack (`minecraft:loot_table` não existe como reward: usar itens) |
-| `5D0E1F2A3B4C5D62` | Contratos a sério | `stat` — `minecraft:custom` / `minecraft:talked_to_villager` ou contagem de contratos entregues, a validar em jogo | XP 200 |
+| `5D0E1F2A3B4C5D60` | The contract board | `checkmark` (the player looks for a village and confirms) | 8 emeralds + `bountiful:decree` |
+| `5D0E1F2A3B4C5D61` | First contract | `item` `bountiful:bounty` ×1, `consume_items: false` | 1 loot chest of the pack (`minecraft:loot_table` does not exist as a reward: use items) |
+| `5D0E1F2A3B4C5D62` | Contracts for real | `stat` — `minecraft:custom` / `minecraft:talked_to_villager` or a count of contracts delivered, to validate in game | XP 200 |
 
-**Coluna B — Encontros (Realm RPG), x = 6**
+**Column B — Encounters (Realm RPG), x = 6**
 
-| Id da quest | Título | Tarefa | Recompensa |
+| Quest id | Title (pt-BR, translated) | Task | Reward |
 |---|---|---|---|
-| `6E1F2A3B4C5D6E70` | Um NPC pelo mundo | `item` `realmrpg_quests:quest_book` ×1 | XP 100 |
-| `6E1F2A3B4C5D6E71` | Primeira quest concluída | `advancement` `realmrpg_quests:complete_quest` | 16 esmeraldas |
-| `6E1F2A3B4C5D6E72` | Dez quests | `advancement` `realmrpg_quests:complete_10_quests` | item raro do pack (a decidir pelo owner) |
-| `6E1F2A3B4C5D6E73` | Cem quests | `advancement` `realmrpg_quests:complete_100_quests` | XP 1000 |
+| `6E1F2A3B4C5D6E70` | An NPC around the world | `item` `realmrpg_quests:quest_book` ×1 | XP 100 |
+| `6E1F2A3B4C5D6E71` | First quest completed | `advancement` `realmrpg_quests:complete_quest` | 16 emeralds |
+| `6E1F2A3B4C5D6E72` | Ten quests | `advancement` `realmrpg_quests:complete_10_quests` | rare item of the pack (to be decided by the owner) |
+| `6E1F2A3B4C5D6E73` | One hundred quests | `advancement` `realmrpg_quests:complete_100_quests` | XP 1000 |
 
-Todas as tarefas acima foram escolhidas por existirem de facto: os três ids de
-conquista foram lidos do jar do Realm RPG, e os itens `bountiful:bounty`,
-`bountiful:decree`, `bountiful:bountyboard`, `realmrpg_quests:quest_book` estão
-registados nos respetivos `BountifulContent.class` e nas tags do jar.
+All the tasks above were chosen because they do exist in fact: the three
+advancement ids were read from the Realm RPG jar, and the items `bountiful:bounty`,
+`bountiful:decree`, `bountiful:bountyboard`, `realmrpg_quests:quest_book` are
+registered in the respective `BountifulContent.class` and in the jars' tags.
 
-Esta fase não tem risco: é só ficheiros SNBT do FTB Quests.
+This phase has no risk: it is only FTB Quests SNBT files.
 
-### Fase 2 — Bounties com a cara do pack (datapack próprio)
+### Phase 2 — Bounties with the pack's face (own datapack)
 
-Criar um datapack novo, ao lado do `bombom-gates`, carregado pelo Paxi:
+Create a new datapack, beside `bombom-gates`, loaded by Paxi:
 
 `overrides/config/paxi/datapacks/bombom-sidequests/`
 
@@ -164,154 +164,154 @@ pack.mcmeta                        (pack_format 15, "ModpackBombom: sidequests")
 data/bombom/bounty_pools/pack_objs.json
 data/bombom/bounty_pools/pack_rews.json
 data/bombom/bounty_decrees/pack.json
-data/bombom/loot_tables/sidequests/*.json      (recompensas do FTB Quests, se se quiser loot em vez de itens fixos)
-data/realmrpg_quests/tags/items/quests/...     (só se for preciso alargar alvos do Realm RPG)
+data/bombom/loot_tables/sidequests/*.json      (FTB Quests rewards, if loot is wanted instead of fixed items)
+data/realmrpg_quests/tags/items/quests/...     (only if the Realm RPG targets need to be widened)
 ```
 
-Conteúdo pensado:
+Planned content:
 
-- `pack_objs.json`: objetivos com itens que o pack já produz e que hoje não
-  interessam a ninguém — peixe do Aquaculture, pratos do Farmer's Delight,
-  lingotes do Aether/Cataclysm, materiais do BetterEnd, minérios do Create.
-  `unitWorth` baixo para os comuns, alto para os de tier alto.
-- `pack_rews.json`: recompensas em esmeraldas + itens do pack (não em itens do
-  Realm RPG, para os dois sistemas não se contaminarem).
-- `pack.json`: decreto que lista `pack_objs` em `objectives` e `pack_rews` +
-  `_all_rews` em `rewards`. **Não** usar a pasta `other/`, que o
-  `dataPackExclusions` do `bountiful.json` já manda ignorar; `bombom/` passa.
-- Como o datapack entra pelo Paxi, muda-se com `/reload` e não obriga a reiniciar
-  o jogo (ao contrário das configs do Advancement Portals).
+- `pack_objs.json`: objectives with items that the pack already produces and that today
+  interest nobody — Aquaculture fish, Farmer's Delight dishes,
+  Aether/Cataclysm ingots, BetterEnd materials, Create ores.
+  Low `unitWorth` for the common ones, high for the high tier ones.
+- `pack_rews.json`: rewards in emeralds + items of the pack (not in items of
+  Realm RPG, so that the two systems do not contaminate each other).
+- `pack.json`: decree that lists `pack_objs` in `objectives` and `pack_rews` +
+  `_all_rews` in `rewards`. Do **not** use the `other/` folder, which the
+  `dataPackExclusions` of `bountiful.json` already tells it to ignore; `bombom/` passes.
+- As the datapack comes in through Paxi, it is changed with `/reload` and does not force a restart
+  of the game (unlike the configs of Advancement Portals).
 
-Risco a validar em jogo: o decreto novo tem de aparecer como item aplicável a um
-quadro. Se o mod só aceitar decretos das suas pools, cai-se no plano B (Fase 2b):
-mudar `dataPackExclusions` para `[]` no `bountiful.json` e pôr as pools em
-`config/bountiful/bounty_pools/bountiful/` como ficheiros próprios.
+Risk to validate in game: the new decree has to show up as an item applicable to a
+board. If the mod only accepts decrees from its own pools, we fall back to plan B (Phase 2b):
+change `dataPackExclusions` to `[]` in `bountiful.json` and put the pools in
+`config/bountiful/bounty_pools/bountiful/` as our own files.
 
-### Fase 3 — Afinar as quests do Realm RPG ao pack (opcional, mais invasiva)
+### Phase 3 — Tuning the Realm RPG quests to the pack (optional, more invasive)
 
-Só depois de o mod correr e ser jogado:
+Only after the mod runs and is played:
 
-- Nos três ficheiros `overrides\config\realmrpg\quests\{angler,cook,monster_hunter}.json`,
-  trocar `questReward_c*`/`questReward_r*` de
-  `realmrpg_quests:rewards/...` para `bombom:rewards/...` (loot tables nossas, no
-  datapack da Fase 2). Ganha-se controlo das recompensas sem tocar no jar nem
-  nos ficheiros do mod.
-- Alargar alvos (tags `realmrpg_quests:quests/<npc>/<nome>`) com itens do pack,
-  por override de tag no datapack. Exemplo já feito pelo próprio mod: a tag
-  `angler/baits` inclui `aquaculture:minnow` e `aquaculture:worm` — ou seja, o
-  autor já pensou em packs com Aquaculture.
-- Mexer em `timeBeforeNextQuest` (100), `commonQuestCount`/`rareQuestCount` e
-  `questExp_*` para o esforço bater certo com o dos tiers.
+- In the three files `overrides\config\realmrpg\quests\{angler,cook,monster_hunter}.json`,
+  swap `questReward_c*`/`questReward_r*` from
+  `realmrpg_quests:rewards/...` to `bombom:rewards/...` (our loot tables, in the
+  datapack of Phase 2). Control over the rewards is gained without touching the jar nor
+  the mod files.
+- Widen the targets (tags `realmrpg_quests:quests/<npc>/<nome>`) with items of the pack,
+  by tag override in the datapack. Example already made by the mod itself: the tag
+  `angler/baits` includes `aquaculture:minnow` and `aquaculture:worm` — that is, the
+  author already thought of packs with Aquaculture.
+- Touch `timeBeforeNextQuest` (100), `commonQuestCount`/`rareQuestCount` and
+  `questExp_*` so that the effort matches that of the tiers.
 
-**Não fazer** nesta fase: criar NPCs novos. Isso exigiria itens/estruturas
-novos (impossível sem o código-fonte do mod, que é MCreator e All Rights
+**Do not do** in this phase: create new NPCs. That would require new
+items/structures (impossible without the mod's source code, which is MCreator and All Rights
 Reserved).
 
-### O que fica de fora, de propósito
+### What is left out, on purpose
 
-- Nenhum tier 1-5 passa a depender das sidequests, e nenhuma sidequest dá
-  avanço de tier, olho de ender ou item de tranca. A progressão do pack fica
-  como está (`docs/progression.md`).
-- `config/bountiful/bountiful.json` mantém os valores do autor na Fase 1. Só se
-  mexe em `boardUpdateFrequency`/`shouldBountiesHaveTimersAndExpire` se o owner
-  achar os contratos lentos ou stressantes.
+- No tier 1-5 starts depending on the sidequests, and no sidequest gives
+  tier progress, eye of ender or gate item. The progression of the pack stays
+  as it is (`docs/progression.md`).
+- `config/bountiful/bountiful.json` keeps the author's values in Phase 1. It is only
+  touched in `boardUpdateFrequency`/`shouldBountiesHaveTimersAndExpire` if the owner
+  finds the contracts slow or stressful.
 
-## 4. Ficheiros a criar / modificar em `bombom-0.0.3\overrides\`
+## 4. Files to create / modify in `bombom-0.0.3\overrides\`
 
-### Criar
+### Create
 
-| Ficheiro | Fase | Nota |
+| File | Phase | Note |
 |---|---|---|
-| `mods\realmrpg_quests-0.1.1-forge-1.20.1.jar` | 1 | cópia de `.backups\jars-manuais\`; mesmo tratamento do Advancement Portals e do Aether |
-| `config\ftbquests\chapters\sidequests.snbt` | 1 | capítulo novo, `order_index: 5` |
-| `config\ftbquests\quests\side_1.snbt` … `side_7.snbt` | 1 | uma quest por ficheiro, como nos tiers |
+| `mods\realmrpg_quests-0.1.1-forge-1.20.1.jar` | 1 | copy of `.backups\jars-manuais\`; same treatment as Advancement Portals and the Aether |
+| `config\ftbquests\chapters\sidequests.snbt` | 1 | new chapter, `order_index: 5` |
+| `config\ftbquests\quests\side_1.snbt` … `side_7.snbt` | 1 | one quest per file, as in the tiers |
 | `config\paxi\datapacks\bombom-sidequests\pack.mcmeta` | 2 | `pack_format: 15` |
-| `config\paxi\datapacks\bombom-sidequests\data\bombom\bounty_pools\pack_objs.json` | 2 | objetivos |
-| `config\paxi\datapacks\bombom-sidequests\data\bombom\bounty_pools\pack_rews.json` | 2 | recompensas |
-| `config\paxi\datapacks\bombom-sidequests\data\bombom\bounty_decrees\pack.json` | 2 | decreto |
-| `config\paxi\datapacks\bombom-sidequests\data\bombom\loot_tables\sidequests\*.json` | 2/3 | recompensas |
+| `config\paxi\datapacks\bombom-sidequests\data\bombom\bounty_pools\pack_objs.json` | 2 | objectives |
+| `config\paxi\datapacks\bombom-sidequests\data\bombom\bounty_pools\pack_rews.json` | 2 | rewards |
+| `config\paxi\datapacks\bombom-sidequests\data\bombom\bounty_decrees\pack.json` | 2 | decree |
+| `config\paxi\datapacks\bombom-sidequests\data\bombom\loot_tables\sidequests\*.json` | 2/3 | rewards |
 
-### Modificar
+### Modify
 
-| Ficheiro | Fase | O que muda |
+| File | Phase | What changes |
 |---|---|---|
-| `config\ftbquests\lang\pt_br.snbt` | 1 | acrescentar `chapter.C1D2E3F405162738.title`, `quest.<id>.title`, `.quest_subtitle`, `.quest_desc` das 7 quests |
-| `config\bountiful\bountiful.json` | 2b | só se a Fase 2 falhar: `dataPackExclusions: []` |
+| `config\ftbquests\lang\pt_br.snbt` | 1 | add `chapter.C1D2E3F405162738.title`, `quest.<id>.title`, `.quest_subtitle`, `.quest_desc` of the 7 quests |
+| `config\bountiful\bountiful.json` | 2b | only if Phase 2 fails: `dataPackExclusions: []` |
 | `config\realmrpg\quests\angler.json` | 3 | `questReward_*` → `bombom:rewards/...` |
 | `config\realmrpg\quests\cook.json` | 3 | idem |
 | `config\realmrpg\quests\monster_hunter.json` | 3 | idem |
 
-### Não tocar
+### Do not touch
 
-- `bombom-0.0.3\manifest.json` — o Bountiful já lá está; o Realm RPG entra como
-  jar local, como o Advancement Portals e o Aether.
-- `config\paxi\datapacks\bombom-gates\` e os scripts que o geram
-  (`tools\gerar-datapack-olho.py`, e o antigo `.backups\gerar-trancas.py`).
-- `config\advancement_portals-common.toml` e as conquistas
+- `bombom-0.0.3\manifest.json` — Bountiful is already there; Realm RPG comes in as a
+  local jar, like Advancement Portals and the Aether.
+- `config\paxi\datapacks\bombom-gates\` and the scripts that generate it
+  (`tools\gerar-datapack-olho.py`, and the old `.backups\gerar-trancas.py`).
+- `config\advancement_portals-common.toml` and the advancements
   `modpackbombom:tier*`.
-- `bombom-0.0.3\overrides\config\` de outros mods, `options.txt`, `modlist.html`.
+- `bombom-0.0.3\overrides\config\` of other mods, `options.txt`, `modlist.html`.
 
-⚠ **Armadilha encontrada:** `gerar-trancas.py` ainda aponta para o layout antigo
-(`E:\Workspace\Projects\ModpackBombom\bombom-0.0.2`, quando o pack ainda não era
-`pack/`). Esse script é um de uso único e vive em `.backups/`, fora do git; se
-alguém o correr outra vez, escreve na pasta errada e o datapack do olho fica
-desatualizado. A versão em uso, `tools\gerar-datapack-olho.py`, já resolve a
-raiz do repo a partir da própria localização. Quem mexer no datapack usa a de
+⚠ **Trap found:** `gerar-trancas.py` still points to the old layout
+(`E:\Workspace\Projects\ModpackBombom\bombom-0.0.2`, when the pack was not yet
+`pack/`). That script is single-use and lives in `.backups/`, outside the git; if
+someone runs it again, it writes to the wrong folder and the eye datapack ends up
+out of date. The version in use, `tools\gerar-datapack-olho.py`, already resolves the
+repo root from its own location. Whoever works on the datapack uses the one in
 `tools/`.
 
-## 5. Downloads manuais do owner
+## 5. Manual downloads for the owner
 
-**Nenhum.** O estado real:
+**None.** The real state:
 
-| Mod | O que existe hoje | Falta fazer |
+| Mod | What exists today | Left to do |
 |---|---|---|
-| Bountiful 6.0.4 | no `manifest.json` (`309516`/`5937417`), jar na instância, mod a correr em jogo | nada |
-| Realm RPG: Quests & Rewards 0.1.1 | só o jar em `.backups\jars-manuais\realmrpg_quests-0.1.1-forge-1.20.1.jar` (958 KB) | copiar o jar para `bombom-0.0.3\overrides\mods\` e espelhar na instância |
+| Bountiful 6.0.4 | in the `manifest.json` (`309516`/`5937417`), jar in the instance, mod running in game | nothing |
+| Realm RPG: Quests & Rewards 0.1.1 | only the jar in `.backups\jars-manuais\realmrpg_quests-0.1.1-forge-1.20.1.jar` (958 KB) | copy the jar to `bombom-0.0.3\overrides\mods\` and mirror it in the instance |
 
-Se o ficheiro de `.backups\jars-manuais\` se perder, o owner descarrega **este**
-e mais nenhum (página do ficheiro, escolher 1.20.1 / Forge):
+If the file in `.backups\jars-manuais\` is lost, the owner downloads **this**
+one and no other (file page, choose 1.20.1 / Forge):
 
 - Realm RPG: Quests & Rewards — `realmrpg_quests-0.1.1-forge-1.20.1.jar`
   (`fileID 5388398`)
   <https://www.curseforge.com/minecraft/mc-mods/realm-rpg-quests-rewards/files/5388398>
-  → guardar em `bombom-0.0.3\overrides\mods\`
-- Bountiful (só se a instância for refeita de zero):
+  → save in `bombom-0.0.3\overrides\mods\`
+- Bountiful (only if the instance is rebuilt from zero):
   `Bountiful-6.0.4+1.20.1-forge.jar` (`fileID 5937417`)
   <https://www.curseforge.com/minecraft/mc-mods/bountiful/files/5937417>
-  → o launcher instala sozinho, porque está no manifest. Se falhar, guardar em
+  → the launcher installs it by itself, because it is in the manifest. If it fails, save it in
   `bombom-0.0.3\overrides\mods\`.
 
-Download automático pela API continua bloqueado (All Rights Reserved nos dois,
-"third-party distribution disabled"), por isso o OffPrism não os vai buscar. É
-exatamente o mesmo caso dos 6 mods já resolvidos por jar local.
+Automatic download through the API stays blocked (All Rights Reserved on both,
+"third-party distribution disabled"), which is why OffPrism is not going to fetch them. It is
+exactly the same case as the 6 mods already solved by a local jar.
 
-## 6. Próximos passos, por ordem
+## 6. Next steps, in order
 
-1. ~~Varrer o jar do Realm RPG à procura de olho de ender~~ — **feito a
-   2026-12-09**: nenhuma das 22 loot tables dá `minecraft:ender_eye`. A tranca do
-   `bombom-gates` não é tocada e não há nada a acrescentar ao
+1. ~~Sweep the Realm RPG jar looking for eye of ender~~ — **done on
+   2026-12-09**: none of the 22 loot tables gives `minecraft:ender_eye`. The gate of
+   `bombom-gates` is not touched and there is nothing to add to
    `.backups\gerar-datapack-olho.py`.
-2. **Copiar o jar para `overrides\mods\`** e correr
-   `python .backups\gerar-zip.py`. O `CHANGELOG.md` ganha um parágrafo na 0.0.3 a
-   justificar o jar local (regra do `AGENTS.md`).
-3. **Espelhar na instância**: `python .backups\sincronizar-instancia.py` tem de
-   dizer `EM SINCRONIA`, e depois `--aplicar` se for preciso.
-4. **Arrancar o jogo e provar**: o `latest.log` tem de listar
-   `realmrpg_quests 0.1.1` na lista de mods, não pode haver
-   `Missing or unsupported mandatory dependencies`, e o criativo tem de mostrar
-   os itens `realmrpg_quests:quest_book` na JEI. Numa vila, confirmar o quadro do
-   Bountiful (já provado) e, num mundo novo, procurar uma casa de NPC do Realm
-   RPG.
-5. **Fase 1 do FTB Quests** (capítulo + 7 quests + lang pt-br), `/reload` não
-   chega para as configs do FTB Quests: validar dentro do jogo com `J` do FTB
-   Quests aberto, e confirmar que as 7 quests aparecem e que o capítulo não
-   bloqueia nada.
-6. **Fase 2** (datapack de bounties do pack): aplicar, `/reload` e verificar no
-   log `Trying to load unloaded files from: config\bountiful\bounty_pools` sem
-   erros de parse ao lado; pegar num contrato de um quadro e confirmar que os
-   objetivos novos aparecem.
-7. **Fase 3** só se o owner quiser recompensas afinadas; é config, e o ficheiro
-   a mexer é o do mod, portanto entra no changelog.
-8. **Fechar**: `python .backups\gerar-zip.py`, `CHANGELOG.md`, nota do vault
-   `02 Projetos\ModpackBombom.md`, e o item 238 do Orca passa de *planned* a
-   *done* (ou fica *planned* com a Fase 2/3 pendente).
+2. **Copy the jar to `overrides\mods\`** and run
+   `python .backups\gerar-zip.py`. The `CHANGELOG.md` gains a paragraph in 0.0.3 to
+   justify the local jar (rule of `AGENTS.md`).
+3. **Mirror it in the instance**: `python .backups\sincronizar-instancia.py` has to
+   say `EM SINCRONIA`, and then `--aplicar` if it is needed.
+4. **Start the game and prove it**: the `latest.log` has to list
+   `realmrpg_quests 0.1.1` in the mod list, there cannot be any
+   `Missing or unsupported mandatory dependencies`, and creative has to show
+   the items `realmrpg_quests:quest_book` in JEI. In a village, confirm the Bountiful
+   board (already proven) and, in a new world, look for an NPC house of the
+   Realm RPG.
+5. **Phase 1 of FTB Quests** (chapter + 7 quests + lang pt-br), `/reload` is not
+   enough for the FTB Quests configs: validate inside the game with FTB Quests' `J`
+   open, and confirm that the 7 quests show up and that the chapter does not
+   block anything.
+6. **Phase 2** (datapack of bounties of the pack): apply, `/reload` and check in the
+   log `Trying to load unloaded files from: config\bountiful\bounty_pools` without
+   parse errors beside it; take a contract from a board and confirm that the new
+   objectives show up.
+7. **Phase 3** only if the owner wants tuned rewards; it is config, and the file
+   to touch is the mod's own, therefore it goes into the changelog.
+8. **Close it**: `python .backups\gerar-zip.py`, `CHANGELOG.md`, vault note
+   `02 Projetos\ModpackBombom.md`, and Orca item 238 goes from *planned* to
+   *done* (or stays *planned* with Phase 2/3 pending).

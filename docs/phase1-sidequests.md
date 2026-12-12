@@ -37,7 +37,7 @@ so no tier is required and no tier depends on this.
 
 Column A, Bountiful, icons `bountiful:*`:
 
-| File | Id | Title (pt-BR) | Task | Reward |
+| File | Id | Title (pt-BR, translated) | Task | Reward |
 |---|---|---|---|---|
 | `side_1` | `5D0E1F2A3B4C5D60` | The contract board | `checkmark` (the player confirms they found the board) | 8 emeralds + 1 `bountiful:decree` |
 | `side_2` | `5D0E1F2A3B4C5D61` | First contract | `item` `bountiful:bounty` ×1, `consume_items: false` | 8 `farmersdelight:cooked_bacon` + 2 `farmersdelight:hamburger` + 4 emeralds |
@@ -45,7 +45,7 @@ Column A, Bountiful, icons `bountiful:*`:
 
 Column B, Realm RPG:
 
-| File | Id | Title (pt-BR) | Task | Reward |
+| File | Id | Title (pt-BR, translated) | Task | Reward |
 |---|---|---|---|---|
 | `side_4` | `6E1F2A3B4C5D6E70` | An NPC around the world | `item` `realmrpg_quests:quest_book` ×1, `consume_items: false` | XP 100 |
 | `side_5` | `6E1F2A3B4C5D6E71` | First quest completed | `advancement` `realmrpg_quests:complete_quest`, `criterion: ""` | 16 emeralds |
