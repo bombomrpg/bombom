@@ -15,7 +15,7 @@ is only the plan.
 - **Realm RPG: Quests & Rewards is not in the pack nor in the instance**, but the jar
   `realmrpg_quests-0.1.1-forge-1.20.1.jar` (958 KB, `fileID 5388398`) is in
   `.backups\jars-manuais\`, which is the most recent file that exists for 1.20.1
-  Forge. The mod config (`overrides\config\realmrpg\quests\`) already travels in the pack.
+  Forge. The mod config (`pack\overrides\config\realmrpg\quests\`) already travels in the pack.
 - **The owner does not need to download anything from CurseForge.** See section 5.
 
 ## 1. What each mod does
@@ -46,7 +46,7 @@ that decides what it offers:
   `data/bountiful/...` (datapacks) **and** from `config/bountiful/bounty_pools` and
   `config/bountiful/bounty_decrees`, as the log itself says:
   `Trying to load unloaded files from: config\bountiful\bounty_pools`.
-- Existing config: `overrides\config\bountiful\bountiful.json` with
+- Existing config: `pack\overrides\config\bountiful\bountiful.json` with
   `boardUpdateFrequency: 45`, `boardGenFrequency: 2`,
   `shouldBountiesHaveTimersAndExpire: true`, `maxNumRewards: 2`,
   `objectiveModifier: 0`, `showCompletionToast: true` and `dataPackExclusions`
@@ -109,7 +109,7 @@ Compatibility notes that are worth it for the pack:
 - Is Realm RPG going to add **one more** loot table with the eye of ender? **No.**
   The whole jar was swept on 2026-12-09: of the 22 loot tables (including those of
   `loot_tables/rewards/`), **none** mentions `ender_eye`. The gate of
-  `bombom-gates` is not affected and `.backups\gerar-datapack-olho.py` stays as
+  `bombom-gates` is not affected and `tools\gerar-datapack-olho.py` stays as
   it is.
 
 ## 3. Integration plan
@@ -157,7 +157,7 @@ This phase has no risk: it is only FTB Quests SNBT files.
 
 Create a new datapack, beside `bombom-gates`, loaded by Paxi:
 
-`overrides/config/paxi/datapacks/bombom-sidequests/`
+`pack/overrides/config/paxi/datapacks/bombom-sidequests/`
 
 ```
 pack.mcmeta                        (pack_format 15, "ModpackBombom: sidequests")
@@ -191,7 +191,7 @@ change `dataPackExclusions` to `[]` in `bountiful.json` and put the pools in
 
 Only after the mod runs and is played:
 
-- In the three files `overrides\config\realmrpg\quests\{angler,cook,monster_hunter}.json`,
+- In the three files `pack\overrides\config\realmrpg\quests\{angler,cook,monster_hunter}.json`,
   swap `questReward_c*`/`questReward_r*` from
   `realmrpg_quests:rewards/...` to `bombom:rewards/...` (our loot tables, in the
   datapack of Phase 2). Control over the rewards is gained without touching the jar nor
@@ -216,7 +216,7 @@ Reserved).
   touched in `boardUpdateFrequency`/`shouldBountiesHaveTimersAndExpire` if the owner
   finds the contracts slow or stressful.
 
-## 4. Files to create / modify in `bombom-0.0.3\overrides\`
+## 4. Files to create / modify in `pack\overrides\`
 
 ### Create
 
@@ -243,13 +243,13 @@ Reserved).
 
 ### Do not touch
 
-- `bombom-0.0.3\manifest.json` — Bountiful is already there; Realm RPG comes in as a
+- `pack\manifest.json` — Bountiful is already there; Realm RPG comes in as a
   local jar, like Advancement Portals and the Aether.
 - `config\paxi\datapacks\bombom-gates\` and the scripts that generate it
   (`tools\gerar-datapack-olho.py`, and the old `.backups\gerar-trancas.py`).
 - `config\advancement_portals-common.toml` and the advancements
   `modpackbombom:tier*`.
-- `bombom-0.0.3\overrides\config\` of other mods, `options.txt`, `modlist.html`.
+- `pack\overrides\config\` of other mods, `options.txt`, `modlist.html`.
 
 ⚠ **Trap found:** `gerar-trancas.py` still points to the old layout
 (`E:\Workspace\Projects\ModpackBombom\bombom-0.0.2`, when the pack was not yet
@@ -266,7 +266,7 @@ repo root from its own location. Whoever works on the datapack uses the one in
 | Mod | What exists today | Left to do |
 |---|---|---|
 | Bountiful 6.0.4 | in the `manifest.json` (`309516`/`5937417`), jar in the instance, mod running in game | nothing |
-| Realm RPG: Quests & Rewards 0.1.1 | only the jar in `.backups\jars-manuais\realmrpg_quests-0.1.1-forge-1.20.1.jar` (958 KB) | copy the jar to `bombom-0.0.3\overrides\mods\` and mirror it in the instance |
+| Realm RPG: Quests & Rewards 0.1.1 | only the jar in `.backups\jars-manuais\realmrpg_quests-0.1.1-forge-1.20.1.jar` (958 KB) | copy the jar to `pack\overrides\mods\` and mirror it in the instance |
 
 If the file in `.backups\jars-manuais\` is lost, the owner downloads **this**
 one and no other (file page, choose 1.20.1 / Forge):
@@ -274,12 +274,12 @@ one and no other (file page, choose 1.20.1 / Forge):
 - Realm RPG: Quests & Rewards — `realmrpg_quests-0.1.1-forge-1.20.1.jar`
   (`fileID 5388398`)
   <https://www.curseforge.com/minecraft/mc-mods/realm-rpg-quests-rewards/files/5388398>
-  → save in `bombom-0.0.3\overrides\mods\`
+  → save in `pack\overrides\mods\`
 - Bountiful (only if the instance is rebuilt from zero):
   `Bountiful-6.0.4+1.20.1-forge.jar` (`fileID 5937417`)
   <https://www.curseforge.com/minecraft/mc-mods/bountiful/files/5937417>
   → the launcher installs it by itself, because it is in the manifest. If it fails, save it in
-  `bombom-0.0.3\overrides\mods\`.
+  `pack\overrides\mods\`.
 
 Automatic download through the API stays blocked (All Rights Reserved on both,
 "third-party distribution disabled"), which is why OffPrism is not going to fetch them. It is
@@ -290,11 +290,12 @@ exactly the same case as the 6 mods already solved by a local jar.
 1. ~~Sweep the Realm RPG jar looking for eye of ender~~ — **done on
    2026-12-09**: none of the 22 loot tables gives `minecraft:ender_eye`. The gate of
    `bombom-gates` is not touched and there is nothing to add to
-   `.backups\gerar-datapack-olho.py`.
-2. **Copy the jar to `overrides\mods\`** and run
-   `python .backups\gerar-zip.py`. The `CHANGELOG.md` gains a paragraph in 0.0.3 to
+   `.backups\gerar-datapack-olho.py` (the old layout; the script is now
+   `tools\gerar-datapack-olho.py`).
+2. **Copy the jar to `pack\overrides\mods\`** and run
+   `python tools\gerar-zip.py`. The `CHANGELOG.md` gains a paragraph in 0.0.3 to
    justify the local jar (rule of `AGENTS.md`).
-3. **Mirror it in the instance**: `python .backups\sincronizar-instancia.py` has to
+3. **Mirror it in the instance**: `python tools\sincronizar-instancia.py` has to
    say `EM SINCRONIA`, and then `--aplicar` if it is needed.
 4. **Start the game and prove it**: the `latest.log` has to list
    `realmrpg_quests 0.1.1` in the mod list, there cannot be any
@@ -312,6 +313,6 @@ exactly the same case as the 6 mods already solved by a local jar.
    objectives show up.
 7. **Phase 3** only if the owner wants tuned rewards; it is config, and the file
    to touch is the mod's own, therefore it goes into the changelog.
-8. **Close it**: `python .backups\gerar-zip.py`, `CHANGELOG.md`, vault note
+8. **Close it**: `python tools\gerar-zip.py`, `CHANGELOG.md`, vault note
    `02 Projetos\ModpackBombom.md`, and Orca item 238 goes from *planned* to
    *done* (or stays *planned* with Phase 2/3 pending).
