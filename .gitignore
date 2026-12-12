@@ -5,20 +5,26 @@
 .sync/
 .freebuff/
 
-# Mod jars travel as release assets, not as blobs in history.
+# Mod jars travel as release assets, not as blobs in history. The 3 local jars
+# in pack/overrides/mods/ and the 6 manual ones go in a jars-<version>.zip asset.
 *.jar
 
 # Files the game rewrites on its own.
-bombom-0.0.3/overrides/config/juxtui/panoramas/
-bombom-0.0.3/overrides/config/collections_of_optimizations/warm-classes.txt
+pack/overrides/config/juxtui/panoramas/
+pack/overrides/config/collections_of_optimizations/warm-classes.txt
 
 # Superseded exports stay outside git.
 bombom-0.0.1/
 
+# Local scratch: dated copies taken before a script overwrites something,
+# one-off scripts, API caches and the CurseForge key. None of it belongs in
+# git; the scripts that are still in use live in tools/.
+.backups/
+
+# Python bytecode from tools/.
+__pycache__/
+*.pyc
+
 # OS noise.
 Thumbs.db
 desktop.ini
-
-# Local scratch: dated copies, one-off scripts, API caches, the CurseForge key.
-# The scripts still in use live in tools/.
-.backups/

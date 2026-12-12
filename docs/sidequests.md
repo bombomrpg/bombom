@@ -246,16 +246,18 @@ Reserved).
 - `bombom-0.0.3\manifest.json` — o Bountiful já lá está; o Realm RPG entra como
   jar local, como o Advancement Portals e o Aether.
 - `config\paxi\datapacks\bombom-gates\` e os scripts que o geram
-  (`.backups\gerar-datapack-olho.py`, `.backups\gerar-trancas.py`).
+  (`tools\gerar-datapack-olho.py`, e o antigo `.backups\gerar-trancas.py`).
 - `config\advancement_portals-common.toml` e as conquistas
   `modpackbombom:tier*`.
 - `bombom-0.0.3\overrides\config\` de outros mods, `options.txt`, `modlist.html`.
 
-⚠ **Armadilha encontrada:** `gerar-datapack-olho.py` e `gerar-trancas.py` ainda
-apontam para `E:\Workspace\Projects\ModpackBombom\bombom-0.0.2` (pasta que já
-não é a de trabalho). Se alguém os correr outra vez, escrevem na pasta errada e
-o datapack do olho fica desatualizado. Não é preciso mexer agora, mas quem
-mexer no datapack tem de corrigir o caminho primeiro.
+⚠ **Armadilha encontrada:** `gerar-trancas.py` ainda aponta para o layout antigo
+(`E:\Workspace\Projects\ModpackBombom\bombom-0.0.2`, quando o pack ainda não era
+`pack/`). Esse script é um de uso único e vive em `.backups/`, fora do git; se
+alguém o correr outra vez, escreve na pasta errada e o datapack do olho fica
+desatualizado. A versão em uso, `tools\gerar-datapack-olho.py`, já resolve a
+raiz do repo a partir da própria localização. Quem mexer no datapack usa a de
+`tools/`.
 
 ## 5. Downloads manuais do owner
 
