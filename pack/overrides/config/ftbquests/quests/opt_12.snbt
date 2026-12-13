@@ -1,0 +1,27 @@
+{
+	id: "848EA05839814D51"
+	dependencies: ["6EEE42479A91422D"]
+	title: "Atlatitan"
+	subtitle: "A confirmar em jogo"
+	description: [
+		"O Atlatitan de Alex's Caves voa sobre as cavernas primordiais. A condição exata está por confirmar em jogo; a quest fica em confirmação manual até lá."
+	]
+	icon: "minecraft:bone"
+	x: 0.0d
+	y: 33.0d
+	shape: "circle"
+	size: 1.0d
+	tasks: [
+		{
+			id: "A8BD66EEF3374D7E"
+			type: "checkmark"
+		}
+	]
+	rewards: [
+		{
+			id: "BFAE365FDD594E82"
+			type: "xp_levels"
+			xp_levels: 2
+		}
+	]
+}

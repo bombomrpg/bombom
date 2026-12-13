@@ -1,0 +1,153 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "opt_bosses"
+	group: ""
+	icon: { id: "minecraft:writable_book" }
+	id: "0269907CD15448E4"
+	title: "Chefes Opcionais"
+	description: [
+		"Tudo o que não é obrigatório: chefes extra para pontos de atributo e itens. Enfrenta quem quiseres, quando quiseres."
+	]
+	images: [ ]
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			id: "6EEE42479A91422D"
+			dependencies: [ ]
+			x: 0.0d
+			y: 0.0d
+			shape: "circle"
+			size: 1.0d
+		}
+		{
+			id: "0A4640B23039431A"
+			dependencies: ["6EEE42479A91422D"]
+			x: 0.0d
+			y: 3.0d
+			shape: "circle"
+			size: 1.0d
+		}
+		{
+			id: "AB9DD46B132A4FBE"
+			dependencies: ["6EEE42479A91422D"]
+			x: 0.0d
+			y: 6.0d
+			shape: "circle"
+			size: 1.0d
+		}
+		{
+			id: "048A71EF07464752"
+			dependencies: ["AB9DD46B132A4FBE"]
+			x: 0.0d
+			y: 9.0d
+			shape: "circle"
+			size: 1.0d
+		}
+		{
+			id: "2064745CD4DA42A7"
+			dependencies: ["048A71EF07464752"]
+			x: 0.0d
+			y: 12.0d
+			shape: "circle"
+			size: 1.0d
+		}
+		{
+			id: "D42302B2C7BE45B0"
+			dependencies: ["2064745CD4DA42A7"]
+			x: 0.0d
+			y: 15.0d
+			shape: "circle"
+			size: 1.0d
+		}
+		{
+			id: "2A0B103B6CF94776"
+			dependencies: ["D42302B2C7BE45B0"]
+			x: 0.0d
+			y: 18.0d
+			shape: "circle"
+			size: 1.0d
+		}
+		{
+			id: "89EA15FFD9EC4049"
+			dependencies: ["6EEE42479A91422D"]
+			x: 0.0d
+			y: 21.0d
+			shape: "circle"
+			size: 1.0d
+		}
+		{
+			id: "138FA2BD6E3A4CCC"
+			dependencies: ["89EA15FFD9EC4049"]
+			x: 0.0d
+			y: 24.0d
+			shape: "circle"
+			size: 1.0d
+		}
+		{
+			id: "ED0878B6887C48B9"
+			dependencies: ["138FA2BD6E3A4CCC"]
+			x: 0.0d
+			y: 27.0d
+			shape: "circle"
+			size: 1.0d
+		}
+		{
+			id: "FF408E0096444BEA"
+			dependencies: ["ED0878B6887C48B9"]
+			x: 0.0d
+			y: 30.0d
+			shape: "circle"
+			size: 1.0d
+		}
+		{
+			id: "848EA05839814D51"
+			dependencies: ["6EEE42479A91422D"]
+			x: 0.0d
+			y: 33.0d
+			shape: "circle"
+			size: 1.0d
+		}
+		{
+			id: "E5C4EEA223D94AFA"
+			dependencies: ["848EA05839814D51"]
+			x: 0.0d
+			y: 36.0d
+			shape: "circle"
+			size: 1.0d
+		}
+		{
+			id: "207BFF04629B4306"
+			dependencies: ["E5C4EEA223D94AFA"]
+			x: 0.0d
+			y: 39.0d
+			shape: "circle"
+			size: 1.0d
+		}
+		{
+			id: "13646C630DE04765"
+			dependencies: ["6EEE42479A91422D"]
+			x: 0.0d
+			y: 42.0d
+			shape: "circle"
+			size: 1.0d
+		}
+		{
+			id: "8F9B2195C0004789"
+			dependencies: ["13646C630DE04765"]
+			x: 0.0d
+			y: 45.0d
+			shape: "circle"
+			size: 1.0d
+		}
+		{
+			id: "CB6B7AD1931C4827"
+			dependencies: ["6EEE42479A91422D"]
+			x: 0.0d
+			y: 48.0d
+			shape: "circle"
+			size: 1.0d
+		}
+	]
+}

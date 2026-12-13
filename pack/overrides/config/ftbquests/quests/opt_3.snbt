@@ -1,0 +1,28 @@
+{
+	id: "AB9DD46B132A4FBE"
+	dependencies: ["6EEE42479A91422D"]
+	title: "The Leviathan"
+	subtitle: "Entra no Nether"
+	description: [
+		"O Leviathan de Cataclysm espera no oceano. A tarefa pede primeiro o Nether, o segundo tier do pack, de onde vem o chefe."
+	]
+	icon: "minecraft:heart_of_the_sea"
+	x: 0.0d
+	y: 6.0d
+	shape: "circle"
+	size: 1.0d
+	tasks: [
+		{
+			id: "5AB8A90A942F4A67"
+			type: "dimension"
+			dimension: "minecraft:the_nether"
+		}
+	]
+	rewards: [
+		{
+			id: "F0B4A64CD156455A"
+			type: "xp_levels"
+			xp_levels: 2
+		}
+	]
+}

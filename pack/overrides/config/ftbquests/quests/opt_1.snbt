@@ -1,0 +1,27 @@
+{
+	id: "6EEE42479A91422D"
+	dependencies: [ ]
+	title: "Naga"
+	subtitle: "Derrota o primeiro minichefe"
+	description: [
+		"Confirma aqui que já mataste o primeiro chefe do tier 1. É a porta de entrada dos chefes opcionais."
+	]
+	icon: "twilightforest:naga_scale"
+	x: 0.0d
+	y: 0.0d
+	shape: "circle"
+	size: 1.0d
+	tasks: [
+		{
+			id: "403BC05242FE412B"
+			type: "checkmark"
+		}
+	]
+	rewards: [
+		{
+			id: "0904671DAB33410E"
+			type: "xp_levels"
+			xp_levels: 1
+		}
+	]
+}

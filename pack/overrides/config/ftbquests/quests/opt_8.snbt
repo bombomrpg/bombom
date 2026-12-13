@@ -1,0 +1,27 @@
+{
+	id: "89EA15FFD9EC4049"
+	dependencies: ["6EEE42479A91422D"]
+	title: "Scylla"
+	subtitle: "A confirmar em jogo"
+	description: [
+		"A Scylla de Cataclysm caça no oceano. A condição exata está por confirmar em jogo; a quest fica em confirmação manual até lá."
+	]
+	icon: "minecraft:prismarine_shard"
+	x: 0.0d
+	y: 21.0d
+	shape: "circle"
+	size: 1.0d
+	tasks: [
+		{
+			id: "79460FD28022431D"
+			type: "checkmark"
+		}
+	]
+	rewards: [
+		{
+			id: "EF6E694D08A74DB8"
+			type: "xp_levels"
+			xp_levels: 2
+		}
+	]
+}

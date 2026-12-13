@@ -1,0 +1,33 @@
+{
+	id: "8000000000000001"
+	dependencies: ["6C7D8E9FA0B1C2D3"]
+	title: "Entrar no Nether"
+	subtitle: "Use a chave do Nether"
+	description: [
+		"Com a conquista do tier 1, entre no Nether."
+	]
+	icon: "minecraft:obsidian"
+	x: 0.0d
+	y: 0.0d
+	shape: "circle"
+	size: 1.0d
+	tasks: [
+		{
+			id: "8000000000000101"
+			type: "dimension"
+			dimension: "minecraft:the_nether"
+		}
+	]
+	rewards: [
+		{
+			id: "8000000000000201"
+			type: "item"
+			item: { count: 2, id: "minecraft:iron_ingot" }
+		}
+		{
+			id: "8000000000000301"
+			type: "xp"
+			xp: 150
+		}
+	]
+}

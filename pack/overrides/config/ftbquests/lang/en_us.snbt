@@ -1,0 +1,340 @@
+chapter.A1B2C3D4E5F60718.title: "Tier 1 - Overworld"
+
+quest.B1C2D3E4F5061728.title: "First steps"
+quest.B1C2D3E4F5061728.quest_subtitle: "Begin the journey"
+quest.B1C2D3E4F5061728.quest_desc: [ "Gather your first resources and learn the basics of the pack." ]
+
+quest.C2D3E4F506172839.title: "Skill table"
+quest.C2D3E4F506172839.quest_subtitle: "Craft your first table"
+quest.C2D3E4F506172839.quest_desc: [ "Craft a crafting table to unlock the Puffish skill table." ]
+
+quest.D3E4F5061728394A.title: "First boss"
+quest.D3E4F5061728394A.quest_subtitle: "Defeat a monster"
+quest.D3E4F5061728394A.quest_desc: [ "Kill any hostile monster to prove you are ready for combat." ]
+
+quest.E4F5061728394A5B.title: "Desert Sandworm"
+quest.E4F5061728394A5B.quest_subtitle: "Defeat the Sirok"
+quest.E4F5061728394A5B.quest_desc: [ "Face the Sandworm in its nest in the desert." ]
+
+quest.F5061728394A5B6C.title: "Snow Yeti"
+quest.F5061728394A5B6C.quest_subtitle: "Defeat the Skor"
+quest.F5061728394A5B6C.quest_desc: [ "Face the Yeti in its den in the snow." ]
+
+quest.061728394A5B6C7D.title: "Ocean Kraken"
+quest.061728394A5B6C7D.quest_subtitle: "Defeat the Nerakyss"
+quest.061728394A5B6C7D.quest_desc: [ "Face the Kraken in the shipwreck in the deep ocean." ]
+
+quest.1728394A5B6C7D8E.title: "Infernal Dragon"
+quest.1728394A5B6C7D8E.quest_subtitle: "Defeat the Ashlord"
+quest.1728394A5B6C7D8E.quest_desc: [ "Climb the dragon's tower and defeat the Infernal Dragon." ]
+
+quest.28394A5B6C7D8E9F.title: "Ferrous Wroughtnaut"
+quest.28394A5B6C7D8E9F.quest_subtitle: "Defeat the iron golem"
+quest.28394A5B6C7D8E9F.quest_desc: [ "Face the Ferrous Wroughtnaut in its chamber." ]
+
+quest.394A5B6C7D8E9FA0.title: "Frostmaw"
+quest.394A5B6C7D8E9FA0.quest_subtitle: "Defeat the ice master"
+quest.394A5B6C7D8E9FA0.quest_desc: [ "Face the Frostmaw at its spawning point." ]
+
+quest.4A5B6C7D8E9FA0B1.title: "Umvuthi, the Sun Bird"
+quest.4A5B6C7D8E9FA0B1.quest_subtitle: "Defeat the Sun Bird"
+quest.4A5B6C7D8E9FA0B1.quest_desc: [ "Face Umvuthi in its grove." ]
+
+quest.5B6C7D8E9FA0B1C2.title: "Captain Cornelia"
+quest.5B6C7D8E9FA0B1C2.quest_subtitle: "Defeat the pirate"
+quest.5B6C7D8E9FA0B1C2.quest_desc: [ "Face Captain Cornelia in her pirate camp." ]
+
+quest.6C7D8E9FA0B1C2D3.title: "Tier 1 finale"
+quest.6C7D8E9FA0B1C2D3.quest_subtitle: "Open the Nether"
+quest.6C7D8E9FA0B1C2D3.quest_desc: [ "After all the mandatory bosses, receive the key to the Nether." ]
+
+chapter.8000000000000100.title: "Tier 2 - Nether"
+chapter.9000000000000100.title: "Tier 3 - Twilight Forest"
+chapter.A000000000000100.title: "Tier 4 - Aether"
+chapter.B000000000000100.title: "Tier 5 - End"
+
+quest.8000000000000001.title: "Enter the Nether"
+quest.8000000000000001.quest_subtitle: "Use the Nether key"
+quest.8000000000000001.quest_desc: [ "With the tier 1 advancement, enter the Nether." ]
+
+quest.8000000000000002.title: "Ignis, the Nether boss"
+quest.8000000000000002.quest_subtitle: "Defeat Ignis"
+quest.8000000000000002.quest_desc: [ "Ignis waits in the Nether arena." ]
+
+quest.8000000000000003.title: "Netherite Monstrosity"
+quest.8000000000000003.quest_subtitle: "Defeat the Monstrosity"
+quest.8000000000000003.quest_desc: [ "Face the Netherite Monstrosity at the black forge." ]
+
+quest.8000000000000004.title: "Wither"
+quest.8000000000000004.quest_subtitle: "Defeat the Wither"
+quest.8000000000000004.quest_desc: [ "Face the Wither." ]
+
+quest.8000000000000005.title: "Tier 2 finale"
+quest.8000000000000005.quest_subtitle: "Open the Aether"
+quest.8000000000000005.quest_desc: [ "After the Nether bosses, receive the key to the Aether." ]
+
+quest.9000000000000001.title: "Enter the Twilight Forest"
+quest.9000000000000001.quest_subtitle: "Use the Twilight key"
+quest.9000000000000001.quest_desc: [ "With the tier 2 advancement, enter the Twilight Forest." ]
+
+quest.9000000000000002.title: "Naga"
+quest.9000000000000002.quest_subtitle: "Defeat the Naga"
+quest.9000000000000002.quest_desc: [ "Face the Naga in its courtyard." ]
+
+quest.9000000000000003.title: "Lich"
+quest.9000000000000003.quest_subtitle: "Defeat the Lich"
+quest.9000000000000003.quest_desc: [ "Face the Lich in its tower." ]
+
+quest.9000000000000004.title: "Hydra"
+quest.9000000000000004.quest_subtitle: "Defeat the Hydra"
+quest.9000000000000004.quest_desc: [ "Face the Hydra in its swamp." ]
+
+quest.9000000000000005.title: "Ur-Ghast"
+quest.9000000000000005.quest_subtitle: "Defeat the Ur-Ghast"
+quest.9000000000000005.quest_desc: [ "Face the Ur-Ghast in the clouds of the Twilight." ]
+
+quest.9000000000000006.title: "Alpha Yeti"
+quest.9000000000000006.quest_subtitle: "Defeat the Alpha Yeti"
+quest.9000000000000006.quest_desc: [ "Face the Alpha Yeti in its icy village." ]
+
+quest.9000000000000007.title: "Snow Queen"
+quest.9000000000000007.quest_subtitle: "Defeat the Snow Queen"
+quest.9000000000000007.quest_desc: [ "Face the Snow Queen in her castle." ]
+
+quest.9000000000000008.title: "Tier 3 finale"
+quest.9000000000000008.quest_subtitle: "Open the Aether"
+quest.9000000000000008.quest_desc: [ "After the Twilight bosses, receive the key to the Aether." ]
+
+quest.A000000000000001.title: "Enter the Aether"
+quest.A000000000000001.quest_subtitle: "Use the Aether key"
+quest.A000000000000001.quest_desc: [ "With the tier 3 advancement, enter the Aether." ]
+
+quest.A000000000000002.title: "Slider"
+quest.A000000000000002.quest_subtitle: "Defeat the Slider"
+quest.A000000000000002.quest_desc: [ "Face the Slider in the Bronze Dungeon." ]
+
+quest.A000000000000003.title: "Valkyrie Queen"
+quest.A000000000000003.quest_subtitle: "Defeat the Valkyrie Queen"
+quest.A000000000000003.quest_desc: [ "Face the Valkyrie Queen in her palace." ]
+
+quest.A000000000000004.title: "Sun Spirit"
+quest.A000000000000004.quest_subtitle: "Defeat the Sun Spirit"
+quest.A000000000000004.quest_desc: [ "Face the Sun Spirit in the clouds." ]
+
+quest.A000000000000005.title: "Tier 4 finale"
+quest.A000000000000005.quest_subtitle: "Open the End"
+quest.A000000000000005.quest_desc: [ "After the Aether bosses, receive the End key and 20 eyes of ender." ]
+
+quest.B000000000000001.title: "Enter the End"
+quest.B000000000000001.quest_subtitle: "Use the End key"
+quest.B000000000000001.quest_desc: [ "With the tier 4 advancement, enter the End." ]
+
+quest.B000000000000002.title: "Ender Guardian"
+quest.B000000000000002.quest_subtitle: "Defeat the Ender Guardian"
+quest.B000000000000002.quest_desc: [ "Face the Ender Guardian in the End citadel." ]
+
+quest.B000000000000003.title: "Ender Dragon"
+quest.B000000000000003.quest_subtitle: "Defeat the Ender Dragon"
+quest.B000000000000003.quest_desc: [ "Kill the Ender Dragon and beat the pack." ]
+
+quest.B000000000000004.title: "Post-game"
+quest.B000000000000004.quest_subtitle: "Pack champion"
+quest.B000000000000004.quest_desc: [ "After the dragon, receive the champion title and free points." ]
+
+chapter.C1D2E3F405162738.title: "Sidequests - Contracts and Encounters"
+chapter.C1D2E3F405162738.chapter_subtitle: [ "Optional pack activities: Bountiful contracts and Realm RPG encounters." ]
+
+quest.5D0E1F2A3B4C5D60.title: "The contract board"
+quest.5D0E1F2A3B4C5D60.quest_subtitle: "Find a Bountiful board in a village"
+quest.5D0E1F2A3B4C5D60.quest_desc: [ "Search a village and locate the Bountiful contract board. Then confirm here that you found it.", "The board stands in the village gazebo and exists in plains, savanna, snow, taiga and desert. It does not block any pack tier." ]
+
+quest.5D0E1F2A3B4C5D61.title: "First contract"
+quest.5D0E1F2A3B4C5D61.quest_subtitle: "Accept a contract from the board"
+quest.5D0E1F2A3B4C5D61.quest_desc: [ "Accept a contract from a village board and bring the contract paper to your inventory. You do not need to deliver it for this quest to count." ]
+
+quest.5D0E1F2A3B4C5D62.title: "Serious contracts"
+quest.5D0E1F2A3B4C5D62.quest_subtitle: "Talk to 10 villagers"
+quest.5D0E1F2A3B4C5D62.quest_desc: [ "Contracts live in villages: talk to 10 villagers to learn the professions they have to offer.", "Count the villagers you have already talked to in this world; the statistic is cumulative." ]
+
+quest.6E1F2A3B4C5D6E70.title: "An NPC around the world"
+quest.6E1F2A3B4C5D6E70.quest_subtitle: "Get the quest journal"
+quest.6E1F2A3B4C5D6E70.quest_desc: [ "The Realm RPG spreads NPC houses across the Overworld. Get the mod's quest journal (J key) to start tracking encounters." ]
+
+quest.6E1F2A3B4C5D6E71.title: "First quest completed"
+quest.6E1F2A3B4C5D6E71.quest_subtitle: "Complete one NPC quest"
+
+quest.6E1F2A3B4C5D6E71.quest_desc: [ "Talk to a Realm RPG NPC, accept the quest they give you, and complete the objective. One quest at a time, as the mod requires." ]
+
+quest.6E1F2A3B4C5D6E72.title: "Ten quests"
+quest.6E1F2A3B4C5D6E72.quest_subtitle: "Complete 10 NPC quests"
+quest.6E1F2A3B4C5D6E72.quest_desc: [ "Ten quests completed in the Realm RPG. NPCs don't repeat the same quest in a row, so rotate between angler, cook and monster hunter." ]
+
+quest.6E1F2A3B4C5D6E73.title: "One hundred quests"
+quest.6E1F2A3B4C5D6E73.quest_subtitle: "Complete 100 NPC quests"
+quest.6E1F2A3B4C5D6E73.quest_desc: [ "The long-term goal of the Realm RPG: one hundred quests completed. The reward is serious XP to spend on Pufferfish." ]
+
+task.5D0E1F2A3B4C5E01.title: "I found a contract board"
+task.5D0E1F2A3B4C5E02.title: "Get a Bountiful contract"
+task.5D0E1F2A3B4C5E03.title: "Talk to 10 villagers"
+
+task.6E1F2A3B4C5E70.title: "Get the quest journal"
+task.6E1F2A3B4C5E71.title: "Complete a Realm RPG quest"
+task.6E1F2A3B4C5E72.title: "Complete 10 Realm RPG quests"
+task.6E1F2A3B4C5E73.title: "Complete 100 Realm RPG quests"
+
+task.A100000000000001.title: "Get an oak log"
+task.A100000000000002.title: "Get a crafting table"
+task.A100000000000003.title: "Kill a zombie"
+task.A100000000000004.title: "Kill the Sandworm"
+task.A100000000000005.title: "Kill the Yeti"
+task.A100000000000006.title: "Kill the Kraken"
+task.A100000000000007.title: "Kill the Infernal Dragon"
+task.A100000000000008.title: "Kill the Ferrous Wroughtnaut"
+task.A100000000000009.title: "Kill the Frostmaw"
+task.A10000000000000A.title: "Kill Umvuthi"
+task.A10000000000000B.title: "Kill Captain Cornelia"
+
+# Capítulos laterais: chefes opcionais, ofícios e pós-jogo (0.0.3)
+
+chapter.0269907CD15448E4.title: "Optional Bosses"
+chapter.0269907CD15448E4.chapter_subtitle: [ "Optional bosses that never block progression." ]
+
+chapter.04231B36D6044D1E.title: "Trades"
+chapter.04231B36D6044D1E.chapter_subtitle: [ "Trades you can do alongside the main progression." ]
+
+chapter.A8A21348D0F94F1B.title: "Post-game"
+chapter.A8A21348D0F94F1B.chapter_subtitle: [ "Goals after finishing the five tiers." ]
+
+quest.6EEE42479A91422D.title: "Naga"
+quest.6EEE42479A91422D.quest_subtitle: "Defeat the first mini-boss"
+quest.6EEE42479A91422D.quest_desc: [ "Confirm here that you already killed the first tier 1 boss. It is the gateway to the optional bosses." ]
+
+quest.0A4640B23039431A.title: "Sand Warrior"
+quest.0A4640B23039431A.quest_subtitle: "Find the sand warrior"
+quest.0A4640B23039431A.quest_desc: [ "Visit a desert, where the H's bosses Sand Warrior shows up. The task ticks as soon as you step into any desert biome." ]
+
+quest.AB9DD46B132A4FBE.title: "The Leviathan"
+quest.AB9DD46B132A4FBE.quest_subtitle: "Enter the Nether"
+quest.AB9DD46B132A4FBE.quest_desc: [ "The Cataclysm Leviathan waits in the ocean. The task first asks for the Nether, the pack's second tier, where the boss comes from." ]
+
+quest.048A71EF07464752.title: "The Harbinger"
+quest.048A71EF07464752.quest_subtitle: "Enter the Nether"
+quest.048A71EF07464752.quest_desc: [ "The Cataclysm Harbinger lives in the Nether caves. The task ticks when you enter the dimension." ]
+
+quest.2064745CD4DA42A7.title: "Maledictus"
+quest.2064745CD4DA42A7.quest_subtitle: "Enter the Nether"
+quest.2064745CD4DA42A7.quest_desc: [ "The Cataclysm Maledictus hunts in the Nether's snow areas. The task ticks when you enter the dimension." ]
+
+quest.D42302B2C7BE45B0.title: "Ancient Remnant"
+quest.D42302B2C7BE45B0.quest_subtitle: "Enter the Nether"
+quest.D42302B2C7BE45B0.quest_desc: [ "The Cataclysm Ancient Remnant sleeps in the Nether deserts. The task ticks when you enter the dimension." ]
+
+quest.2A0B103B6CF94776.title: "Kobolediator"
+quest.2A0B103B6CF94776.quest_subtitle: "Enter the Nether"
+quest.2A0B103B6CF94776.quest_desc: [ "The Cataclysm Kobolediator is a mini-boss of the Nether deserts. The task ticks when you enter the dimension." ]
+
+quest.89EA15FFD9EC4049.title: "Scylla"
+quest.89EA15FFD9EC4049.quest_subtitle: "To be confirmed in game"
+quest.89EA15FFD9EC4049.quest_desc: [ "The Cataclysm Scylla hunts in the ocean. The exact condition is still to be confirmed in game; the quest stays a manual check until then." ]
+
+quest.138FA2BD6E3A4CCC.title: "The Prowler"
+quest.138FA2BD6E3A4CCC.quest_subtitle: "To be confirmed in game"
+quest.138FA2BD6E3A4CCC.quest_desc: [ "The Cataclysm Prowler roams the dark forests. The exact condition is still to be confirmed in game; the quest stays a manual check until then." ]
+
+quest.ED0878B6887C48B9.title: "The Watcher"
+quest.ED0878B6887C48B9.quest_subtitle: "To be confirmed in game"
+quest.ED0878B6887C48B9.quest_desc: [ "The Cataclysm Watcher watches from above. The exact condition is still to be confirmed in game; the quest stays a manual check until then." ]
+
+quest.FF408E0096444BEA.title: "Wadjet"
+quest.FF408E0096444BEA.quest_subtitle: "To be confirmed in game"
+quest.FF408E0096444BEA.quest_desc: [ "The Cataclysm Wadjet is an Egyptian mini-boss. The exact condition is still to be confirmed in game; the quest stays a manual check until then." ]
+
+quest.848EA05839814D51.title: "Atlatitan"
+quest.848EA05839814D51.quest_subtitle: "To be confirmed in game"
+quest.848EA05839814D51.quest_desc: [ "Alex's Caves' Atlatitan flies over the primordial caves. The exact condition is still to be confirmed in game; the quest stays a manual check until then." ]
+
+quest.E5C4EEA223D94AFA.title: "Relicheirus"
+quest.E5C4EEA223D94AFA.quest_subtitle: "To be confirmed in game"
+quest.E5C4EEA223D94AFA.quest_desc: [ "Alex's Caves' Relicheirus lives in the primordial caves. The exact condition is still to be confirmed in game; the quest stays a manual check until then." ]
+
+quest.207BFF04629B4306.title: "Luxtructosaurus"
+quest.207BFF04629B4306.quest_subtitle: "To be confirmed in game"
+quest.207BFF04629B4306.quest_desc: [ "Alex's Caves' Luxtructosaurus is the pack's largest dinosaur. The exact condition is still to be confirmed in game; the quest stays a manual check until then." ]
+
+quest.13646C630DE04765.title: "Maze Mother"
+quest.13646C630DE04765.quest_subtitle: "To be confirmed in game"
+quest.13646C630DE04765.quest_desc: [ "Aquamirae's Maze Mother weaves webs through the mazes. The exact condition is still to be confirmed in game; the quest stays a manual check until then." ]
+
+quest.8F9B2195C0004789.title: "Shipbreaker"
+quest.8F9B2195C0004789.quest_subtitle: "To be confirmed in game"
+quest.8F9B2195C0004789.quest_desc: [ "Aquamirae's Shipbreaker attacks the shipwrecks. The exact condition is still to be confirmed in game; the quest stays a manual check until then." ]
+
+quest.CB6B7AD1931C4827.title: "Pirate Captain"
+quest.CB6B7AD1931C4827.quest_subtitle: "To be confirmed in game"
+quest.CB6B7AD1931C4827.quest_desc: [ "Bosses' Rise's Pirate Captain is a pirate mini-boss. The exact condition is still to be confirmed in game; the quest stays a manual check until then." ]
+
+quest.A9CF6C3B6DB84942.title: "First ore"
+quest.A9CF6C3B6DB84942.quest_subtitle: "Mine an ore"
+quest.A9CF6C3B6DB84942.quest_desc: [ "Mine any ore with a pickaxe. The task asks for raw iron, which drops from any iron ore." ]
+
+quest.30FA040FA08E4954.title: "First craft"
+quest.30FA040FA08E4954.quest_subtitle: "Craft your first table"
+quest.30FA040FA08E4954.quest_desc: [ "Do your first craft. The task asks for the crafting table itself, which you can only get by crafting it." ]
+
+quest.724FB02863794D28.title: "Farming"
+quest.724FB02863794D28.quest_subtitle: "Plant and harvest"
+quest.724FB02863794D28.quest_desc: [ "Plant seeds on tilled soil and pick the wheat once it is golden." ]
+
+quest.A77ACAB5F4DD48B8.title: "Cooking"
+quest.A77ACAB5F4DD48B8.quest_subtitle: "Cook a food item"
+quest.A77ACAB5F4DD48B8.quest_desc: [ "Cook any food in the furnace. The task asks for a steak." ]
+
+quest.89F2793C20ED4197.title: "Enchanting"
+quest.89F2793C20ED4197.quest_subtitle: "Enchant an item"
+quest.89F2793C20ED4197.quest_desc: [ "Use the enchanting table to enchant an item. The task counts the enchanted-items statistic." ]
+
+quest.6735FD16751A46EB.title: "Structure collection"
+quest.6735FD16751A46EB.quest_subtitle: "Visit 5 structures"
+quest.6735FD16751A46EB.quest_desc: [ "Visit five different structures in the world: villages, temples, shipwrecks, abandoned mines. Confirm each visit here." ]
+
+quest.E33CEA8E788C42CE.title: "All classes maxed"
+quest.E33CEA8E788C42CE.quest_subtitle: "Spend the 60 points"
+quest.E33CEA8E788C42CE.quest_desc: [ "Spend all 60 attribute points in the Pufferfish's Skills tree. The reward is a name tag with the master title." ]
+
+quest.7FC724D5F5D24417.title: "Complete collection"
+quest.7FC724D5F5D24417.quest_subtitle: "One item from every boss"
+quest.7FC724D5F5D24417.quest_desc: [ "Gather one item from every boss in the pack and confirm the collection here. The reward is an item frame to display it." ]
+
+quest.B3775D75029F4C97.title: "Post-End"
+quest.B3775D75029F4C97.quest_subtitle: "Kill the dragon and explore the End"
+quest.B3775D75029F4C97.quest_desc: [ "Kill the Ender Dragon and explore the End. Two tasks: the dragon's death and the visit to the dimension." ]
+
+# Tarefas dos capítulos laterais
+
+task.403BC05242FE412B.title: "I killed the first tier 1 boss"
+task.5167C27F96294883.title: "I visited a desert"
+task.5AB8A90A942F4A67.title: "I entered the Nether"
+task.B0588F14A4974963.title: "I entered the Nether"
+task.779B83A80B1C46E5.title: "I entered the Nether"
+task.DED4DC6913A04691.title: "I entered the Nether"
+task.AD4A90C03868451F.title: "I entered the Nether"
+task.79460FD28022431D.title: "I fought Scylla"
+task.5B37ADEFE4D84A7E.title: "I fought the Prowler"
+task.434FD01F31C84193.title: "I fought the Watcher"
+task.702CC09E7D7F4E23.title: "I fought Wadjet"
+task.A8BD66EEF3374D7E.title: "I fought the Atlatitan"
+task.E1F98106B9534B49.title: "I fought the Relicheirus"
+task.AA0BC0F9F8CD4902.title: "I fought the Luxtructosaurus"
+task.A7CC299C574B413A.title: "I fought the Maze Mother"
+task.2680190C9E3145EE.title: "I fought the Shipbreaker"
+task.99AABB23039E45A6.title: "I fought the Pirate Captain"
+task.2538C13AD04D41DC.title: "I got raw iron"
+task.98749034F50E45B0.title: "I got a crafting table"
+task.CE04C586E476480B.title: "I harvested wheat"
+task.751C62B2AE1B4C39.title: "I got a steak"
+task.CE3BA1274CA040EC.title: "I enchanted an item"
+task.C8C54FF870DD43A4.title: "I visited 5 structures"
+task.86EFAB8D29F141EF.title: "I spent the 60 points"
+task.2D23557C41804095.title: "I completed the collection"
+task.BA0CB3F860244060.title: "I killed the Ender Dragon"
+task.18CC9A0BE6A44125.title: "I explored the End"

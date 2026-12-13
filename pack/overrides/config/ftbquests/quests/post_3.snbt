@@ -1,0 +1,34 @@
+{
+	id: "B3775D75029F4C97"
+	dependencies: ["B000000000000004"]
+	title: "Pós-End"
+	subtitle: "Mata o dragão e explora o End"
+	description: [
+		"Mata o Ender Dragon e explora o End. São duas tarefas: a morte do dragão e a visita à dimensão."
+	]
+	icon: "minecraft:dragon_egg"
+	x: 0.0d
+	y: 6.0d
+	shape: "circle"
+	size: 1.0d
+	tasks: [
+		{
+			id: "BA0CB3F860244060"
+			type: "kill"
+			entity: "minecraft:ender_dragon"
+			value: 1
+		}
+		{
+			id: "18CC9A0BE6A44125"
+			type: "dimension"
+			dimension: "minecraft:the_end"
+		}
+	]
+	rewards: [
+		{
+			id: "A90BDCDBE7AE4D03"
+			type: "xp_levels"
+			xp_levels: 10
+		}
+	]
+}

@@ -168,3 +168,148 @@ task.A100000000000008.title: "Mate o Ferrous Wroughtnaut"
 task.A100000000000009.title: "Mate o Frostmaw"
 task.A10000000000000A.title: "Mate o Umvuthi"
 task.A10000000000000B.title: "Mate a Capita Cornelia"
+
+# Capítulos laterais: chefes opcionais, ofícios e pós-jogo (0.0.3)
+
+chapter.0269907CD15448E4.title: "Chefes Opcionais"
+chapter.0269907CD15448E4.chapter_subtitle: [ "Chefes opcionais que nunca bloqueiam a progressão." ]
+
+chapter.04231B36D6044D1E.title: "Ofícios"
+chapter.04231B36D6044D1E.chapter_subtitle: [ "Ofícios que se podem fazer ao lado da progressão principal." ]
+
+chapter.A8A21348D0F94F1B.title: "Pós-jogo"
+chapter.A8A21348D0F94F1B.chapter_subtitle: [ "Metas depois de fechar os cinco tiers." ]
+
+quest.6EEE42479A91422D.title: "Naga"
+quest.6EEE42479A91422D.quest_subtitle: "Derrota o primeiro minichefe"
+quest.6EEE42479A91422D.quest_desc: [ "Confirma aqui que já mataste o primeiro chefe do tier 1. É a porta de entrada dos chefes opcionais." ]
+
+quest.0A4640B23039431A.title: "Sand Warrior"
+quest.0A4640B23039431A.quest_subtitle: "Encontra o guerreiro de areia"
+quest.0A4640B23039431A.quest_desc: [ "Visita um deserto, onde o Sand Warrior de H's bosses aparece. A tarefa marca-se ao pisares qualquer bioma de deserto." ]
+
+quest.AB9DD46B132A4FBE.title: "The Leviathan"
+quest.AB9DD46B132A4FBE.quest_subtitle: "Entra no Nether"
+quest.AB9DD46B132A4FBE.quest_desc: [ "O Leviathan de Cataclysm espera no oceano. A tarefa pede primeiro o Nether, o segundo tier do pack, de onde vem o chefe." ]
+
+quest.048A71EF07464752.title: "The Harbinger"
+quest.048A71EF07464752.quest_subtitle: "Entra no Nether"
+quest.048A71EF07464752.quest_desc: [ "O Harbinger de Cataclysm vive nas cavernas do Nether. Marca a tarefa ao entrar na dimensão." ]
+
+quest.2064745CD4DA42A7.title: "Maledictus"
+quest.2064745CD4DA42A7.quest_subtitle: "Entra no Nether"
+quest.2064745CD4DA42A7.quest_desc: [ "O Maledictus de Cataclysm caça nas zonas de neve do Nether. Marca a tarefa ao entrar na dimensão." ]
+
+quest.D42302B2C7BE45B0.title: "Ancient Remnant"
+quest.D42302B2C7BE45B0.quest_subtitle: "Entra no Nether"
+quest.D42302B2C7BE45B0.quest_desc: [ "O Ancient Remnant de Cataclysm dorme nos desertos do Nether. Marca a tarefa ao entrar na dimensão." ]
+
+quest.2A0B103B6CF94776.title: "Kobolediator"
+quest.2A0B103B6CF94776.quest_subtitle: "Entra no Nether"
+quest.2A0B103B6CF94776.quest_desc: [ "O Kobolediator de Cataclysm é um minichefe dos desertos do Nether. Marca a tarefa ao entrar na dimensão." ]
+
+quest.89EA15FFD9EC4049.title: "Scylla"
+quest.89EA15FFD9EC4049.quest_subtitle: "A confirmar em jogo"
+quest.89EA15FFD9EC4049.quest_desc: [ "A Scylla de Cataclysm caça no oceano. A condição exata está por confirmar em jogo; a quest fica em confirmação manual até lá." ]
+
+quest.138FA2BD6E3A4CCC.title: "The Prowler"
+quest.138FA2BD6E3A4CCC.quest_subtitle: "A confirmar em jogo"
+quest.138FA2BD6E3A4CCC.quest_desc: [ "O Prowler de Cataclysm ronda os bosques escuros. A condição exata está por confirmar em jogo; a quest fica em confirmação manual até lá." ]
+
+quest.ED0878B6887C48B9.title: "The Watcher"
+quest.ED0878B6887C48B9.quest_subtitle: "A confirmar em jogo"
+quest.ED0878B6887C48B9.quest_desc: [ "O Watcher de Cataclysm observa do alto. A condição exata está por confirmar em jogo; a quest fica em confirmação manual até lá." ]
+
+quest.FF408E0096444BEA.title: "Wadjet"
+quest.FF408E0096444BEA.quest_subtitle: "A confirmar em jogo"
+quest.FF408E0096444BEA.quest_desc: [ "A Wadjet de Cataclysm é um minichefe egípcio. A condição exata está por confirmar em jogo; a quest fica em confirmação manual até lá." ]
+
+quest.848EA05839814D51.title: "Atlatitan"
+quest.848EA05839814D51.quest_subtitle: "A confirmar em jogo"
+quest.848EA05839814D51.quest_desc: [ "O Atlatitan de Alex's Caves voa sobre as cavernas primordiais. A condição exata está por confirmar em jogo; a quest fica em confirmação manual até lá." ]
+
+quest.E5C4EEA223D94AFA.title: "Relicheirus"
+quest.E5C4EEA223D94AFA.quest_subtitle: "A confirmar em jogo"
+quest.E5C4EEA223D94AFA.quest_desc: [ "O Relicheirus de Alex's Caves vive nas cavernas primordiais. A condição exata está por confirmar em jogo; a quest fica em confirmação manual até lá." ]
+
+quest.207BFF04629B4306.title: "Luxtructosaurus"
+quest.207BFF04629B4306.quest_subtitle: "A confirmar em jogo"
+quest.207BFF04629B4306.quest_desc: [ "O Luxtructosaurus de Alex's Caves é o maior dinossauro do pack. A condição exata está por confirmar em jogo; a quest fica em confirmação manual até lá." ]
+
+quest.13646C630DE04765.title: "Maze Mother"
+quest.13646C630DE04765.quest_subtitle: "A confirmar em jogo"
+quest.13646C630DE04765.quest_desc: [ "A Maze Mother de Aquamirae tece teias nos labirintos. A condição exata está por confirmar em jogo; a quest fica em confirmação manual até lá." ]
+
+quest.8F9B2195C0004789.title: "Shipbreaker"
+quest.8F9B2195C0004789.quest_subtitle: "A confirmar em jogo"
+quest.8F9B2195C0004789.quest_desc: [ "O Shipbreaker de Aquamirae ataca os naufrágios. A condição exata está por confirmar em jogo; a quest fica em confirmação manual até lá." ]
+
+quest.CB6B7AD1931C4827.title: "Pirate Captain"
+quest.CB6B7AD1931C4827.quest_subtitle: "A confirmar em jogo"
+quest.CB6B7AD1931C4827.quest_desc: [ "O Pirate Captain de Bosses' Rise é um minichefe pirata. A condição exata está por confirmar em jogo; a quest fica em confirmação manual até lá." ]
+
+quest.A9CF6C3B6DB84942.title: "Primeiro minério"
+quest.A9CF6C3B6DB84942.quest_subtitle: "Quebra um minério"
+quest.A9CF6C3B6DB84942.quest_desc: [ "Minera qualquer minério com uma picareta. A tarefa pede ferro em bruto, que cai de qualquer minério de ferro." ]
+
+quest.30FA040FA08E4954.title: "Primeiro craft"
+quest.30FA040FA08E4954.quest_subtitle: "Crafta a tua primeira mesa"
+quest.30FA040FA08E4954.quest_desc: [ "Faz o teu primeiro craft. A tarefa pede a própria mesa de crafting, que só se obtém craftando." ]
+
+quest.724FB02863794D28.title: "Agricultura"
+quest.724FB02863794D28.quest_subtitle: "Planta e colhe"
+quest.724FB02863794D28.quest_desc: [ "Planta sementes em terra arada e apanha o trigo quando estiver dourado." ]
+
+quest.A77ACAB5F4DD48B8.title: "Cozinha"
+quest.A77ACAB5F4DD48B8.quest_subtitle: "Cozinha um alimento"
+quest.A77ACAB5F4DD48B8.quest_desc: [ "Cozinha qualquer alimento no forno. A tarefa pede um bife assado." ]
+
+quest.89F2793C20ED4197.title: "Encantamento"
+quest.89F2793C20ED4197.quest_subtitle: "Encanta um item"
+quest.89F2793C20ED4197.quest_desc: [ "Usa a mesa de encantamentos para encantar um item. A tarefa conta pela estatística de itens encantados." ]
+
+quest.6735FD16751A46EB.title: "Colecção de estruturas"
+quest.6735FD16751A46EB.quest_subtitle: "Visita 5 estruturas"
+quest.6735FD16751A46EB.quest_desc: [ "Visita cinco estruturas diferentes do mundo: aldeias, templos, naufrágios, minas abandonadas. Confirma aqui cada visita." ]
+
+quest.E33CEA8E788C42CE.title: "Todas as classes ao máximo"
+quest.E33CEA8E788C42CE.quest_subtitle: "Gasta os 60 pontos"
+quest.E33CEA8E788C42CE.quest_desc: [ "Gasta todos os 60 pontos de atributo na árvore do Pufferfish's Skills. A recompensa é uma etiqueta com o título de mestre." ]
+
+quest.7FC724D5F5D24417.title: "Colecção completa"
+quest.7FC724D5F5D24417.quest_subtitle: "Um item de cada chefe"
+quest.7FC724D5F5D24417.quest_desc: [ "Reúne um item de cada chefe do pack e confirma aqui a colecção. A recompensa é uma moldura para a exibir." ]
+
+quest.B3775D75029F4C97.title: "Pós-End"
+quest.B3775D75029F4C97.quest_subtitle: "Mata o dragão e explora o End"
+quest.B3775D75029F4C97.quest_desc: [ "Mata o Ender Dragon e explora o End. São duas tarefas: a morte do dragão e a visita à dimensão." ]
+
+# Tarefas dos capítulos laterais
+
+task.403BC05242FE412B.title: "Matei o primeiro chefe do tier 1"
+task.5167C27F96294883.title: "Visitei um deserto"
+task.5AB8A90A942F4A67.title: "Entrei no Nether"
+task.B0588F14A4974963.title: "Entrei no Nether"
+task.779B83A80B1C46E5.title: "Entrei no Nether"
+task.DED4DC6913A04691.title: "Entrei no Nether"
+task.AD4A90C03868451F.title: "Entrei no Nether"
+task.79460FD28022431D.title: "Enfrentei a Scylla"
+task.5B37ADEFE4D84A7E.title: "Enfrentei o Prowler"
+task.434FD01F31C84193.title: "Enfrentei o Watcher"
+task.702CC09E7D7F4E23.title: "Enfrentei a Wadjet"
+task.A8BD66EEF3374D7E.title: "Enfrentei o Atlatitan"
+task.E1F98106B9534B49.title: "Enfrentei o Relicheirus"
+task.AA0BC0F9F8CD4902.title: "Enfrentei o Luxtructosaurus"
+task.A7CC299C574B413A.title: "Enfrentei a Maze Mother"
+task.2680190C9E3145EE.title: "Enfrentei o Shipbreaker"
+task.99AABB23039E45A6.title: "Enfrentei o Pirate Captain"
+task.2538C13AD04D41DC.title: "Obtive ferro em bruto"
+task.98749034F50E45B0.title: "Obtive uma mesa de crafting"
+task.CE04C586E476480B.title: "Colhi trigo"
+task.751C62B2AE1B4C39.title: "Obtive um bife assado"
+task.CE3BA1274CA040EC.title: "Encantei um item"
+task.C8C54FF870DD43A4.title: "Visitei 5 estruturas"
+task.86EFAB8D29F141EF.title: "Gastei os 60 pontos"
+task.2D23557C41804095.title: "Completei a colecção"
+task.BA0CB3F860244060.title: "Matei o Ender Dragon"
+task.18CC9A0BE6A44125.title: "Explorei o End"

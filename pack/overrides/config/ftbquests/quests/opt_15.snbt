@@ -1,0 +1,27 @@
+{
+	id: "13646C630DE04765"
+	dependencies: ["6EEE42479A91422D"]
+	title: "Maze Mother"
+	subtitle: "A confirmar em jogo"
+	description: [
+		"A Maze Mother de Aquamirae tece teias nos labirintos. A condição exata está por confirmar em jogo; a quest fica em confirmação manual até lá."
+	]
+	icon: "minecraft:string"
+	x: 0.0d
+	y: 42.0d
+	shape: "circle"
+	size: 1.0d
+	tasks: [
+		{
+			id: "A7CC299C574B413A"
+			type: "checkmark"
+		}
+	]
+	rewards: [
+		{
+			id: "4696EA4C6EDF4164"
+			type: "xp_levels"
+			xp_levels: 2
+		}
+	]
+}

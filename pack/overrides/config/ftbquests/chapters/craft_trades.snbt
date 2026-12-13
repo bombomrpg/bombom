@@ -1,0 +1,65 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "craft_trades"
+	group: ""
+	icon: { id: "minecraft:crafting_table" }
+	id: "04231B36D6044D1E"
+	title: "Ofícios"
+	description: [
+		"Metas de ofício: minerar, craftar, agricultura, cozinha e encantamento. Nunca bloqueiam os tiers."
+	]
+	images: [ ]
+	order_index: 7
+	quest_links: [ ]
+	quests: [
+		{
+			id: "A9CF6C3B6DB84942"
+			dependencies: [ ]
+			x: 0.0d
+			y: 0.0d
+			shape: "circle"
+			size: 1.0d
+		}
+		{
+			id: "30FA040FA08E4954"
+			dependencies: ["A9CF6C3B6DB84942"]
+			x: 0.0d
+			y: 3.0d
+			shape: "circle"
+			size: 1.0d
+		}
+		{
+			id: "724FB02863794D28"
+			dependencies: ["30FA040FA08E4954"]
+			x: 0.0d
+			y: 6.0d
+			shape: "circle"
+			size: 1.0d
+		}
+		{
+			id: "A77ACAB5F4DD48B8"
+			dependencies: ["724FB02863794D28"]
+			x: 0.0d
+			y: 9.0d
+			shape: "circle"
+			size: 1.0d
+		}
+		{
+			id: "89F2793C20ED4197"
+			dependencies: ["A77ACAB5F4DD48B8"]
+			x: 0.0d
+			y: 12.0d
+			shape: "circle"
+			size: 1.0d
+		}
+		{
+			id: "6735FD16751A46EB"
+			dependencies: ["89F2793C20ED4197"]
+			x: 0.0d
+			y: 15.0d
+			shape: "circle"
+			size: 1.0d
+		}
+	]
+}
