@@ -1,0 +1,269 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "tier3_twilight"
+	group: ""
+	icon: { id: "twilightforest:twilight_oak_log" }
+	id: "9000000000000100"
+	title: "Tier 3 - Twilight Forest"
+	description: [ "Terceiro tier do ModpackBombom. Siga a progressão de chefes do Twilight Forest para abrir o Aether." ]
+	images: [ ]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			id: "9000000000000001"
+			dependencies: ["8000000000000005"]
+			title: "Entrar no Twilight Forest"
+			subtitle: "Use a chave do Twilight"
+			description: [
+				"Com a conquista do tier 2, entre no Twilight Forest."
+			]
+			icon: "minecraft:netherrack"
+			x: 0.0d
+			y: 0.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [ ]
+			rewards: [
+				{
+					id: "9000000000000301"
+					type: "item"
+					item: { count: 2, id: "minecraft:iron_ingot" }
+				}
+				{
+					id: "9000000000000302"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "9000000000000002"
+			dependencies: ["9000000000000001"]
+			title: "Naga"
+			subtitle: "Derrote a Naga"
+			description: [
+				"Enfrente a Naga no seu santuário."
+			]
+			icon: "twilightforest:twilight_oak_log"
+			x: 0.0d
+			y: 3.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "9000000000000201"
+					type: "kill"
+					entity: "twilightforest:naga"
+					value: 1
+				}
+			]
+			rewards: [
+				{
+					id: "9000000000000303"
+					type: "item"
+					item: { count: 1, id: "minecraft:diamond" }
+				}
+				{
+					id: "9000000000000304"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+		{
+			id: "9000000000000003"
+			dependencies: ["9000000000000002"]
+			title: "Twilight Lich"
+			subtitle: "Derrote o Lich"
+			description: [
+				"Enfrente o Twilight Lich na sua torre."
+			]
+			icon: "minecraft:diamond"
+			x: 0.0d
+			y: 6.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "9000000000000202"
+					type: "kill"
+					entity: "twilightforest:twilight_lich"
+					value: 1
+				}
+			]
+			rewards: [
+				{
+					id: "9000000000000305"
+					type: "item"
+					item: { count: 1, id: "minecraft:diamond" }
+				}
+				{
+					id: "9000000000000306"
+					type: "xp"
+					xp: 300
+				}
+			]
+		}
+		{
+			id: "9000000000000004"
+			dependencies: ["9000000000000003"]
+			title: "Hydra"
+			subtitle: "Derrote a Hidra"
+			description: [
+				"Enfrente a Hidra no seu pântano."
+			]
+			icon: "minecraft:diamond"
+			x: 0.0d
+			y: 9.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "9000000000000203"
+					type: "kill"
+					entity: "twilightforest:hydra"
+					value: 1
+				}
+			]
+			rewards: [
+				{
+					id: "9000000000000307"
+					type: "item"
+					item: { count: 1, id: "minecraft:diamond" }
+				}
+				{
+					id: "9000000000000308"
+					type: "xp"
+					xp: 300
+				}
+			]
+		}
+		{
+			id: "9000000000000005"
+			dependencies: ["9000000000000004"]
+			title: "Ur-Ghast"
+			subtitle: "Derrote o Ur-Ghast"
+			description: [
+				"Enfrente o Ur-Ghast nos céus do Crepúsculo."
+			]
+			icon: "minecraft:ghast_tear"
+			x: 0.0d
+			y: 12.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "9000000000000204"
+					type: "kill"
+					entity: "twilightforest:ur_ghast"
+					value: 1
+				}
+			]
+			rewards: [
+				{
+					id: "9000000000000309"
+					type: "item"
+					item: { count: 1, id: "minecraft:netherite_ingot" }
+				}
+				{
+					id: "900000000000030A"
+					type: "xp"
+					xp: 400
+				}
+			]
+		}
+		{
+			id: "9000000000000006"
+			dependencies: ["9000000000000005"]
+			title: "Alpha Yeti"
+			subtitle: "Derrote o Yeti Alfa"
+			description: [
+				"Enfrente o Yeti Alfa na sua toca de gelo."
+			]
+			icon: "minecraft:packed_ice"
+			x: 0.0d
+			y: 15.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "9000000000000205"
+					type: "kill"
+					entity: "twilightforest:alpha_yeti"
+					value: 1
+				}
+			]
+			rewards: [
+				{
+					id: "900000000000030B"
+					type: "item"
+					item: { count: 1, id: "minecraft:netherite_ingot" }
+				}
+				{
+					id: "900000000000030C"
+					type: "xp"
+					xp: 400
+				}
+			]
+		}
+		{
+			id: "9000000000000007"
+			dependencies: ["9000000000000006"]
+			title: "Snow Queen"
+			subtitle: "Derrote a Rainha da Neve"
+			description: [
+				"Enfrente a Rainha da Neve no seu castelo."
+			]
+			icon: "minecraft:dragon_breath"
+			x: 0.0d
+			y: 18.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "9000000000000206"
+					type: "kill"
+					entity: "twilightforest:snow_queen"
+					value: 1
+				}
+			]
+			rewards: [
+				{
+					id: "900000000000030D"
+					type: "item"
+					item: { count: 1, id: "minecraft:netherite_ingot" }
+				}
+				{
+					id: "900000000000030E"
+					type: "xp"
+					xp: 400
+				}
+			]
+		}
+		{
+			id: "9000000000000008"
+			dependencies: ["9000000000000007"]
+			title: "Fecho do tier 3"
+			subtitle: "Abra o Aether"
+			description: [
+				"Depois dos chefes do Crepúsculo, receba a chave do Aether."
+			]
+			icon: "minecraft:comparator"
+			x: 0.0d
+			y: 21.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [ ]
+			rewards: [
+				{
+					id: "900000000000030F"
+					type: "command"
+					command: "/advancement grant @p modpackbombom:tier4_aether"
+					permission_level: 1
+				}
+			]
+		}
+	]
+}

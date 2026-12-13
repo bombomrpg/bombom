@@ -1,8 +1,11 @@
 # -*- coding: utf-8 -*-
 """Gera os três capítulos laterais do FTB Quests: OPT, CRAFT e POST.
 
-Cria chapters/opt_bosses.snbt, chapters/craft_trades.snbt, chapters/post_game.snbt,
-os 26 ficheiros de quest em quests/ e acrescenta as chaves de língua aos dois .snbt.
+Escreve quests/chapters/opt_bosses.snbt, quests/chapters/craft_trades.snbt e
+quests/chapters/post_game.snbt no layout que o FTB Quests 1.20.1 lê (tudo dentro
+de quests/), com cada quest já embutida no capítulo e com title, subtitle e
+description inline. Não escreve ficheiros de quest avulsos: o mod nunca os leu.
+Acrescenta as chaves de língua a quests/lang/pt_br.snbt e quests/lang/en_us.snbt.
 
 Recompensa "ponto de atributo" = xp_levels (o Pufferfish dá um ponto por nível;
 o FTB Quests 2001.4.22 não tem reward type "attribute").
@@ -355,63 +358,73 @@ if _dupes:
 def dnum(x):
     return ("%.1fd" % x)
 
-def task_snbt(tid, t):
+def esc(s):
+    """Texto de FTB Library: & literal muda para \\&; aspas mudam para \\"."""
+    return s.replace("&", "\\&").replace('"', '\\"')
+
+# b = numero de tabulacoes das linhas de campo do objecto (task/reward).
+# Dentro de um capitulo, a quest fica a 2 tabulacoes, os campos a 3 e os
+# objectos de task/reward a 4, com campos a 5.
+def task_snbt(tid, t, b):
+    tab, fld = "\t" * b, "\t" * (b + 1)
     kind = t[0]
     if kind == "checkmark":
-        return '\t\t{\n\t\t\tid: "%s"\n\t\t\ttype: "checkmark"\n\t\t}' % tid
+        return '%s{\n%sid: "%s"\n%stype: "checkmark"\n%s}' % (tab, fld, tid, fld, tab)
     if kind == "biome":
-        return '\t\t{\n\t\t\tid: "%s"\n\t\t\ttype: "biome"\n\t\t\tbiome: "%s"\n\t\t}' % (tid, t[1])
+        return '%s{\n%sid: "%s"\n%stype: "biome"\n%sbiome: "%s"\n%s}' % (tab, fld, tid, fld, fld, t[1], tab)
     if kind == "dimension":
-        return '\t\t{\n\t\t\tid: "%s"\n\t\t\ttype: "dimension"\n\t\t\tdimension: "%s"\n\t\t}' % (tid, t[1])
+        return '%s{\n%sid: "%s"\n%stype: "dimension"\n%sdimension: "%s"\n%s}' % (tab, fld, tid, fld, fld, t[1], tab)
     if kind == "item":
         consume = "true" if t[2] else "false"
         # contagem opcional no 4o elemento; nas laterais o 4o e texto de lingua
         n = t[3] if len(t) > 3 and isinstance(t[3], int) else 1
-        return ('\t\t{\n\t\t\tid: "%s"\n\t\t\ttype: "item"\n\t\t\titem: { count: %d, id: "%s" }\n'
-                '\t\t\tcount: %dL\n\t\t\tconsume_items: %s\n\t\t}') % (tid, n, t[1], n, consume)
+        return ('%s{\n%sid: "%s"\n%stype: "item"\n%sitem: { count: %d, id: "%s" }\n'
+                '%scount: %dL\n%sconsume_items: %s\n%s}') % (tab, fld, tid, fld, fld, n, t[1], fld, n, fld, consume, tab)
     if kind == "stat":
-        return '\t\t{\n\t\t\tid: "%s"\n\t\t\ttype: "stat"\n\t\t\tstat: "%s"\n\t\t\tvalue: %d\n\t\t}' % (tid, t[1], t[2])
+        return '%s{\n%sid: "%s"\n%stype: "stat"\n%sstat: "%s"\n%svalue: %d\n%s}' % (tab, fld, tid, fld, fld, t[1], fld, t[2], tab)
     if kind == "kill":
-        return '\t\t{\n\t\t\tid: "%s"\n\t\t\ttype: "kill"\n\t\t\tentity: "%s"\n\t\t\tvalue: %d\n\t\t}' % (tid, t[1], t[2])
+        return '%s{\n%sid: "%s"\n%stype: "kill"\n%sentity: "%s"\n%svalue: %d\n%s}' % (tab, fld, tid, fld, fld, t[1], fld, t[2], tab)
     raise ValueError(kind)
 
-def reward_snbt(rid, r):
+def reward_snbt(rid, r, b):
+    tab, fld = "\t" * b, "\t" * (b + 1)
     if r[0] == "xp_levels":
-        return '\t\t{\n\t\t\tid: "%s"\n\t\t\ttype: "xp_levels"\n\t\t\txp_levels: %d\n\t\t}' % (rid, r[1])
+        return '%s{\n%sid: "%s"\n%stype: "xp_levels"\n%sxp_levels: %d\n%s}' % (tab, fld, rid, fld, fld, r[1], tab)
     if r[0] == "xp":
-        return '\t\t{\n\t\t\tid: "%s"\n\t\t\ttype: "xp"\n\t\t\txp: %d\n\t\t}' % (rid, r[1])
+        return '%s{\n%sid: "%s"\n%stype: "xp"\n%sxp: %d\n%s}' % (tab, fld, rid, fld, fld, r[1], tab)
     if r[0] == "item":
-        return ('\t\t{\n\t\t\tid: "%s"\n\t\t\ttype: "item"\n\t\t\titem: { count: %d, id: "%s" }\n\t\t}'
-                % (rid, r[2], r[1]))
+        return '%s{\n%sid: "%s"\n%stype: "item"\n%sitem: { count: %d, id: "%s" }\n%s}' % (tab, fld, rid, fld, fld, r[2], r[1], tab)
     if r[0] == "command":
-        return ('\t\t{\n\t\t\tid: "%s"\n\t\t\ttype: "command"\n\t\t\tcommand: "%s"\n\t\t\tpermission_level: 1\n\t\t}'
-                % (rid, r[1]))
+        return ('%s{\n%sid: "%s"\n%stype: "command"\n%scommand: "%s"\n%spermission_level: 1\n%s}'
+                % (tab, fld, rid, fld, fld, r[1], fld, tab))
     raise ValueError(r[0])
 
-def quest_file(q):
+def quest_entry(q):
+    """Entrada de quest embutida na lista quests: [ ... ] de um capitulo.
+
+    O corpo e o mesmo que os ficheiros de quest avulsos tinham: id,
+    dependencies, title, subtitle, description, icon, x, y, shape, size,
+    tasks e rewards, agora dentro do proprio capitulo.
+    """
     deps = "[ ]" if not q["dep_ids"] else "[" + " ".join('"%s"' % d for d in q["dep_ids"]) + "]"
-    tasks = "\n".join(task_snbt(q["task_ids"][i], t) for i, t in enumerate(q["tasks"]))
-    rewards = "\n".join(reward_snbt(q["reward_ids"][i], r) for i, r in enumerate(q["rewards"]))
+    tasks = "\n".join(task_snbt(q["task_ids"][i], t, 4) for i, t in enumerate(q["tasks"]))
+    rewards = "\n".join(reward_snbt(q["reward_ids"][i], r, 4) for i, r in enumerate(q["rewards"]))
     y = q["y"] if "y" in q else 3.0 * [x for x in QUESTS if x["ch"] == q["ch"]].index(q)
-    return ('{\n\tid: "%s"\n\tdependencies: %s\n\ttitle: "%s"\n\tsubtitle: "%s"\n\tdescription: [\n\t\t"%s"\n\t]\n'
-            '\ticon: "%s"\n\tx: 0.0d\n\ty: %s\n\tshape: "circle"\n\tsize: 1.0d\n\ttasks: [\n%s\n\t]\n'
-            '\trewards: [\n%s\n\t]\n}\n') % (
-        q["qid"], deps, q["pt"][0], q["pt"][1], q["pt"][2].replace('"', '\\"'),
+    return ('\t\t{\n\t\t\tid: "%s"\n\t\t\tdependencies: %s\n\t\t\ttitle: "%s"\n\t\t\tsubtitle: "%s"\n'
+            '\t\t\tdescription: [\n\t\t\t\t"%s"\n\t\t\t]\n\t\t\ticon: "%s"\n\t\t\tx: 0.0d\n\t\t\ty: %s\n'
+            '\t\t\tshape: "circle"\n\t\t\tsize: 1.0d\n\t\t\ttasks: [\n%s\n\t\t\t]\n'
+            '\t\t\trewards: [\n%s\n\t\t\t]\n\t\t}') % (
+        q["qid"], deps, esc(q["pt"][0]), esc(q["pt"][1]), esc(q["pt"][2]),
         q["icon"], dnum(y), tasks, rewards)
 
 def chapter_file(key):
     ch = CHAPTERS[key]
     qs = [q for q in QUESTS if q["ch"] == key]
-    stubs = []
-    for q in qs:
-        y = 3.0 * qs.index(q)
-        deps = "[ ]" if not q["dep_ids"] else "[" + " ".join('"%s"' % d for d in q["dep_ids"]) + "]"
-        stubs.append('\t\t{\n\t\t\tid: "%s"\n\t\t\tdependencies: %s\n\t\t\tx: 0.0d\n\t\t\ty: %s\n\t\t\tshape: "circle"\n\t\t\tsize: 1.0d\n\t\t}'
-                     % (q["qid"], deps, dnum(y)))
+    entries = [quest_entry(q) for q in qs]
     return ('{\n\tdefault_hide_dependency_lines: false\n\tdefault_quest_shape: ""\n\tfilename: "%s"\n'
             '\tgroup: ""\n\ticon: { id: "%s" }\n\tid: "%s"\n\ttitle: "%s"\n\tdescription: [\n\t\t"%s"\n\t]\n'
             '\timages: [ ]\n\torder_index: %d\n\tquest_links: [ ]\n\tquests: [\n%s\n\t]\n}\n') % (
-        ch["file"], ch["icon"], ch["id"], ch["title"], ch["desc"][0], ch["order"], "\n".join(stubs))
+        ch["file"], ch["icon"], ch["id"], esc(ch["title"]), esc(ch["desc"][0]), ch["order"], "\n".join(entries))
 
 def write_lang(suffix):
     """Acrescenta só as chaves que ainda não existem no ficheiro.
@@ -421,7 +434,7 @@ def write_lang(suffix):
     chaves já existem nos dois ficheiros, por isso nunca são reescritas.
     """
     pt = suffix == "pt_br"
-    path = os.path.join(FTB, "lang", "%s.snbt" % suffix)
+    path = os.path.join(FTB, "quests", "lang", "%s.snbt" % suffix)
     with open(path, "r", encoding="utf-8") as f:
         content = f.read()
     if not content.endswith("\n"):
@@ -430,21 +443,21 @@ def write_lang(suffix):
     for key, ch in CHAPTERS.items():
         t = ch["title"] if pt else ch["en_title"]
         sub = ch["subtitle"] if pt else ch["en_subtitle"]
-        cap.append(('chapter.%s.title' % ch["id"], 'chapter.%s.title: "%s"' % (ch["id"], t)))
+        cap.append(('chapter.%s.title' % ch["id"], 'chapter.%s.title: "%s"' % (ch["id"], esc(t))))
         cap.append(('chapter.%s.chapter_subtitle' % ch["id"],
-                    'chapter.%s.chapter_subtitle: [ "%s" ]' % (ch["id"], sub[0])))
+                    'chapter.%s.chapter_subtitle: [ "%s" ]' % (ch["id"], esc(sub[0]))))
     qks = []
     for q in QUESTS + NETHER_QUESTS:
         t, s, d = q["pt"] if pt else q["en"]
-        qks.append(('quest.%s.title' % q["qid"], 'quest.%s.title: "%s"' % (q["qid"], t)))
-        qks.append(('quest.%s.quest_subtitle' % q["qid"], 'quest.%s.quest_subtitle: "%s"' % (q["qid"], s)))
-        qks.append(('quest.%s.quest_desc' % q["qid"], 'quest.%s.quest_desc: [ "%s" ]' % (q["qid"], d.replace('"', '\\"'))))
+        qks.append(('quest.%s.title' % q["qid"], 'quest.%s.title: "%s"' % (q["qid"], esc(t))))
+        qks.append(('quest.%s.quest_subtitle' % q["qid"], 'quest.%s.quest_subtitle: "%s"' % (q["qid"], esc(s))))
+        qks.append(('quest.%s.quest_desc' % q["qid"], 'quest.%s.quest_desc: [ "%s" ]' % (q["qid"], esc(d))))
     tks = []
     for q in QUESTS:
         for i, t in enumerate(q["tasks"]):
             li = 1 if t[0] == "checkmark" else (2 if t[0] in ("biome", "dimension") else 3)
             tks.append(('task.%s.title' % q["task_ids"][i],
-                        'task.%s.title: "%s"' % (q["task_ids"][i], t[li] if pt else t[li + 1])))
+                        'task.%s.title: "%s"' % (q["task_ids"][i], esc(t[li] if pt else t[li + 1]))))
     blocos = [("# Capítulos laterais: chefes opcionais, ofícios e pós-jogo (0.0.3)", cap),
               ("# Quests dos capítulos laterais e do Nether (0.0.3)", qks),
               ("# Tarefas dos capítulos laterais", tks)]
@@ -458,12 +471,12 @@ def write_lang(suffix):
     with open(path, "w", encoding="utf-8", newline="\n") as f:
         f.write(content)
 
+# As quests do Nether nao se escrevem aqui: vivem no capitulo tier2_nether.snbt,
+# que este script nao gera. O write_lang so garante as chaves de lingua.
+CHDIR = os.path.join(FTB, "quests", "chapters")
 for key, ch in CHAPTERS.items():
-    with open(os.path.join(FTB, "chapters", ch["file"] + ".snbt"), "w", encoding="utf-8", newline="\n") as f:
+    with open(os.path.join(CHDIR, ch["file"] + ".snbt"), "w", encoding="utf-8", newline="\n") as f:
         f.write(chapter_file(key))
-for q in QUESTS + NETHER_QUESTS:
-    with open(os.path.join(FTB, "quests", q["q"] + ".snbt"), "w", encoding="utf-8", newline="\n") as f:
-        f.write(quest_file(q))
 write_lang("pt_br")
 write_lang("en_us")
 
@@ -478,6 +491,7 @@ mapping = {"chapters": {k: v["id"] for k, v in CHAPTERS.items()},
                       for q in NETHER_QUESTS}}
 with open(_IDS_PATH, "w", encoding="utf-8") as f:
     json.dump(mapping, f, indent=2)
-print("OK: %d capítulos, %d quests laterais, %d quests do Nether" % (len(CHAPTERS), len(QUESTS), len(NETHER_QUESTS)))
+print("OK: %d capítulos em quests/chapters com %d quests embutidas (%d do Nether só em chaves de língua)"
+      % (len(CHAPTERS), len(QUESTS), len(NETHER_QUESTS)))
 for k, v in mapping["chapters"].items():
     print(k, v)

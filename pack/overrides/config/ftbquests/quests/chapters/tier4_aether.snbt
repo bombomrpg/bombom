@@ -1,0 +1,172 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "tier4_aether"
+	group: ""
+	icon: { id: "aether:skyroot_log" }
+	id: "A000000000000100"
+	title: "Tier 4 - Aether"
+	description: [ "Quarto tier do ModpackBombom. Derrote os chefes do Aether para abrir o End." ]
+	images: [ ]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			id: "A000000000000001"
+			dependencies: ["9000000000000008"]
+			title: "Entrar no Aether"
+			subtitle: "Use a chave do Aether"
+			description: [
+				"Com a conquista do tier 3, entre no Aether."
+			]
+			icon: "aether:skyroot_log"
+			x: 0.0d
+			y: 0.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [ ]
+			rewards: [
+				{
+					id: "A000000000000031"
+					type: "item"
+					item: { count: 2, id: "minecraft:iron_ingot" }
+				}
+				{
+					id: "A000000000000032"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "A000000000000002"
+			dependencies: ["A000000000000001"]
+			title: "Slider"
+			subtitle: "Derrote o Slider"
+			description: [
+				"Enfrente o Slider no Aether."
+			]
+			icon: "minecraft:diamond"
+			x: 0.0d
+			y: 3.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "A000000000000021"
+					type: "kill"
+					entity: "aether:slider"
+					value: 1
+				}
+			]
+			rewards: [
+				{
+					id: "A000000000000033"
+					type: "item"
+					item: { count: 1, id: "minecraft:diamond" }
+				}
+				{
+					id: "A000000000000034"
+					type: "xp"
+					xp: 300
+				}
+			]
+		}
+		{
+			id: "A000000000000003"
+			dependencies: ["A000000000000002"]
+			title: "Valkyrie Queen"
+			subtitle: "Derrote a Rainha Valquíria"
+			description: [
+				"Enfrente a Valquíria Rainha no seu palácio."
+			]
+			icon: "minecraft:diamond"
+			x: 0.0d
+			y: 6.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "A000000000000022"
+					type: "kill"
+					entity: "aether:valkyrie_queen"
+					value: 1
+				}
+			]
+			rewards: [
+				{
+					id: "A000000000000035"
+					type: "item"
+					item: { count: 1, id: "minecraft:diamond" }
+				}
+				{
+					id: "A000000000000036"
+					type: "xp"
+					xp: 300
+				}
+			]
+		}
+		{
+			id: "A000000000000004"
+			dependencies: ["A000000000000003"]
+			title: "Sun Spirit"
+			subtitle: "Derrote o Espírito do Sol"
+			description: [
+				"Enfrente o Espírito do Sol nas nuvens."
+			]
+			icon: "minecraft:glowstone_dust"
+			x: 0.0d
+			y: 9.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "A000000000000023"
+					type: "kill"
+					entity: "aether:sun_spirit"
+					value: 1
+				}
+			]
+			rewards: [
+				{
+					id: "A000000000000037"
+					type: "item"
+					item: { count: 1, id: "minecraft:netherite_ingot" }
+				}
+				{
+					id: "A000000000000038"
+					type: "xp"
+					xp: 400
+				}
+			]
+		}
+		{
+			id: "A000000000000005"
+			dependencies: ["A000000000000004"]
+			title: "Fecho do tier 4"
+			subtitle: "Abra o End"
+			description: [
+				"Depois dos chefes do Aether, receba a chave do End e 20 olhos de ender."
+			]
+			icon: "minecraft:comparator"
+			x: 0.0d
+			y: 12.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [ ]
+			rewards: [
+				{
+					id: "A000000000000039"
+					type: "item"
+					item: { count: 20, id: "minecraft:ender_eye" }
+				}
+				{
+					id: "A00000000000003A"
+					type: "command"
+					command: "/advancement grant @p modpackbombom:tier5_end"
+					permission_level: 1
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,137 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "tier5_end"
+	group: ""
+	icon: { id: "minecraft:end_stone" }
+	id: "B000000000000100"
+	title: "Tier 5 - End"
+	description: [ "Quinto e último tier do ModpackBombom. Derrote o Ender Guardian e o Ender Dragon para vencer o pack." ]
+	images: [ ]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			id: "B000000000000001"
+			dependencies: ["A000000000000005"]
+			title: "Entrar no End"
+			subtitle: "Use a chave do End"
+			description: [
+				"Com a conquista do tier 4, entre no End."
+			]
+			icon: "minecraft:end_stone"
+			x: 0.0d
+			y: 0.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [ ]
+			rewards: [
+				{
+					id: "B000000000000031"
+					type: "item"
+					item: { count: 2, id: "minecraft:iron_ingot" }
+				}
+				{
+					id: "B000000000000032"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "B000000000000002"
+			dependencies: ["B000000000000001"]
+			title: "Ender Guardian"
+			subtitle: "Derrote o Guardião do End"
+			description: [
+				"Enfrente o Ender Guardian na cidadela do End."
+			]
+			icon: "minecraft:diamond"
+			x: 0.0d
+			y: 3.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "B000000000000021"
+					type: "kill"
+					entity: "cataclysm:ender_guardian"
+					value: 1
+				}
+			]
+			rewards: [
+				{
+					id: "B000000000000033"
+					type: "item"
+					item: { count: 1, id: "minecraft:diamond" }
+				}
+				{
+					id: "B000000000000034"
+					type: "xp"
+					xp: 400
+				}
+			]
+		}
+		{
+			id: "B000000000000003"
+			dependencies: ["B000000000000002"]
+			title: "Ender Dragon"
+			subtitle: "Derrote o Dragão do End"
+			description: [
+				"Mate o Dragão do End e vença o pack."
+			]
+			icon: "minecraft:dragon_egg"
+			x: 0.0d
+			y: 6.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "B000000000000022"
+					type: "kill"
+					entity: "minecraft:ender_dragon"
+					value: 1
+				}
+			]
+			rewards: [
+				{
+					id: "B000000000000035"
+					type: "item"
+					item: { count: 1, id: "minecraft:dragon_egg" }
+				}
+				{
+					id: "B000000000000036"
+					type: "xp"
+					xp: 600
+				}
+			]
+		}
+		{
+			id: "B000000000000004"
+			dependencies: ["B000000000000003"]
+			title: "Pós-jogo"
+			subtitle: "Campeão do pack"
+			description: [
+				"Depois do dragão, receba o título de campeão e pontos livres."
+			]
+			icon: "minecraft:nether_star"
+			x: 0.0d
+			y: 9.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [ ]
+			rewards: [
+				{
+					id: "B000000000000037"
+					type: "item"
+					item: { count: 3, id: "minecraft:netherite_ingot" }
+				}
+				{
+					id: "B000000000000038"
+					type: "xp"
+					xp: 1000
+				}
+			]
+		}
+	]
+}

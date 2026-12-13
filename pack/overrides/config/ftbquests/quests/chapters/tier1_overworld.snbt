@@ -1,0 +1,414 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "tier1_overworld"
+	group: ""
+	icon: { id: "minecraft:grass_block" }
+	id: "A1B2C3D4E5F60718"
+	title: "Tier 1 - Overworld"
+	description: [ "Primeiro tier do ModpackBombom. Derrote os chefes obrigatórios do Overworld para abrir o Nether." ]
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "B1C2D3E4F5061728"
+			dependencies: [ ]
+			title: "Primeiros passos"
+			subtitle: "Inicie a jornada"
+			description: [
+				"Reuna os primeiros recursos e aprenda as bases do pack."
+			]
+			icon: "minecraft:oak_log"
+			x: 0.0d
+			y: 0.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "A100000000000001"
+					type: "item"
+					item: { count: 1, id: "minecraft:oak_log" }
+					count: 1L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "B100000000000001"
+					type: "item"
+					item: { count: 4, id: "minecraft:oak_planks" }
+				}
+				{
+					id: "B100000000000002"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			id: "C2D3E4F506172839"
+			dependencies: ["B1C2D3E4F5061728"]
+			title: "Mesa de skills"
+			subtitle: "Fabrique sua primeira mesa"
+			description: [
+				"Obtenha uma mesa de crafting para desbloquear a mesa de skills do Pufferfish."
+			]
+			icon: "minecraft:crafting_table"
+			x: 0.0d
+			y: 3.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "A100000000000002"
+					type: "item"
+					item: { count: 1, id: "minecraft:crafting_table" }
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "B100000000000003"
+					type: "item"
+					item: { count: 1, id: "minecraft:book" }
+				}
+				{
+					id: "B100000000000004"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			id: "D3E4F5061728394A"
+			dependencies: ["C2D3E4F506172839"]
+			title: "Primeiro chefe"
+			subtitle: "Derrote um monstro"
+			description: [
+				"Mate qualquer monstro hostil para provar que esta pronto para o combate."
+			]
+			icon: "minecraft:zombie_head"
+			x: 0.0d
+			y: 6.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "A100000000000003"
+					type: "kill"
+					entity: "minecraft:zombie"
+					value: 1
+				}
+			]
+			rewards: [
+				{
+					id: "B100000000000005"
+					type: "item"
+					item: { count: 4, id: "minecraft:cooked_beef" }
+				}
+				{
+					id: "B100000000000006"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			id: "E4F5061728394A5B"
+			dependencies: ["D3E4F5061728394A"]
+			title: "Sandworm do deserto"
+			subtitle: "Derrote o Sirok"
+			description: [
+				"Enfrente o Sandworm no seu ninho no deserto."
+			]
+			icon: "minecraft:iron_sword"
+			x: 0.0d
+			y: 9.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "A100000000000004"
+					type: "kill"
+					entity: "block_factorys_bosses:sandworm"
+					value: 1
+				}
+			]
+			rewards: [
+				{
+					id: "B100000000000007"
+					type: "item"
+					item: { count: 1, id: "minecraft:iron_sword" }
+				}
+				{
+					id: "B100000000000008"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+		{
+			id: "F5061728394A5B6C"
+			dependencies: ["E4F5061728394A5B"]
+			title: "Yeti da neve"
+			subtitle: "Derrote o Skor"
+			description: [
+				"Enfrente o Yeti no seu esconderijo na neve."
+			]
+			icon: "minecraft:leather_boots"
+			x: 0.0d
+			y: 12.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "A100000000000005"
+					type: "kill"
+					entity: "block_factorys_bosses:yeti"
+					value: 1
+				}
+			]
+			rewards: [
+				{
+					id: "B100000000000009"
+					type: "item"
+					item: { count: 1, id: "minecraft:leather_boots" }
+				}
+				{
+					id: "B10000000000000A"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+		{
+			id: "061728394A5B6C7D"
+			dependencies: ["F5061728394A5B6C"]
+			title: "Kraken do oceano"
+			subtitle: "Derrote o Nerakyss"
+			description: [
+				"Enfrente o Kraken na estrutura de naufragio no oceano profundo."
+			]
+			icon: "minecraft:cooked_cod"
+			x: 0.0d
+			y: 15.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "A100000000000006"
+					type: "kill"
+					entity: "block_factorys_bosses:kraken"
+					value: 1
+				}
+			]
+			rewards: [
+				{
+					id: "B10000000000000B"
+					type: "item"
+					item: { count: 4, id: "minecraft:cooked_cod" }
+				}
+				{
+					id: "B10000000000000C"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+		{
+			id: "1728394A5B6C7D8E"
+			dependencies: ["061728394A5B6C7D"]
+			title: "Infernal Dragon"
+			subtitle: "Derrote o Ashlord"
+			description: [
+				"Suba a torre do dragao e derrote o Infernal Dragon."
+			]
+			icon: "minecraft:fire_charge"
+			x: 0.0d
+			y: 18.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "A100000000000007"
+					type: "kill"
+					entity: "block_factorys_bosses:infernal_dragon"
+					value: 1
+				}
+			]
+			rewards: [
+				{
+					id: "B10000000000000D"
+					type: "item"
+					item: { count: 4, id: "minecraft:fire_charge" }
+				}
+				{
+					id: "B10000000000000E"
+					type: "xp"
+					xp: 300
+				}
+			]
+		}
+		{
+			id: "28394A5B6C7D8E9F"
+			dependencies: ["1728394A5B6C7D8E"]
+			title: "Ferrous Wroughtnaut"
+			subtitle: "Derrote o golem de ferro"
+			description: [
+				"Enfrente o Ferrous Wroughtnaut na sua camara."
+			]
+			icon: "minecraft:iron_axe"
+			x: 0.0d
+			y: 21.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "A100000000000008"
+					type: "kill"
+					entity: "mowziesmobs:ferrous_wroughtnaut"
+					value: 1
+				}
+			]
+			rewards: [
+				{
+					id: "B10000000000000F"
+					type: "item"
+					item: { count: 1, id: "minecraft:iron_axe" }
+				}
+				{
+					id: "B100000000000010"
+					type: "xp"
+					xp: 300
+				}
+			]
+		}
+		{
+			id: "394A5B6C7D8E9FA0"
+			dependencies: ["28394A5B6C7D8E9F"]
+			title: "Frostmaw"
+			subtitle: "Derrote o mestre do gelo"
+			description: [
+				"Enfrente o Frostmaw no seu ponto de aparecimento."
+			]
+			icon: "minecraft:packed_ice"
+			x: 0.0d
+			y: 24.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "A100000000000009"
+					type: "kill"
+					entity: "mowziesmobs:frostmaw"
+					value: 1
+				}
+			]
+			rewards: [
+				{
+					id: "B100000000000011"
+					type: "item"
+					item: { count: 4, id: "minecraft:packed_ice" }
+				}
+				{
+					id: "B100000000000012"
+					type: "xp"
+					xp: 300
+				}
+			]
+		}
+		{
+			id: "4A5B6C7D8E9FA0B1"
+			dependencies: ["394A5B6C7D8E9FA0"]
+			title: "Umvuthi, o Passaro do Sol"
+			subtitle: "Derrote o Umvuthi"
+			description: [
+				"Enfrente o Umvuthi no seu bosque."
+			]
+			icon: "minecraft:glowstone_dust"
+			x: 0.0d
+			y: 27.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "A10000000000000A"
+					type: "kill"
+					entity: "mowziesmobs:umvuthi"
+					value: 1
+				}
+			]
+			rewards: [
+				{
+					id: "B100000000000013"
+					type: "item"
+					item: { count: 4, id: "minecraft:glowstone_dust" }
+				}
+				{
+					id: "B100000000000014"
+					type: "xp"
+					xp: 300
+				}
+			]
+		}
+		{
+			id: "5B6C7D8E9FA0B1C2"
+			dependencies: ["4A5B6C7D8E9FA0B1"]
+			title: "Capita Cornelia"
+			subtitle: "Derrote a pirata"
+			description: [
+				"Enfrente a Capita Cornelia no seu acampamento pirata."
+			]
+			icon: "minecraft:compass"
+			x: 0.0d
+			y: 30.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "A10000000000000B"
+					type: "kill"
+					entity: "aquamirae:captain_cornelia"
+					value: 1
+				}
+			]
+			rewards: [
+				{
+					id: "B100000000000015"
+					type: "item"
+					item: { count: 1, id: "minecraft:compass" }
+				}
+				{
+					id: "B100000000000016"
+					type: "xp"
+					xp: 300
+				}
+			]
+		}
+		{
+			id: "6C7D8E9FA0B1C2D3"
+			dependencies: ["5B6C7D8E9FA0B1C2"]
+			title: "Fecho do tier 1"
+			subtitle: "Abra o Nether"
+			description: [
+				"Depois de todos os chefes obrigatórios, receba a chave do Nether."
+			]
+			icon: "minecraft:nether_star"
+			x: 0.0d
+			y: 33.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [ ]
+			rewards: [
+				{
+					id: "B100000000000017"
+					type: "command"
+					command: "/advancement grant @p modpackbombom:tier2_nether"
+					permission_level: 1
+				}
+			]
+		}
+	]
+}
