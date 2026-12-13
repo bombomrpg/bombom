@@ -1,0 +1,28 @@
+{
+	id: "2064745CD4DA42A7"
+	dependencies: ["048A71EF07464752"]
+	title: "Maledictus"
+	subtitle: "Entra no Nether"
+	description: [
+		"O Maledictus de Cataclysm caça nas zonas de neve do Nether. Marca a tarefa ao entrar na dimensão."
+	]
+	icon: "minecraft:packed_ice"
+	x: 0.0d
+	y: 12.0d
+	shape: "circle"
+	size: 1.0d
+	tasks: [
+		{
+			id: "779B83A80B1C46E5"
+			type: "dimension"
+			dimension: "minecraft:the_nether"
+		}
+	]
+	rewards: [
+		{
+			id: "1F025BFCB0384665"
+			type: "xp_levels"
+			xp_levels: 2
+		}
+	]
+}

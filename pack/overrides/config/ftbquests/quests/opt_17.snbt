@@ -1,0 +1,27 @@
+{
+	id: "CB6B7AD1931C4827"
+	dependencies: ["6EEE42479A91422D"]
+	title: "Pirate Captain"
+	subtitle: "A confirmar em jogo"
+	description: [
+		"O Pirate Captain de Bosses' Rise é um minichefe pirata. A condição exata está por confirmar em jogo; a quest fica em confirmação manual até lá."
+	]
+	icon: "minecraft:spyglass"
+	x: 0.0d
+	y: 48.0d
+	shape: "circle"
+	size: 1.0d
+	tasks: [
+		{
+			id: "99AABB23039E45A6"
+			type: "checkmark"
+		}
+	]
+	rewards: [
+		{
+			id: "9B43B610EED2418D"
+			type: "xp_levels"
+			xp_levels: 1
+		}
+	]
+}

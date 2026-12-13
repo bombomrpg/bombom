@@ -1,0 +1,28 @@
+{
+	id: "2A0B103B6CF94776"
+	dependencies: ["D42302B2C7BE45B0"]
+	title: "Kobolediator"
+	subtitle: "Entra no Nether"
+	description: [
+		"O Kobolediator de Cataclysm é um minichefe dos desertos do Nether. Marca a tarefa ao entrar na dimensão."
+	]
+	icon: "minecraft:cactus"
+	x: 0.0d
+	y: 18.0d
+	shape: "circle"
+	size: 1.0d
+	tasks: [
+		{
+			id: "AD4A90C03868451F"
+			type: "dimension"
+			dimension: "minecraft:the_nether"
+		}
+	]
+	rewards: [
+		{
+			id: "2DF813092A804FEE"
+			type: "xp_levels"
+			xp_levels: 1
+		}
+	]
+}

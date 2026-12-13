@@ -1,0 +1,30 @@
+{
+	id: "724FB02863794D28"
+	dependencies: ["30FA040FA08E4954"]
+	title: "Agricultura"
+	subtitle: "Planta e colhe"
+	description: [
+		"Planta sementes em terra arada e apanha o trigo quando estiver dourado."
+	]
+	icon: "minecraft:wheat"
+	x: 0.0d
+	y: 6.0d
+	shape: "circle"
+	size: 1.0d
+	tasks: [
+		{
+			id: "CE04C586E476480B"
+			type: "item"
+			item: { count: 1, id: "minecraft:wheat" }
+			count: 1L
+			consume_items: false
+		}
+	]
+	rewards: [
+		{
+			id: "FD203791E2A34AB0"
+			type: "xp_levels"
+			xp_levels: 1
+		}
+	]
+}

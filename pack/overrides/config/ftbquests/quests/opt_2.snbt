@@ -1,0 +1,28 @@
+{
+	id: "0A4640B23039431A"
+	dependencies: ["6EEE42479A91422D"]
+	title: "Sand Warrior"
+	subtitle: "Encontra o guerreiro de areia"
+	description: [
+		"Visita um deserto, onde o Sand Warrior de H's bosses aparece. A tarefa marca-se ao pisares qualquer bioma de deserto."
+	]
+	icon: "minecraft:sandstone"
+	x: 0.0d
+	y: 3.0d
+	shape: "circle"
+	size: 1.0d
+	tasks: [
+		{
+			id: "5167C27F96294883"
+			type: "biome"
+			biome: "#minecraft:is_desert"
+		}
+	]
+	rewards: [
+		{
+			id: "F91E48961E5A43F7"
+			type: "xp_levels"
+			xp_levels: 1
+		}
+	]
+}

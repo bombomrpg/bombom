@@ -1,0 +1,41 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "post_game"
+	group: ""
+	icon: { id: "minecraft:dragon_egg" }
+	id: "A8A21348D0F94F1B"
+	title: "Pós-jogo"
+	description: [
+		"Metas para depois de derrotar o Ender Dragon e fechar o tier 5."
+	]
+	images: [ ]
+	order_index: 8
+	quest_links: [ ]
+	quests: [
+		{
+			id: "E33CEA8E788C42CE"
+			dependencies: ["B000000000000004"]
+			x: 0.0d
+			y: 0.0d
+			shape: "circle"
+			size: 1.0d
+		}
+		{
+			id: "7FC724D5F5D24417"
+			dependencies: ["B000000000000004"]
+			x: 0.0d
+			y: 3.0d
+			shape: "circle"
+			size: 1.0d
+		}
+		{
+			id: "B3775D75029F4C97"
+			dependencies: ["B000000000000004"]
+			x: 0.0d
+			y: 6.0d
+			shape: "circle"
+			size: 1.0d
+		}
+	]
+}

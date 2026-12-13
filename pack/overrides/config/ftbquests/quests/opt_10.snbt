@@ -1,0 +1,27 @@
+{
+	id: "ED0878B6887C48B9"
+	dependencies: ["138FA2BD6E3A4CCC"]
+	title: "The Watcher"
+	subtitle: "A confirmar em jogo"
+	description: [
+		"O Watcher de Cataclysm observa do alto. A condição exata está por confirmar em jogo; a quest fica em confirmação manual até lá."
+	]
+	icon: "minecraft:ender_eye"
+	x: 0.0d
+	y: 27.0d
+	shape: "circle"
+	size: 1.0d
+	tasks: [
+		{
+			id: "434FD01F31C84193"
+			type: "checkmark"
+		}
+	]
+	rewards: [
+		{
+			id: "CDD678BAB12F4E13"
+			type: "xp_levels"
+			xp_levels: 2
+		}
+	]
+}
