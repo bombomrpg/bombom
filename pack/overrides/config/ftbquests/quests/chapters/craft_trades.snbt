@@ -1,0 +1,193 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "craft_trades"
+	group: ""
+	icon: { id: "minecraft:crafting_table" }
+	id: "04231B36D6044D1E"
+	title: "Ofícios"
+	description: [
+		"Metas de ofício: minerar, craftar, agricultura, cozinha e encantamento. Nunca bloqueiam os tiers."
+	]
+	images: [ ]
+	order_index: 7
+	quest_links: [ ]
+	quests: [
+		{
+			id: "A9CF6C3B6DB84942"
+			dependencies: [ ]
+			title: "Primeiro minério"
+			subtitle: "Quebra um minério"
+			description: [
+				"Minera qualquer minério com uma picareta. A tarefa pede ferro em bruto, que cai de qualquer minério de ferro."
+			]
+			icon: "minecraft:iron_pickaxe"
+			x: 0.0d
+			y: 0.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "2538C13AD04D41DC"
+					type: "item"
+					item: { count: 1, id: "minecraft:raw_iron" }
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "140999B3AED94A43"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "30FA040FA08E4954"
+			dependencies: ["A9CF6C3B6DB84942"]
+			title: "Primeiro craft"
+			subtitle: "Crafta a tua primeira mesa"
+			description: [
+				"Faz o teu primeiro craft. A tarefa pede a própria mesa de crafting, que só se obtém craftando."
+			]
+			icon: "minecraft:crafting_table"
+			x: 0.0d
+			y: 3.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "98749034F50E45B0"
+					type: "item"
+					item: { count: 1, id: "minecraft:crafting_table" }
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "F79D204072634801"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "724FB02863794D28"
+			dependencies: ["30FA040FA08E4954"]
+			title: "Agricultura"
+			subtitle: "Planta e colhe"
+			description: [
+				"Planta sementes em terra arada e apanha o trigo quando estiver dourado."
+			]
+			icon: "minecraft:wheat"
+			x: 0.0d
+			y: 6.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "CE04C586E476480B"
+					type: "item"
+					item: { count: 1, id: "minecraft:wheat" }
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "FD203791E2A34AB0"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "A77ACAB5F4DD48B8"
+			dependencies: ["724FB02863794D28"]
+			title: "Cozinha"
+			subtitle: "Cozinha um alimento"
+			description: [
+				"Cozinha qualquer alimento no forno. A tarefa pede um bife assado."
+			]
+			icon: "minecraft:cooked_beef"
+			x: 0.0d
+			y: 9.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "751C62B2AE1B4C39"
+					type: "item"
+					item: { count: 1, id: "minecraft:cooked_beef" }
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "BD86220FC8E94FC0"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "89F2793C20ED4197"
+			dependencies: ["A77ACAB5F4DD48B8"]
+			title: "Encantamento"
+			subtitle: "Encanta um item"
+			description: [
+				"Usa a mesa de encantamentos para encantar um item. A tarefa conta pela estatística de itens encantados."
+			]
+			icon: "minecraft:enchanting_table"
+			x: 0.0d
+			y: 12.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "CE3BA1274CA040EC"
+					type: "stat"
+					stat: "minecraft:enchant_item"
+					value: 1
+				}
+			]
+			rewards: [
+				{
+					id: "BCA95E5B64A649F3"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "6735FD16751A46EB"
+			dependencies: ["89F2793C20ED4197"]
+			title: "Colecção de estruturas"
+			subtitle: "Visita 5 estruturas"
+			description: [
+				"Visita cinco estruturas diferentes do mundo: aldeias, templos, naufrágios, minas abandonadas. Confirma aqui cada visita."
+			]
+			icon: "minecraft:filled_map"
+			x: 0.0d
+			y: 15.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "C8C54FF870DD43A4"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "BA008CD01DAB4AD9"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+		}
+	]
+}

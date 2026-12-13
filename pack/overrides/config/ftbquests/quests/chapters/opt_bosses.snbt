@@ -1,0 +1,482 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "opt_bosses"
+	group: ""
+	icon: { id: "minecraft:writable_book" }
+	id: "0269907CD15448E4"
+	title: "Chefes Opcionais"
+	description: [
+		"Tudo o que não é obrigatório: chefes extra para pontos de atributo e itens. Enfrenta quem quiseres, quando quiseres."
+	]
+	images: [ ]
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			id: "6EEE42479A91422D"
+			dependencies: [ ]
+			title: "Naga"
+			subtitle: "Derrota o primeiro minichefe"
+			description: [
+				"Confirma aqui que já mataste o primeiro chefe do tier 1. É a porta de entrada dos chefes opcionais."
+			]
+			icon: "twilightforest:naga_scale"
+			x: 0.0d
+			y: 0.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "403BC05242FE412B"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "0904671DAB33410E"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "0A4640B23039431A"
+			dependencies: ["6EEE42479A91422D"]
+			title: "Sand Warrior"
+			subtitle: "Encontra o guerreiro de areia"
+			description: [
+				"Visita um deserto, onde o Sand Warrior de H's bosses aparece. A tarefa marca-se ao pisares qualquer bioma de deserto."
+			]
+			icon: "minecraft:sandstone"
+			x: 0.0d
+			y: 3.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "5167C27F96294883"
+					type: "biome"
+					biome: "#minecraft:is_desert"
+				}
+			]
+			rewards: [
+				{
+					id: "F91E48961E5A43F7"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "AB9DD46B132A4FBE"
+			dependencies: ["6EEE42479A91422D"]
+			title: "The Leviathan"
+			subtitle: "Entra no Nether"
+			description: [
+				"O Leviathan de Cataclysm espera no oceano. A tarefa pede primeiro o Nether, o segundo tier do pack, de onde vem o chefe."
+			]
+			icon: "minecraft:heart_of_the_sea"
+			x: 0.0d
+			y: 6.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "5AB8A90A942F4A67"
+					type: "dimension"
+					dimension: "minecraft:the_nether"
+				}
+			]
+			rewards: [
+				{
+					id: "F0B4A64CD156455A"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+		}
+		{
+			id: "048A71EF07464752"
+			dependencies: ["AB9DD46B132A4FBE"]
+			title: "The Harbinger"
+			subtitle: "Entra no Nether"
+			description: [
+				"O Harbinger de Cataclysm vive nas cavernas do Nether. Marca a tarefa ao entrar na dimensão."
+			]
+			icon: "minecraft:soul_lantern"
+			x: 0.0d
+			y: 9.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "B0588F14A4974963"
+					type: "dimension"
+					dimension: "minecraft:the_nether"
+				}
+			]
+			rewards: [
+				{
+					id: "239CB1C4A4AD4CFF"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+		}
+		{
+			id: "2064745CD4DA42A7"
+			dependencies: ["048A71EF07464752"]
+			title: "Maledictus"
+			subtitle: "Entra no Nether"
+			description: [
+				"O Maledictus de Cataclysm caça nas zonas de neve do Nether. Marca a tarefa ao entrar na dimensão."
+			]
+			icon: "minecraft:packed_ice"
+			x: 0.0d
+			y: 12.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "779B83A80B1C46E5"
+					type: "dimension"
+					dimension: "minecraft:the_nether"
+				}
+			]
+			rewards: [
+				{
+					id: "1F025BFCB0384665"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+		}
+		{
+			id: "D42302B2C7BE45B0"
+			dependencies: ["2064745CD4DA42A7"]
+			title: "Ancient Remnant"
+			subtitle: "Entra no Nether"
+			description: [
+				"O Ancient Remnant de Cataclysm dorme nos desertos do Nether. Marca a tarefa ao entrar na dimensão."
+			]
+			icon: "minecraft:sand"
+			x: 0.0d
+			y: 15.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "DED4DC6913A04691"
+					type: "dimension"
+					dimension: "minecraft:the_nether"
+				}
+			]
+			rewards: [
+				{
+					id: "02763C077D0B49A9"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+		}
+		{
+			id: "2A0B103B6CF94776"
+			dependencies: ["D42302B2C7BE45B0"]
+			title: "Kobolediator"
+			subtitle: "Entra no Nether"
+			description: [
+				"O Kobolediator de Cataclysm é um minichefe dos desertos do Nether. Marca a tarefa ao entrar na dimensão."
+			]
+			icon: "minecraft:cactus"
+			x: 0.0d
+			y: 18.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "AD4A90C03868451F"
+					type: "dimension"
+					dimension: "minecraft:the_nether"
+				}
+			]
+			rewards: [
+				{
+					id: "2DF813092A804FEE"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "89EA15FFD9EC4049"
+			dependencies: ["6EEE42479A91422D"]
+			title: "Scylla"
+			subtitle: "A confirmar em jogo"
+			description: [
+				"A Scylla de Cataclysm caça no oceano. A condição exata está por confirmar em jogo; a quest fica em confirmação manual até lá."
+			]
+			icon: "minecraft:prismarine_shard"
+			x: 0.0d
+			y: 21.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "79460FD28022431D"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "EF6E694D08A74DB8"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+		}
+		{
+			id: "138FA2BD6E3A4CCC"
+			dependencies: ["89EA15FFD9EC4049"]
+			title: "The Prowler"
+			subtitle: "A confirmar em jogo"
+			description: [
+				"O Prowler de Cataclysm ronda os bosques escuros. A condição exata está por confirmar em jogo; a quest fica em confirmação manual até lá."
+			]
+			icon: "minecraft:leather"
+			x: 0.0d
+			y: 24.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "5B37ADEFE4D84A7E"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "29ED55C1539947A0"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+		}
+		{
+			id: "ED0878B6887C48B9"
+			dependencies: ["138FA2BD6E3A4CCC"]
+			title: "The Watcher"
+			subtitle: "A confirmar em jogo"
+			description: [
+				"O Watcher de Cataclysm observa do alto. A condição exata está por confirmar em jogo; a quest fica em confirmação manual até lá."
+			]
+			icon: "minecraft:ender_eye"
+			x: 0.0d
+			y: 27.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "434FD01F31C84193"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "CDD678BAB12F4E13"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+		}
+		{
+			id: "FF408E0096444BEA"
+			dependencies: ["ED0878B6887C48B9"]
+			title: "Wadjet"
+			subtitle: "A confirmar em jogo"
+			description: [
+				"A Wadjet de Cataclysm é um minichefe egípcio. A condição exata está por confirmar em jogo; a quest fica em confirmação manual até lá."
+			]
+			icon: "minecraft:lapis_lazuli"
+			x: 0.0d
+			y: 30.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "702CC09E7D7F4E23"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "B8486B3D19B54434"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "848EA05839814D51"
+			dependencies: ["6EEE42479A91422D"]
+			title: "Atlatitan"
+			subtitle: "A confirmar em jogo"
+			description: [
+				"O Atlatitan de Alex's Caves voa sobre as cavernas primordiais. A condição exata está por confirmar em jogo; a quest fica em confirmação manual até lá."
+			]
+			icon: "minecraft:bone"
+			x: 0.0d
+			y: 33.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "A8BD66EEF3374D7E"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "BFAE365FDD594E82"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+		}
+		{
+			id: "E5C4EEA223D94AFA"
+			dependencies: ["848EA05839814D51"]
+			title: "Relicheirus"
+			subtitle: "A confirmar em jogo"
+			description: [
+				"O Relicheirus de Alex's Caves vive nas cavernas primordiais. A condição exata está por confirmar em jogo; a quest fica em confirmação manual até lá."
+			]
+			icon: "minecraft:bone_block"
+			x: 0.0d
+			y: 36.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "E1F98106B9534B49"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "E5B4BCEB028B47C7"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+		}
+		{
+			id: "207BFF04629B4306"
+			dependencies: ["E5C4EEA223D94AFA"]
+			title: "Luxtructosaurus"
+			subtitle: "A confirmar em jogo"
+			description: [
+				"O Luxtructosaurus de Alex's Caves é o maior dinossauro do pack. A condição exata está por confirmar em jogo; a quest fica em confirmação manual até lá."
+			]
+			icon: "minecraft:egg"
+			x: 0.0d
+			y: 39.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "AA0BC0F9F8CD4902"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "2690DEAD818E49BB"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+		}
+		{
+			id: "13646C630DE04765"
+			dependencies: ["6EEE42479A91422D"]
+			title: "Maze Mother"
+			subtitle: "A confirmar em jogo"
+			description: [
+				"A Maze Mother de Aquamirae tece teias nos labirintos. A condição exata está por confirmar em jogo; a quest fica em confirmação manual até lá."
+			]
+			icon: "minecraft:string"
+			x: 0.0d
+			y: 42.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "A7CC299C574B413A"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "4696EA4C6EDF4164"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+		}
+		{
+			id: "8F9B2195C0004789"
+			dependencies: ["13646C630DE04765"]
+			title: "Shipbreaker"
+			subtitle: "A confirmar em jogo"
+			description: [
+				"O Shipbreaker de Aquamirae ataca os naufrágios. A condição exata está por confirmar em jogo; a quest fica em confirmação manual até lá."
+			]
+			icon: "minecraft:trident"
+			x: 0.0d
+			y: 45.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "2680190C9E3145EE"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "228034848761418A"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+		}
+		{
+			id: "CB6B7AD1931C4827"
+			dependencies: ["6EEE42479A91422D"]
+			title: "Pirate Captain"
+			subtitle: "A confirmar em jogo"
+			description: [
+				"O Pirate Captain de Bosses' Rise é um minichefe pirata. A condição exata está por confirmar em jogo; a quest fica em confirmação manual até lá."
+			]
+			icon: "minecraft:spyglass"
+			x: 0.0d
+			y: 48.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "99AABB23039E45A6"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "9B43B610EED2418D"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+	]
+}

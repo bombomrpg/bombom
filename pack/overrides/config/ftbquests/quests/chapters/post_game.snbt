@@ -1,0 +1,105 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "post_game"
+	group: ""
+	icon: { id: "minecraft:dragon_egg" }
+	id: "A8A21348D0F94F1B"
+	title: "Pós-jogo"
+	description: [
+		"Metas para depois de derrotar o Ender Dragon e fechar o tier 5."
+	]
+	images: [ ]
+	order_index: 8
+	quest_links: [ ]
+	quests: [
+		{
+			id: "E33CEA8E788C42CE"
+			dependencies: ["B000000000000004"]
+			title: "Todas as classes ao máximo"
+			subtitle: "Gasta os 60 pontos"
+			description: [
+				"Gasta todos os 60 pontos de atributo na árvore do Pufferfish's Skills. A recompensa é uma etiqueta com o título de mestre."
+			]
+			icon: "minecraft:name_tag"
+			x: 0.0d
+			y: 0.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "86EFAB8D29F141EF"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "DEC04939395C43AD"
+					type: "item"
+					item: { count: 1, id: "minecraft:name_tag" }
+				}
+			]
+		}
+		{
+			id: "7FC724D5F5D24417"
+			dependencies: ["B000000000000004"]
+			title: "Colecção completa"
+			subtitle: "Um item de cada chefe"
+			description: [
+				"Reúne um item de cada chefe do pack e confirma aqui a colecção. A recompensa é uma moldura para a exibir."
+			]
+			icon: "minecraft:item_frame"
+			x: 0.0d
+			y: 3.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "2D23557C41804095"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "7565CBE963014754"
+					type: "item"
+					item: { count: 1, id: "minecraft:item_frame" }
+				}
+			]
+		}
+		{
+			id: "B3775D75029F4C97"
+			dependencies: ["B000000000000004"]
+			title: "Pós-End"
+			subtitle: "Mata o dragão e explora o End"
+			description: [
+				"Mata o Ender Dragon e explora o End. São duas tarefas: a morte do dragão e a visita à dimensão."
+			]
+			icon: "minecraft:dragon_egg"
+			x: 0.0d
+			y: 6.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "BA0CB3F860244060"
+					type: "kill"
+					entity: "minecraft:ender_dragon"
+					value: 1
+				}
+				{
+					id: "18CC9A0BE6A44125"
+					type: "dimension"
+					dimension: "minecraft:the_end"
+				}
+			]
+			rewards: [
+				{
+					id: "A90BDCDBE7AE4D03"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+		}
+	]
+}

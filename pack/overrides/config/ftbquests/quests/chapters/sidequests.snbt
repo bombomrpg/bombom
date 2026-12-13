@@ -1,0 +1,235 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "sidequests"
+	group: ""
+	icon: { id: "minecraft:writable_book" }
+	id: "C1D2E3F405162738"
+	title: "Sidequests - Contratos e Encontros"
+	description: [ "Capitulo opcional do ModpackBombom. Contratos do Bountiful e encontros do Realm RPG, sem depender dos cinco tiers e sem bloquear nada." ]
+	images: [ ]
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			id: "5D0E1F2A3B4C5D60"
+			dependencies: [ ]
+			title: "O quadro de contratos"
+			subtitle: "Encontre um quadro do Bountiful numa aldeia"
+			description: [
+				"Procure uma aldeia e localize o quadro de contratos do Bountiful. Depois confirme aqui que o encontrou."
+				"O quadro fica num gazebo da aldeia e existe em planicies, savana, neve, taiga e deserto. Nao bloqueia nenhum tier do pack."
+			]
+			icon: "bountiful:bountyboard"
+			x: 0.0d
+			y: 0.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "5D0E1F2A3B4C5E01"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "5D0E1F2A3B4C5F01"
+					type: "item"
+					item: { count: 8, id: "minecraft:emerald" }
+				}
+				{
+					id: "5D0E1F2A3B4C5F02"
+					type: "item"
+					item: { count: 1, id: "bountiful:decree" }
+				}
+			]
+		}
+		{
+			id: "5D0E1F2A3B4C5D61"
+			dependencies: ["5D0E1F2A3B4C5D60"]
+			title: "Primeiro contrato"
+			subtitle: "Aceite um contrato do quadro"
+			description: [
+				"Aceite um contrato no quadro de uma aldeia e traga o papel do contrato para a mochila. Nao precisa de o entregar para esta quest contar."
+			]
+			icon: "bountiful:bounty"
+			x: 0.0d
+			y: 3.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "5D0E1F2A3B4C5E02"
+					type: "item"
+					item: { count: 1, id: "bountiful:bounty" }
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "5D0E1F2A3B4C5F03"
+					type: "item"
+					item: { count: 8, id: "farmersdelight:cooked_bacon" }
+				}
+				{
+					id: "5D0E1F2A3B4C5F04"
+					type: "item"
+					item: { count: 2, id: "farmersdelight:hamburger" }
+				}
+				{
+					id: "5D0E1F2A3B4C5F05"
+					type: "item"
+					item: { count: 4, id: "minecraft:emerald" }
+				}
+			]
+		}
+		{
+			id: "5D0E1F2A3B4C5D62"
+			dependencies: ["5D0E1F2A3B4C5D61"]
+			title: "Contratos a serio"
+			subtitle: "Fale com 10 aldeoes"
+			description: [
+				"Contratos vivem das aldeias: fale com 10 aldeoes para conhecer as profissoes que tem para oferecer."
+				"Conta com os aldeoes com que ja falou neste mundo, a estatistica e cumulativa."
+			]
+			icon: "minecraft:emerald"
+			x: 0.0d
+			y: 6.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "5D0E1F2A3B4C5E03"
+					type: "stat"
+					stat: "minecraft:talked_to_villager"
+					value: 10
+				}
+			]
+			rewards: [
+				{
+					id: "5D0E1F2A3B4C5F06"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+		{
+			id: "6E1F2A3B4C5D6E70"
+			dependencies: [ ]
+			title: "Um NPC pelo mundo"
+			subtitle: "Obtenha o diario de quests"
+			description: [
+				"O Realm RPG espalha casas de NPC pelo Overworld. Obtenha o diario de quests do mod (tecla J) para comecar a acompanhar os encontros."
+			]
+			icon: "realmrpg_quests:quest_book"
+			x: 6.0d
+			y: 0.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "6E1F2A3B4C5E70"
+					type: "item"
+					item: { count: 1, id: "realmrpg_quests:quest_book" }
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "6E1F2A3B4C5F70"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			id: "6E1F2A3B4C5D6E71"
+			dependencies: ["6E1F2A3B4C5D6E70"]
+			title: "Primeira quest concluida"
+			subtitle: "Conclua uma quest de NPC"
+			description: [
+				"Fale com um NPC do Realm RPG, aceite a quest que ele lhe der e cumpra o objetivo. Uma quest de cada vez, como o mod pede."
+			]
+			icon: "minecraft:emerald"
+			x: 6.0d
+			y: 3.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "6E1F2A3B4C5E71"
+					type: "advancement"
+					advancement: "realmrpg_quests:complete_quest"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6E1F2A3B4C5F71"
+					type: "item"
+					item: { count: 16, id: "minecraft:emerald" }
+				}
+			]
+		}
+		{
+			id: "6E1F2A3B4C5D6E72"
+			dependencies: ["6E1F2A3B4C5D6E71"]
+			title: "Dez quests"
+			subtitle: "Conclua 10 quests de NPC"
+			description: [
+				"Dez quests concluidas no Realm RPG. Os NPCs nao repetem a mesma quest seguida, por isso rode entre angler, cook e monster hunter."
+			]
+			icon: "cataclysm:ancient_metal_ingot"
+			x: 6.0d
+			y: 6.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "6E1F2A3B4C5E72"
+					type: "advancement"
+					advancement: "realmrpg_quests:complete_10_quests"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6E1F2A3B4C5F72"
+					type: "item"
+					item: { count: 2, id: "cataclysm:ancient_metal_ingot" }
+				}
+			]
+		}
+		{
+			id: "6E1F2A3B4C5D6E73"
+			dependencies: ["6E1F2A3B4C5D6E72"]
+			title: "Cem quests"
+			subtitle: "Conclua 100 quests de NPC"
+			description: [
+				"A meta longa do Realm RPG: cem quests concluidas. A recompensa e XP a serio para gastar no Pufferfish."
+			]
+			icon: "minecraft:experience_bottle"
+			x: 6.0d
+			y: 9.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "6E1F2A3B4C5E73"
+					type: "advancement"
+					advancement: "realmrpg_quests:complete_100_quests"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6E1F2A3B4C5F73"
+					type: "xp"
+					xp: 1000
+				}
+			]
+		}
+	]
+}
