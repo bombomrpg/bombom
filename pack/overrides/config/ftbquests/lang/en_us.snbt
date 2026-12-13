@@ -70,8 +70,8 @@ quest.8000000000000004.quest_subtitle: "Defeat the Wither"
 quest.8000000000000004.quest_desc: [ "Face the Wither." ]
 
 quest.8000000000000005.title: "Tier 2 finale"
-quest.8000000000000005.quest_subtitle: "Open the Aether"
-quest.8000000000000005.quest_desc: [ "After the Nether bosses, receive the key to the Aether." ]
+quest.8000000000000005.quest_subtitle: "Open the Twilight Forest"
+quest.8000000000000005.quest_desc: [ "After the Nether bosses, receive the key to the Twilight Forest." ]
 
 quest.9000000000000001.title: "Enter the Twilight Forest"
 quest.9000000000000001.quest_subtitle: "Use the Twilight key"
