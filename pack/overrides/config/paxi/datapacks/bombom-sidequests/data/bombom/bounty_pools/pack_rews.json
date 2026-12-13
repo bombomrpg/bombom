@@ -23,7 +23,7 @@
     },
     "bombom_rew_steeleaf": {
       "type": "item",
-      "content": "twilightforest:steeleaf",
+      "content": "twilightforest:steeleaf_ingot",
       "amount": { "min": 2, "max": 8 },
       "unitWorth": 120,
       "weightMult": 0.4

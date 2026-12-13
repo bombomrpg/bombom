@@ -48,8 +48,9 @@ versão:
   `bombom/pack` aponta para `pack_objs` e `pack_rews` + `_all_rews`.
 - O esquema dos JSON foi copiado dos pools de exemplo dentro do jar
   `Bountiful-6.0.4+1.20.1-forge.jar` (`data/bountiful/bounty_pools/bountiful/`),
-  não adivinhado. Todos os IDs de item foram conferidos nos jars do pack e no
-  `manifest.json`; nada de Aquaculture nem Create, que não estão no pack.
+  não adivinhado. Todos os IDs de item foram confirmados no `data/` JSON dos
+  jars do pack (o `steeleaf` foi corrigido para `steeleaf_ingot`); nada de
+  Aquaculture nem Create, que não estão no pack.
 - Não mexe em `bountiful.json` nem no `bombom-gates`. A validar em jogo: o
   decreto `pack` tem de aparecer aplicável a uma board e os contratos têm de
   mostrar os objetivos novos.
