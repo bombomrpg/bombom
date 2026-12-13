@@ -1,0 +1,204 @@
+{
+  "content": {
+    "bombom_obj_tomato": {
+      "type": "item",
+      "content": "farmersdelight:tomato",
+      "amount": { "min": 8, "max": 24 },
+      "unitWorth": 25,
+      "weightMult": 0.4
+    },
+    "bombom_obj_onion": {
+      "type": "item",
+      "content": "farmersdelight:onion",
+      "amount": { "min": 8, "max": 24 },
+      "unitWorth": 25,
+      "weightMult": 0.4
+    },
+    "bombom_obj_rice": {
+      "type": "item",
+      "content": "farmersdelight:rice",
+      "amount": { "min": 8, "max": 24 },
+      "unitWorth": 25,
+      "weightMult": 0.4
+    },
+    "bombom_obj_iron_ingot": {
+      "type": "item",
+      "content": "minecraft:iron_ingot",
+      "amount": { "min": 4, "max": 16 },
+      "unitWorth": 120,
+      "weightMult": 0.3
+    },
+    "bombom_obj_cooked_rice": {
+      "type": "item",
+      "content": "farmersdelight:cooked_rice",
+      "amount": { "min": 2, "max": 8 },
+      "unitWorth": 120,
+      "weightMult": 0.3
+    },
+    "bombom_obj_mushroom_rice": {
+      "type": "item",
+      "content": "farmersdelight:mushroom_rice",
+      "amount": { "min": 1, "max": 4 },
+      "unitWorth": 200,
+      "weightMult": 0.3
+    },
+    "bombom_obj_pumpkin_soup": {
+      "type": "item",
+      "content": "farmersdelight:pumpkin_soup",
+      "amount": { "min": 1, "max": 4 },
+      "unitWorth": 200,
+      "weightMult": 0.3
+    },
+    "bombom_obj_ratatouille": {
+      "type": "item",
+      "content": "farmersdelight:ratatouille",
+      "amount": { "min": 1, "max": 4 },
+      "unitWorth": 200,
+      "weightMult": 0.3
+    },
+    "bombom_obj_beef_stew": {
+      "type": "item",
+      "content": "farmersdelight:beef_stew",
+      "amount": { "min": 1, "max": 4 },
+      "unitWorth": 200,
+      "weightMult": 0.3
+    },
+    "bombom_obj_bacon_and_eggs": {
+      "type": "item",
+      "content": "farmersdelight:bacon_and_eggs",
+      "amount": { "min": 1, "max": 4 },
+      "unitWorth": 250,
+      "weightMult": 0.3
+    },
+    "bombom_obj_mutton_wrap": {
+      "type": "item",
+      "content": "farmersdelight:mutton_wrap",
+      "amount": { "min": 1, "max": 4 },
+      "unitWorth": 250,
+      "weightMult": 0.3
+    },
+    "bombom_obj_steeleaf": {
+      "type": "item",
+      "content": "twilightforest:steeleaf",
+      "amount": { "min": 4, "max": 16 },
+      "unitWorth": 80,
+      "weightMult": 0.25
+    },
+    "bombom_obj_golden_amber": {
+      "type": "item",
+      "content": "aether:golden_amber",
+      "amount": { "min": 2, "max": 8 },
+      "unitWorth": 120,
+      "weightMult": 0.25
+    },
+    "bombom_obj_ambrosium_shard": {
+      "type": "item",
+      "content": "aether:ambrosium_shard",
+      "amount": { "min": 2, "max": 8 },
+      "unitWorth": 150,
+      "weightMult": 0.25
+    },
+    "bombom_obj_ender_shard": {
+      "type": "item",
+      "content": "betterend:ender_shard",
+      "amount": { "min": 4, "max": 16 },
+      "unitWorth": 100,
+      "weightMult": 0.25
+    },
+    "bombom_obj_swet_ball": {
+      "type": "item",
+      "content": "aether:swet_ball",
+      "amount": { "min": 2, "max": 8 },
+      "unitWorth": 130,
+      "weightMult": 0.25
+    },
+    "bombom_obj_ironwood_ingot": {
+      "type": "item",
+      "rarity": "UNCOMMON",
+      "content": "twilightforest:ironwood_ingot",
+      "amount": { "min": 1, "max": 4 },
+      "unitWorth": 300,
+      "weightMult": 0.2
+    },
+    "bombom_obj_transformation_powder": {
+      "type": "item",
+      "rarity": "UNCOMMON",
+      "content": "twilightforest:transformation_powder",
+      "amount": { "min": 1, "max": 4 },
+      "unitWorth": 400,
+      "weightMult": 0.2
+    },
+    "bombom_obj_thallasium_ingot": {
+      "type": "item",
+      "rarity": "UNCOMMON",
+      "content": "betterend:thallasium_ingot",
+      "amount": { "min": 1, "max": 4 },
+      "unitWorth": 350,
+      "weightMult": 0.2
+    },
+    "bombom_obj_zanite_gemstone": {
+      "type": "item",
+      "rarity": "UNCOMMON",
+      "content": "aether:zanite_gemstone",
+      "amount": { "min": 1, "max": 4 },
+      "unitWorth": 600,
+      "weightMult": 0.15
+    },
+    "bombom_obj_terminite_ingot": {
+      "type": "item",
+      "rarity": "RARE",
+      "content": "betterend:terminite_ingot",
+      "amount": { "min": 1, "max": 3 },
+      "unitWorth": 700,
+      "weightMult": 0.15
+    },
+    "bombom_obj_apple_pie": {
+      "type": "item",
+      "rarity": "RARE",
+      "content": "farmersdelight:apple_pie",
+      "amount": { "min": 1, "max": 2 },
+      "unitWorth": 800,
+      "weightMult": 0.15
+    },
+    "bombom_obj_honey_glazed_ham": {
+      "type": "item",
+      "rarity": "RARE",
+      "content": "farmersdelight:honey_glazed_ham",
+      "amount": { "min": 1, "max": 2 },
+      "unitWorth": 900,
+      "weightMult": 0.15
+    },
+    "bombom_obj_fiery_ingot": {
+      "type": "item",
+      "rarity": "EPIC",
+      "content": "twilightforest:fiery_ingot",
+      "amount": { "min": 1, "max": 2 },
+      "unitWorth": 1500,
+      "weightMult": 0.1
+    },
+    "bombom_obj_ancient_metal_ingot": {
+      "type": "item",
+      "rarity": "EPIC",
+      "content": "cataclysm:ancient_metal_ingot",
+      "amount": { "min": 1, "max": 2 },
+      "unitWorth": 2500,
+      "weightMult": 0.1
+    },
+    "bombom_obj_ignitium_ingot": {
+      "type": "item",
+      "rarity": "EPIC",
+      "content": "cataclysm:ignitium_ingot",
+      "amount": { "min": 1, "max": 1 },
+      "unitWorth": 3000,
+      "weightMult": 0.1
+    },
+    "bombom_obj_aeternium_ingot": {
+      "type": "item",
+      "rarity": "EPIC",
+      "content": "betterend:aeternium_ingot",
+      "amount": { "min": 1, "max": 1 },
+      "unitWorth": 3000,
+      "weightMult": 0.1
+    }
+  }
+}
