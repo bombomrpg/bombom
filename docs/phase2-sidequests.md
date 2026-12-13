@@ -15,10 +15,14 @@ keep it as is**. No SNBT, no lang, no zip, no instance sync.
 
 Why it fits, all read from the Cataclysm jar:
 
-- **It matches the mod's own economy.** The ingot drops only from
+- **It comes from the Cataclysm desert content.** The ingot appears in
   `data/cataclysm/loot_tables/chests/desert_treasure.json` (the Ancient Remnant
-  desert treasure): 10.9% per roll, 2-4 rolls per chest, 2-3 ingots per hit. Two
-  ingots is one lucky chest hit, not a stockpile.
+  desert treasure: 10.9% per roll, 2-4 rolls per chest, 2-3 ingots per hit) and
+  also in three entity loot tables of the same jar: `wadjet` (2-4 ingots per
+  kill, plus a looting bonus), `kobolediator` (1-3 ingots per kill) and
+  `koboleton` (1 ingot at 2.5% plus 1% per looting level, killed by a player
+  only). It is not a rare drop inside that content; the reward's fit rests on
+  the next two bullets, not on scarcity.
 - **It completes nothing on its own.** The recipes that use the ingot are
   `ancient_spear` (4 ingots), `bone_reptile_chestplate` (4 ingots +
   `koboleton_bone`) and `bone_reptile_helmet` (2 ingots +
@@ -33,8 +37,13 @@ Why it fits, all read from the Cataclysm jar:
 
 Guardrails that come with the approval:
 
-- The amount stays 2. Do not raise it and do not add ancient metal to the
-  Bountiful pools of `bombom-sidequests` (`data/bombom/bounty_pools/pack_rews.json`).
+- The amount stays 2. Do not raise it.
+- Ancient metal is already in the Bountiful pools of `bombom-sidequests` from
+  PR #11: `bombom_rew_ancient_metal_ingot` (EPIC, 1x, unitWorth 1500,
+  weightMult 0.1) in `data/bombom/bounty_pools/pack_rews.json` and
+  `bombom_obj_ancient_metal_ingot` (EPIC, 1-2x, unitWorth 2500, weightMult
+  0.1) in `data/bombom/bounty_pools/pack_objs.json`. Nothing to add there, and
+  do not raise the weight either.
 - If the owner later wants zero forward leak, the fallback is a flat XP reward
   (300 XP) and this document records it as the alternative considered.
 
@@ -42,8 +51,11 @@ Guardrails that come with the approval:
 
 FTB Quests 2001.4.22 has no NPC task and no bounty task type
 (`docs/sidequests.md`, section 2). The link is made with what is detectable:
-item, advancement, checkmark and stat. Phase 1 (merged, PR #3) used item and
-advancement; this plan adds the one hook that was missing.
+item, advancement, checkmark and stat. Phase 1 (merged, PR #3) already used
+checkmark (side_1), item (side_2, the bounty paper, and side_4, the Realm RPG
+quest book, an item task with `consume_items: false`), stat (side_3, the
+villager-talk proxy) and advancement (side_5 to side_7). This plan adds the
+`bountiful:*` stat tasks, the hook Phase 1 did not have yet.
 
 ### 2.1 New evidence: Bountiful registers its own stats
 
@@ -74,7 +86,7 @@ there until it is proven in game.
 
 ### 2.3 The link plan, quest by quest
 
-Chapter `sidequests.snbt` (order 6), column A x=0 (Bountiful):
+Chapter `sidequests.snbt` (`order_index: 5`), column A x=0 (Bountiful):
 
 | Quest | Task | Status |
 |---|---|---|
