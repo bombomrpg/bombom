@@ -5,6 +5,9 @@ Written on 2026-12-09 from the real state of the pack, from the instance's jars 
 CurseForge API. **Nothing was changed in the pack nor in the instance**: this document
 is only the plan.
 
+The continuation of this plan (the side_6 reward decision, the bounty-board link
+by stat and the stale 0.0.2 script flag) lives in `docs/phase2-sidequests.md`.
+
 ## Summary in three lines
 
 - **Bountiful is already in the pack and running.** It is in the `manifest.json`
