@@ -476,7 +476,7 @@ mapping = {"chapters": {k: v["id"] for k, v in CHAPTERS.items()},
                        **{q["q"]: q["reward_ids"] for q in NETHER_QUESTS}},
            "nether": {q["q"]: {"quest": q["qid"], "tasks": q["task_ids"], "rewards": q["reward_ids"]}
                       for q in NETHER_QUESTS}}
-with open(_IDS_PATH, "w", encoding="utf-8") as f:
+with open(_IDS_PATH, "w", encoding="utf-8", newline="\n") as f:
     json.dump(mapping, f, indent=2)
 print("OK: %d capítulos, %d quests laterais, %d quests do Nether" % (len(CHAPTERS), len(QUESTS), len(NETHER_QUESTS)))
 for k, v in mapping["chapters"].items():
