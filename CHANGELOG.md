@@ -35,6 +35,26 @@ a tentativa de 26.1 acima. Estado medido a 2026-12-08:
   Os jars estão em `.backups\jars-manuais`. Uma importação nova fica sem eles.
 - Zip da versão: `bombom-0.0.3.zip`, 271,1 MB.
 
+Fase 2 dos sidequests (`docs/sidequests.md`), acrescentada a 2026-12-12, sem subir de
+versão:
+
+- Novo datapack Paxi `overrides\config\paxi\datapacks\bombom-sidequests\`
+  (`pack_format: 15`, descrição "ModpackBombom: sidequests"), ao lado do
+  `bombom-gates`. Traz um decreto do Bountiful com a cara do pack: pool de
+  objetivos `bombom/pack_objs` (culturas e pratos do Farmer's Delight,
+  madeiras e lingotes do Twilight Forest, ambrosium e zanite do Aether,
+  thallasium/terminite/aeternium do BetterEnd e lingotes do Cataclysm) e pool
+  de recompensas `bombom/pack_rews` (esmeraldas mais itens do pack). O decreto
+  `bombom/pack` aponta para `pack_objs` e `pack_rews` + `_all_rews`.
+- O esquema dos JSON foi copiado dos pools de exemplo dentro do jar
+  `Bountiful-6.0.4+1.20.1-forge.jar` (`data/bountiful/bounty_pools/bountiful/`),
+  não adivinhado. Todos os IDs de item foram confirmados no `data/` JSON dos
+  jars do pack (o `steeleaf` foi corrigido para `steeleaf_ingot`); nada de
+  Aquaculture nem Create, que não estão no pack.
+- Não mexe em `bountiful.json` nem no `bombom-gates`. A validar em jogo: o
+  decreto `pack` tem de aparecer aplicável a uma board e os contratos têm de
+  mostrar os objetivos novos.
+
 ## 0.0.2 - 2026-12-06
 
 Primeira versão de progressão. O pack ganha guião, níveis e duas dimensões.

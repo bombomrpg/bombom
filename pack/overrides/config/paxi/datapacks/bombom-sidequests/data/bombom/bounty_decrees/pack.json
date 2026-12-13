@@ -1,0 +1,9 @@
+{
+  "objectives": [
+    "pack_objs"
+  ],
+  "rewards": [
+    "pack_rews",
+    "_all_rews"
+  ]
+}

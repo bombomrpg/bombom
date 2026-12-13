@@ -225,11 +225,11 @@ Reserved).
 | `mods\realmrpg_quests-0.1.1-forge-1.20.1.jar` | 1 | copy of `.backups\jars-manuais\`; same treatment as Advancement Portals and the Aether |
 | `config\ftbquests\chapters\sidequests.snbt` | 1 | new chapter, `order_index: 5` |
 | `config\ftbquests\quests\side_1.snbt` … `side_7.snbt` | 1 | one quest per file, as in the tiers |
-| `config\paxi\datapacks\bombom-sidequests\pack.mcmeta` | 2 | `pack_format: 15` |
-| `config\paxi\datapacks\bombom-sidequests\data\bombom\bounty_pools\pack_objs.json` | 2 | objectives |
-| `config\paxi\datapacks\bombom-sidequests\data\bombom\bounty_pools\pack_rews.json` | 2 | rewards |
-| `config\paxi\datapacks\bombom-sidequests\data\bombom\bounty_decrees\pack.json` | 2 | decree |
-| `config\paxi\datapacks\bombom-sidequests\data\bombom\loot_tables\sidequests\*.json` | 2/3 | rewards |
+| `config\paxi\datapacks\bombom-sidequests\pack.mcmeta` | 2 ✅ created | `pack_format: 15` |
+| `config\paxi\datapacks\bombom-sidequests\data\bombom\bounty_pools\pack_objs.json` | 2 ✅ created | objectives |
+| `config\paxi\datapacks\bombom-sidequests\data\bombom\bounty_pools\pack_rews.json` | 2 ✅ created | rewards |
+| `config\paxi\datapacks\bombom-sidequests\data\bombom\bounty_decrees\pack.json` | 2 ✅ created | decree |
+| `config\paxi\datapacks\bombom-sidequests\data\bombom\loot_tables\sidequests\*.json` | 2/3 | rewards (left for Phase 3, if loot is wanted instead of fixed items) |
 
 ### Modify
 

@@ -1,0 +1,87 @@
+{
+  "content": {
+    "bombom_rew_emeralds": {
+      "type": "item",
+      "content": "minecraft:emerald",
+      "amount": { "min": 2, "max": 8 },
+      "unitWorth": 1000,
+      "weightMult": 1.0
+    },
+    "bombom_rew_cooked_bacon": {
+      "type": "item",
+      "content": "farmersdelight:cooked_bacon",
+      "amount": { "min": 2, "max": 6 },
+      "unitWorth": 150,
+      "weightMult": 0.5
+    },
+    "bombom_rew_hamburger": {
+      "type": "item",
+      "content": "farmersdelight:hamburger",
+      "amount": { "min": 1, "max": 2 },
+      "unitWorth": 250,
+      "weightMult": 0.5
+    },
+    "bombom_rew_steeleaf": {
+      "type": "item",
+      "content": "twilightforest:steeleaf_ingot",
+      "amount": { "min": 2, "max": 8 },
+      "unitWorth": 120,
+      "weightMult": 0.4
+    },
+    "bombom_rew_golden_amber": {
+      "type": "item",
+      "content": "aether:golden_amber",
+      "amount": { "min": 2, "max": 6 },
+      "unitWorth": 200,
+      "weightMult": 0.4
+    },
+    "bombom_rew_transformation_powder": {
+      "type": "item",
+      "rarity": "UNCOMMON",
+      "content": "twilightforest:transformation_powder",
+      "amount": { "min": 1, "max": 3 },
+      "unitWorth": 400,
+      "weightMult": 0.3
+    },
+    "bombom_rew_honey_glazed_ham": {
+      "type": "item",
+      "rarity": "UNCOMMON",
+      "content": "farmersdelight:honey_glazed_ham",
+      "amount": { "min": 1, "max": 1 },
+      "unitWorth": 600,
+      "weightMult": 0.3
+    },
+    "bombom_rew_amber_gem": {
+      "type": "item",
+      "rarity": "UNCOMMON",
+      "content": "betterend:amber_gem",
+      "amount": { "min": 1, "max": 3 },
+      "unitWorth": 500,
+      "weightMult": 0.3
+    },
+    "bombom_rew_zanite_gemstone": {
+      "type": "item",
+      "rarity": "RARE",
+      "content": "aether:zanite_gemstone",
+      "amount": { "min": 1, "max": 2 },
+      "unitWorth": 800,
+      "weightMult": 0.2
+    },
+    "bombom_rew_terminite_ingot": {
+      "type": "item",
+      "rarity": "RARE",
+      "content": "betterend:terminite_ingot",
+      "amount": { "min": 1, "max": 2 },
+      "unitWorth": 900,
+      "weightMult": 0.2
+    },
+    "bombom_rew_ancient_metal_ingot": {
+      "type": "item",
+      "rarity": "EPIC",
+      "content": "cataclysm:ancient_metal_ingot",
+      "amount": { "min": 1, "max": 1 },
+      "unitWorth": 1500,
+      "weightMult": 0.1
+    }
+  }
+}
